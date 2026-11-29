@@ -1,0 +1,276 @@
+{
+ "date": "2026-11-29",
+ "status": "final",
+ "created_at": "2026-11-29T09:11:33+08:00",
+ "updated_at": "2026-11-29T09:14:56+08:00",
+ "window": {
+  "start": "2026-11-25",
+  "end": "2026-11-29"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-25",
+   "end": "2026-11-29"
+  },
+  "arxiv": {
+   "requests": 3,
+   "entries": 688,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": [
+    "https://hf-mirror.com/api/daily_papers: GET https://hf-mirror.com/api/daily_papers?limit=100 -> HTTP 308"
+   ]
+  }
+ },
+ "counts": {
+  "candidates": 712,
+  "excluded_seen": 7,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 670
+ },
+ "topic_distribution": {
+  "大模型与推理": 224,
+  "多模态与视觉": 169,
+  "理论、评测与数据": 136,
+  "效率、系统与安全": 56,
+  "强化学习与智能体": 52,
+  "其他": 19,
+  "语音与音频": 14
+ },
+ "selected": [
+  {
+   "id": "2611.33612",
+   "title": "Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.2,
+   "published": "2026-11-25",
+   "authors": [
+    "Tianmai M. Zhang",
+    "Hoda Shajari",
+    "Amr Hendy",
+    "Xiaohu Liu",
+    "Piyush Behre",
+    "Omar Zia Khan",
+    "Ankur Gupta"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.33612",
+   "pdf_url": "https://arxiv.org/pdf/2611.33612",
+   "html_url": "https://arxiv.org/html/2611.33612",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at NeurIPS 2026 Workshop: Towards Test-Time Continual Learning Agents",
+   "abstract": "Large language model agents can self-improve over time by utilizing procedural memory derived from prior task trajectories, yet the distinct utilities of memories derived from local successes and failures remain underexplored. This work studies this question in a realistic setting with heterogeneous streams of multi-domain tool-use tasks and various environment constraints common in real-world scenarios. We develop \\emph{Dual-Polarity Memory with Periodic Maintenance} (DualPM), a simple, retrieval-free memory workflow characterized by (1) customizable reflection and procedural memory generation from both local successes and failures within each trajectory, and (2) periodic memory consolidation over long task streams under a given memory capacity, preventing memory explosion. Online prequential evaluation with fine-grained metrics reveals that failure memory more strongly broadens coverage, success memory better streamlines execution, while combining both polarities effectively integrates both benefits. Further studies demonstrate that DualPM enables cross-domain memory generalization and continual memory adaptation, while external evaluation on EvoMemBench reveals the portability and effectiveness of DualPM as a general long-term procedural memory method.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.0,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.33612-failure-broadens-success-sharpens-continual.md"
+  },
+  {
+   "id": "2611.33625",
+   "title": "State Space Attention: Learning Context-Dependent Memory Retention",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.15,
+   "published": "2026-11-25",
+   "authors": [
+    "Ege Çakar",
+    "Cengiz Pehlevan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.33625",
+   "pdf_url": "https://arxiv.org/pdf/2611.33625",
+   "html_url": "https://arxiv.org/html/2611.33625",
+   "code_url": "https://github.com/Ege-Cakar/State-Space-Attention",
+   "hf_url": "",
+   "comment": "36 pages, 3 figures, 37 tables. Code: https://github.com/Ege-Cakar/State-Space-Attention",
+   "abstract": "Standard attention's key-value cache grows linearly with context length. Bounding it raises the question of what a sequence model should retain for long-context reasoning. We argue this choice should be learned, and introduce State Space Attention (SSA), which learns to keep a bounded set of past representations and reads them with standard attention. A learned scorer rescores every chunk against newly arriving context and the rest of memory. A fixed-context Transformer is then the special case that always keeps the most recent tokens. We train the scorer and reader jointly, either moving gradually from a differentiable soft weighting of memories to hard retention, or with hard retention from the start. To produce signal for the scorer, we generate supervised samples during training, a technique we call recovery. We compare SSA with recurrent models, bounded-memory attention methods, and full-attention Transformers across retrieval, variable tracking, multi-hop reasoning, and language modeling. On our retrieval and reasoning benchmarks, SSA matches or comes within a few points of full attention on most tasks, far outperforms a Transformer with the same readable budget on every long-context retrieval task we evaluate, and matches or outperforms one with about 4 times that budget, while using constant inference memory. The largest remaining gap to full attention at small language model scale is on RULER. SSA makes a fixed number of tokens useful over a longer context, and since it reads memory with standard attention, we propose that it can be stacked with KV cache eviction methods. We also pretrain and post-train 400M-parameter models and measure how SSA's training and inference costs scale with context length and model size. Together, these experiments examine the capabilities and limitations of learned memory retention for long-context sequence modeling.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.33625-state-space-attention-learning-context-dependent.md"
+  },
+  {
+   "id": "2611.32002",
+   "title": "Change the Base, Change the Game: Rethinking Pan-sharpening",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.889,
+   "published": "2026-11-24",
+   "authors": [
+    "Jeonghyeok Do",
+    "Geunhyuk Youk",
+    "Munchurl Kim"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.32002",
+   "pdf_url": "https://arxiv.org/pdf/2611.32002",
+   "html_url": "https://arxiv.org/html/2611.32002",
+   "code_url": "https://github.com/KAIST-VICLab/PanBase",
+   "hf_url": "https://huggingface.co/papers/2611.32002",
+   "comment": "",
+   "abstract": "Many pan-sharpening (PS) networks reconstruct high-resolution multispectral (HRMS) images by adding learned residuals to 4times-interpolated low-resolution multispectral (LRMS) inputs, incorporating panchromatic (PAN) detail only through these residual corrections. This raises a simple question: Why start with a blurry base when sharp spatial detail is already available? We propose PanBase, a sharper multispectral starting point designed for more effective residual learning. Guided by physical sensor characteristics, PanBase combines PAN spatial detail with LRMS spectral information while enforcing consistency with the LRMS observations under sensor-specific blur. We construct this base without neural network training, estimating only nine coefficients per spectral band through closed-form calibration. Our PanBase can be easily integrated into existing backbones with a global residual skip through two simple changes: (i) replacing the skip base with PanBase and (ii) concatenating it as an additional input. Using each backbone's original training recipe and matched training budgets, PanBase improves most reduced- and full-resolution metrics on WorldView-3, QuickBird, and GaoFen-2, while achieving 4.4times faster training convergence on average. In zero-shot evaluation on WorldView-2, standalone PanBase achieves competitive reconstruction without target-sensor fitting or neural refinement.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.989,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.32002-change-the-base-change-the-game-rethinking-pan.md"
+  },
+  {
+   "id": "2611.33850",
+   "title": "Mitigating Overgeneralization in RND via Spectral Target Design",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 8.85,
+   "published": "2026-11-25",
+   "authors": [
+    "Minseok Jeong",
+    "Yechan Lee",
+    "Hyewon Choi",
+    "Jeongyong Yang",
+    "SooJean Han"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.33850",
+   "pdf_url": "https://arxiv.org/pdf/2611.33850",
+   "html_url": "https://arxiv.org/html/2611.33850",
+   "code_url": "https://github.com/tuuktuc86/RFF-RND",
+   "hf_url": "",
+   "comment": "Accepted to NeurIPS2026",
+   "abstract": "Random Network Distillation (RND) is a scalable novelty signal for RL based on a fixed random target network and a trained predictor. However, it can overgeneralize: the predictor extrapolates the random target off the data manifold, causing novelty scores to collapse on unfamiliar inputs. This paper analyzes this failure through a kernel-theoretic lens. Under a GP target model and an NTK-regime predictor, we show that the RND novelty score is a cross-kernel residual variance: it is governed jointly by the target covariance kernel and the predictor NTK, rather than by either one alone. This identifies overgeneralization as spectral under-excitation. Motivated by this view, we formulate spectral target design as a principle for shaping RND novelty geometry. As a concrete instance, we replace the implicit random-network target with a bandwidth-controlled Random Fourier Feature (RFF) target, redistributing residual signal toward modes less attenuated by the predictor. Experiments on offline D4RL, online Atari, and Fetch manipulation benchmarks show improved novelty discrimination and downstream RL performance. The code for the RL implementation is available at https://github.com/tuuktuc86/RFF-RND.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 2.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.33850-mitigating-overgeneralization-in-rnd-via.md"
+  },
+  {
+   "id": "2611.34920",
+   "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 4.85,
+   "published": "2026-11-25",
+   "authors": [
+    "Qihao Lin",
+    "Guanxu Chen",
+    "Shuhang Zheng",
+    "Xiaoya Lu",
+    "Jingyi Yang",
+    "Terumi Chiba",
+    "Wenyi Yu",
+    "Chao Zhang",
+    "Zhuan Shi",
+    "Jing Shao"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.34920",
+   "pdf_url": "https://arxiv.org/pdf/2611.34920",
+   "html_url": "https://arxiv.org/html/2611.34920",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "28 pages, 5 figures, 6 tables",
+   "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, $μ$-Bench provides a rigorous testbed for shared voice agents.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 3.05,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.34920-bench-benchmarking-multi-user-task-completion-in.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2611.34132",
+   "title": "Agent-as-a-Verifier: From Scores to Evidence for General Verification",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 8.9,
+   "abs_url": "https://arxiv.org/abs/2611.34132"
+  },
+  {
+   "id": "2611.34128",
+   "title": "FoundSurface: Feedforward Ray-Based 3D Scene Surface Reconstruction from Unposed Images",
+   "topic": "多模态与视觉",
+   "venue": "NeurIPS 2026",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2611.34128"
+  },
+  {
+   "id": "2611.34881",
+   "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+   "topic": "多模态与视觉",
+   "venue": "NeurIPS 2026",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2611.34881"
+  },
+  {
+   "id": "2611.34084",
+   "title": "TaCo: Rethinking Correlation for Visual Tracking on Edge Devices",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.65,
+   "abs_url": "https://arxiv.org/abs/2611.34084"
+  },
+  {
+   "id": "2611.34044",
+   "title": "Reliable User Simulation in Complex Multi-Step Workflows",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 8.45,
+   "abs_url": "https://arxiv.org/abs/2611.34044"
+  },
+  {
+   "id": "2611.33842",
+   "title": "SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 8.25,
+   "abs_url": "https://arxiv.org/abs/2611.33842"
+  },
+  {
+   "id": "2611.34821",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 8.15,
+   "abs_url": "https://arxiv.org/abs/2611.34821"
+  },
+  {
+   "id": "2611.33957",
+   "title": "RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 7.75,
+   "abs_url": "https://arxiv.org/abs/2611.33957"
+  }
+ ],
+ "digest_path": "digests/2026-11-29.md",
+ "summary_mode": "manual",
+ "finalized_at": "2026-11-29T09:14:56+08:00"
+}
