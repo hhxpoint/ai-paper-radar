@@ -280,6 +280,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2611.35167": {
+   "date": "2026-11-30",
+   "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2611.35172": {
+   "date": "2026-11-30",
+   "title": "When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2611.34821": {
+   "date": "2026-11-30",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2611.31752": {
+   "date": "2026-11-30",
+   "title": "Separating Measurement Failures from Defence Failures in Split Language-Model Privacy",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": ""
+  },
+  "2611.30723": {
+   "date": "2026-11-30",
+   "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -317,7 +357,12 @@
   "state space attention learning context dependent memory retention": "2611.33625",
   "change the base change the game rethinking pan sharpening": "2611.32002",
   "mitigating overgeneralization in rnd via spectral target design": "2611.33850",
-  "bench benchmarking multi user task completion in shared interaction voice agents": "2611.34920"
+  "bench benchmarking multi user task completion in shared interaction voice agents": "2611.34920",
+  "large language model failures from hallucination to homogenization are different facets of miscalibration": "2611.35167",
+  "when which and what to fork the launch policy design space for llm agents": "2611.35172",
+  "looptitan what does parameter revisit buy a mixture of experts": "2611.34821",
+  "separating measurement failures from defence failures in split language model privacy": "2611.31752",
+  "bisat bidirectionally aligned semantic acoustic tokenization for speech language models": "2611.30723"
  },
- "updated_at": "2026-11-29T09:14:56+08:00"
+ "updated_at": "2026-11-30T10:16:33+08:00"
 }

@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-11-29T09:14:56+08:00",
- "papers_total": 35,
- "digests_total": 7,
+ "updated_at": "2026-11-30T10:16:33+08:00",
+ "papers_total": 40,
+ "digests_total": 8,
  "empty_days": 0,
  "by_topic": {
-  "大模型与推理": 14,
-  "语音与音频": 7,
+  "大模型与推理": 16,
+  "语音与音频": 8,
   "理论、评测与数据": 6,
-  "效率、系统与安全": 3,
-  "多模态与视觉": 3,
-  "强化学习与智能体": 2
+  "效率、系统与安全": 4,
+  "强化学习与智能体": 3,
+  "多模态与视觉": 3
  },
  "by_venue": {
-  "NeurIPS 2026": 6,
+  "NeurIPS 2026": 7,
   "TMLR 2026": 2,
   "NeurIPS 2026 Workshop (GenAI4Health)": 1,
   "NeurIPS 2026 Workshop (LCFM)": 1,
@@ -22,7 +22,7 @@
   "arXiv 预印本（拟投 INTERSPEECH 2027）": 1
  },
  "by_month": {
-  "2026-11": 35
+  "2026-11": 40
  },
- "last_digest": "2026-11-29"
+ "last_digest": "2026-11-30"
 }

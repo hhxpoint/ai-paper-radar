@@ -1,0 +1,266 @@
+{
+ "date": "2026-11-30",
+ "status": "final",
+ "created_at": "2026-11-30T10:11:20+08:00",
+ "updated_at": "2026-11-30T10:16:33+08:00",
+ "window": {
+  "start": "2026-11-26",
+  "end": "2026-11-30"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-26",
+   "end": "2026-11-30"
+  },
+  "arxiv": {
+   "requests": 2,
+   "entries": 179,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 267,
+  "excluded_seen": 3,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 229
+ },
+ "topic_distribution": {
+  "大模型与推理": 87,
+  "多模态与视觉": 58,
+  "理论、评测与数据": 35,
+  "效率、系统与安全": 25,
+  "强化学习与智能体": 16,
+  "语音与音频": 4,
+  "其他": 4
+ },
+ "selected": [
+  {
+   "id": "2611.35167",
+   "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 14.2,
+   "published": "2026-11-25",
+   "authors": [
+    "Tiancheng Hu",
+    "Caiqi Zhang",
+    "Dirk Hovy",
+    "Nigel Collier"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.35167",
+   "pdf_url": "https://arxiv.org/pdf/2611.35167",
+   "html_url": "https://arxiv.org/html/2611.35167",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at NeurIPS 2026 Position Paper Track",
+   "abstract": "We argue that calibration should become a primary evaluation and optimization target for large language models (LLMs). Failures typically studied in isolation, from confident hallucinations and homogenized outputs to inappropriate refusals, can all be understood as different facets of miscalibration. We propose a unified framework distinguishing four types: probabilistic, where generated samples fail to match a specified distribution; semantic, where confidence does not reflect correctness; distributional, where outputs underrepresent the range of valid responses; and metacognitive, where models misjudge their own competence. The stakes are particularly high in agentic settings, where miscalibrated decisions can affect subsequent actions and the outcome of an entire task. We argue that calibration is essential for evaluating not only what models can do, but also how reliably they do it. We call for calibration metrics to become standard in benchmark reporting, for training methods that preserve uncertainty and diversity, and for interaction designs that communicate model confidence to downstream decision-makers.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.35167-large-language-model-failures-from-hallucination.md"
+  },
+  {
+   "id": "2611.35172",
+   "title": "When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.75,
+   "published": "2026-11-25",
+   "authors": [
+    "Zirui Wang",
+    "Mohamed M. Kassem",
+    "Adam Barker"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.35172",
+   "pdf_url": "https://arxiv.org/pdf/2611.35172",
+   "html_url": "https://arxiv.org/html/2611.35172",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "7 pages, 4 figures. Presented at the ACM Symposium on Cloud Computing (SoCC 2026), Singapore",
+   "abstract": "Agents built on LLMs are becoming a major workload for inference-serving systems. Because a single attempt often fails, operators run many replicas of the same agent on each task. Each replica, however, is a stateful stream whose context grows over time. When many such streams share an engine, they can exhaust its fixed KV-cache memory and hit the memory wall: the entire batch slows down. We argue that the missing control layer lies at the client: when to start each agent and from what state. We propose a launch policy that paces admission by running leaders first, publishes milestones from their trajectories as checkpoints, and then releases followers by forking from selected checkpoints. On SWE-bench Verified, across more than 200 graded runs, we compare our leader-follower policy with fixed-window launches under the same live-concurrency cap. On our main task, for batches of 64 agents, even when fixed-window uses its fastest tested concurrency cap of 26, our policy reduces batch completion time by 20% and yields 1.36 times the solves per lane-hour, with similar mean resolve rates. For a larger batch of 128 agents with a concurrency cap of 32, switching to our policy reduces completion time by 37% and yields 1.7 times the solves per lane-hour. These gains come from the complete policy, and the comparisons do not isolate the contributions of checkpoint inheritance and selection. Everything runs client-side on an unmodified engine.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.35172-when-which-and-what-to-fork-the-launch-policy.md"
+  },
+  {
+   "id": "2611.34821",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 8.15,
+   "published": "2026-11-25",
+   "authors": [
+    "Zichen Tian",
+    "Yudong Lu",
+    "Xuansheng Wu",
+    "Na Zou",
+    "Xia Hu",
+    "Guanchu Wang",
+    "Qianru Sun"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.34821",
+   "pdf_url": "https://arxiv.org/pdf/2611.34821",
+   "html_url": "https://arxiv.org/html/2611.34821",
+   "code_url": "https://github.com/datamllab/LoopTitan",
+   "hf_url": "",
+   "comment": "45 pages. Phase 1 technical report. Project page: https://datamllab.github.io/LoopTitan/ ; code: https://github.com/datamllab/LoopTitan ; models: https://huggingface.co/NaturalScale",
+   "abstract": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.25,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.34821-looptitan-what-does-parameter-revisit-buy-a.md"
+  },
+  {
+   "id": "2611.31752",
+   "title": "Separating Measurement Failures from Defence Failures in Split Language-Model Privacy",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 7.101,
+   "published": "2026-11-24",
+   "authors": [
+    "Georgios Politis",
+    "Evangelos Pappas"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.31752",
+   "pdf_url": "https://arxiv.org/pdf/2611.31752",
+   "html_url": "https://arxiv.org/html/2611.31752",
+   "code_url": "https://github.com/setloop-io/Separating-Measurement-Failures-from-Defence-Failures-in-Split-Language-Model-Privacy",
+   "hf_url": "https://huggingface.co/papers/2611.31752",
+   "comment": "",
+   "abstract": "Split-training privacy evaluations fail through distinct mechanisms. Evaluators can overlook an exposed gradient channel, align reconstructions against shifted labels, or deploy uncalibrated probes before testing a candidate defence, while calibrated attacks can also refute real defences. Separating these failure modes alters which claims survive. We conduct a retrospective evidentiary reanalysis across four split-LLM campaigns and two cross-cutting scope checks covering host key custody and variational mutual-information bounds, mapping every recorded claim to one of five admissibility states (breach, non-detection, undetermined coverage, invalid measurement, or out-of-scope inference). Across a 19-configuration exploration, only four of 24 required probes qualified, yet those four calibrated probes still established qualified privacy breaches in 13 configurations, while utility or learning-gain failures eliminated the remaining 6. In a seven-cell defence-redesign pilot, 2 quantised configurations failed utility gates, calibrated next-byte structure probes breached the 0.02 gate on all 7 cells (0.097 to 0.112), and qualified punctuation-property probes reached 0.79 to 0.89, yielding 4 failed and 3 undetermined composite privacy assessments (the latter from marginal null-band excursions on punctuation bindings). Negative evidence against both defence families remains intact. Scope checks further show that shared-key orthogonal wrappers protect passive network captures without hiding activations from a compromised restoring host, and why near-zero variational lower bounds leave worst-case leakage unconstrained. Rerunnable scripts verify 1,522 checks across 122 SHA-256-pinned artifacts while preserving each campaign's native seed intervals and retrospective boundaries.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 2.9,
+    "hf": 1.751,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.31752-separating-measurement-failures-from-defence.md"
+  },
+  {
+   "id": "2611.30723",
+   "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 3.798,
+   "published": "2026-11-23",
+   "authors": [
+    "Y. Lu",
+    "L. Wang",
+    "S. Okada"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.30723",
+   "pdf_url": "https://arxiv.org/pdf/2611.30723",
+   "html_url": "https://arxiv.org/html/2611.30723",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2611.30723",
+   "comment": "",
+   "abstract": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objectives, and existing approaches typically align acoustic representations to fixed semantic targets from a frozen teacher. We propose Bidirectionally Aligned Semantic-Acoustic Tokenization (BiSAT), a unified tokenization framework with separate acoustic and semantic branches aligned by a shared-index mechanism. This design learns acoustic and semantic representations in separate continuous spaces while producing a single discrete code sequence, and it jointly optimizes both encoders without relying on fixed semantic teacher targets. Based on BiSAT, we develop BiSAT-TTS, a zero-shot text-to-speech system comprising an autoregressive text-speech LM and a conditional flow-matching acoustic decoder. Reconstruction, downstream understanding, and diagnostic analyses show that BiSAT effectively preserves semantic and acoustic information in the code stream, performs well on in-the-wild and out-of-domain speech, and learns complementary codebook representations. The frozen-code understanding results also support its feasibility and potential for code-based reward modeling in reinforcement learning post-training. BiSAT-TTS performs comparably to state-of-the-art speech LM-based TTS baselines with less training data, further supporting BiSAT's effectiveness for speech language modeling. The audio demos are available at https://seekmind-lab.github.io/bisat-demo.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 0.0,
+    "hf": 1.248,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-11/2611.30723-bisat-bidirectionally-aligned-semantic-acoustic.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2611.30494",
+   "title": "Revisiting LLMs as Context Engineers",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.828,
+   "abs_url": "https://arxiv.org/abs/2611.30494"
+  },
+  {
+   "id": "2611.33093",
+   "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.751,
+   "abs_url": "https://arxiv.org/abs/2611.33093"
+  },
+  {
+   "id": "2611.34466",
+   "title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.75,
+   "abs_url": "https://arxiv.org/abs/2611.34466"
+  },
+  {
+   "id": "2611.33143",
+   "title": "ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2611.33143"
+  },
+  {
+   "id": "2611.35455",
+   "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2611.35455"
+  },
+  {
+   "id": "2611.35153",
+   "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.55,
+   "abs_url": "https://arxiv.org/abs/2611.35153"
+  },
+  {
+   "id": "2611.34928",
+   "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 7.5,
+   "abs_url": "https://arxiv.org/abs/2611.34928"
+  },
+  {
+   "id": "2611.34907",
+   "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.4,
+   "abs_url": "https://arxiv.org/abs/2611.34907"
+  }
+ ],
+ "digest_path": "digests/2026-11-30.md",
+ "summary_mode": "manual",
+ "finalized_at": "2026-11-30T10:16:33+08:00"
+}
