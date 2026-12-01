@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-01",
+ "status": "final",
+ "created_at": "2026-12-01T10:40:34+08:00",
+ "updated_at": "2026-12-01T10:43:24+08:00",
+ "window": {
+  "start": "2026-11-27",
+  "end": "2026-12-01"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-27",
+   "end": "2026-12-01"
+  },
+  "arxiv": {
+   "requests": 3,
+   "entries": 820,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 877,
+  "excluded_seen": 3,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 839
+ },
+ "topic_distribution": {
+  "大模型与推理": 314,
+  "多模态与视觉": 198,
+  "理论、评测与数据": 135,
+  "强化学习与智能体": 69,
+  "效率、系统与安全": 59,
+  "其他": 38,
+  "语音与音频": 26
+ },
+ "selected": [
+  {
+   "id": "2611.36834",
+   "title": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 11.3,
+   "published": "2026-11-27",
+   "authors": [
+    "Pengna Li",
+    "Kangyi Wu",
+    "Yucheng Wang",
+    "Xiaolin Zhou",
+    "Kailin Lyu",
+    "Xihan Ma",
+    "Yance Fang",
+    "Zhizhong Su",
+    "Nanning Zheng"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.36834",
+   "pdf_url": "https://arxiv.org/pdf/2611.36834",
+   "html_url": "https://arxiv.org/html/2611.36834",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Under Review For ICLR 2027",
+   "abstract": "Generalist navigation requires diverse perceptual and reasoning capabilities to support tasks such as instruction following and object search. Recent generalist navigation models typically learn these capabilities within an end-to-end policy, so adding or improving individual capabilities can require further training of the navigation model. We argue that a navigation decision model need not master every capability itself; it can instead use independently pretrained specialist models as external tools to expand navigation capabilities without retraining the decision model. We present HoloNav-0, a unified navigation architecture that combines generalist learning with modular extensibility. We train a single decision policy jointly for route following and object search and use specialist foundation models as external tools that can be replaced independently without retraining the policy. Perception tools recover missing depth and reconstruct panoramic context, foresight tools generate future observations conditioned on candidate moves, and verification tools ground targets to validate the decision model's stopping proposals. This separation offers two benefits. First, compatible tool backends can be replaced or upgraded while keeping the decision model fixed, providing a path to benefiting from advances in specialist models. Second, perception tools enable one checkpoint to operate across panoramic and forward-facing RGB and RGB-D configurations without sensor-specific fine-tuning. HoloNav-0 achieves competitive performance in both vision-and-language navigation and object-goal navigation with one shared decision model. Specifically, it attains success rates of 71.6% on R2R-CE val-unseen and 56.7% on HM3D-OVON val-unseen.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.36834-holonav-0-specialist-foundation-models-as-tools.md"
+  },
+  {
+   "id": "2611.37423",
+   "title": "Comments on \"Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process\"",
+   "topic": "理论、评测与数据",
+   "venue": "TPAMI 2023",
+   "score": 11.2,
+   "published": "2026-11-27",
+   "authors": [
+    "Jack Sandberg",
+    "Morteza Haghir Chehreghani"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.37423",
+   "pdf_url": "https://arxiv.org/pdf/2611.37423",
+   "html_url": "https://arxiv.org/html/2611.37423",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "6 pages. Comment on Lu et al., IEEE TPAMI 45(9):11283-11296, 2023, doi:10.1109/TPAMI.2023.3264741, and its revision arXiv:2205.14090v2",
+   "abstract": "Lu et al. (2023) proposed Ensemble Gaussian Process Thompson Sampling (EGP-TS) for Bayesian Optimization and derived bounds on the Bayesian regret in three settings: a standard sequential setting, an asynchronously parallel setting, and a synchronously parallel setting. In this paper, we show that the proof for the standard sequential setting does not hold due to multiple issues and that a recent revision (Lu et al., 2026) does not resolve these issues. Consequently, the proofs for the parallel settings are also invalidated.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.0
+   },
+   "note_path": "papers/2026-12/2611.37423-comments-on-surrogate-modeling-for-bayesian.md"
+  },
+  {
+   "id": "2611.37670",
+   "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 11.1,
+   "published": "2026-11-27",
+   "authors": [
+    "Kangcheng Luo",
+    "Weijia Zhang",
+    "Jue Zhang",
+    "Yiming Jia",
+    "Zhe Li",
+    "Xuzheng Chen",
+    "Chenglei Shen",
+    "Shuheng Cao",
+    "Hongyi Du",
+    "Yijie Lu",
+    "Xingyuan Lu",
+    "Zhenwei An"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.37670",
+   "pdf_url": "https://arxiv.org/pdf/2611.37670",
+   "html_url": "https://arxiv.org/html/2611.37670",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters. Existing methods either consolidate this experience into a single shared Skill or maintain a library of Skills, each revised with feedback from the tasks that invoke it. Tasks sharing a Skill, however, often fail for different reasons, so each revision mixes unrelated errors and a rule that fixes one error interferes with other tasks. We argue that error categories are the natural unit for organizing and revising Skills, because failures that share an error call for the same correction. Since these errors vary across environments and only surface during execution, we propose SkillACE, which induces an adaptive error taxonomy from observed failures and pairs each category with one fine-grained Skill revised only with that category's failures. Because this pairing persists throughout evolution, the correction for each error accumulates in its own Skill. On four agentic benchmarks, SkillACE outperforms all compared baselines, improving the average score by 11.5 points over using no Skill, and its Skills transfer effectively to other LLMs. These results establish the adaptive error taxonomy as an effective unit for accumulating agent experience.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 8.55,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.37670-skillace-fine-grained-agent-skill-evolution-via.md"
+  },
+  {
+   "id": "2611.36564",
+   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 9.2,
+   "published": "2026-11-26",
+   "authors": [
+    "Weichen Fan",
+    "Kairui Hu",
+    "Haiwen Diao",
+    "Siyuan Hu",
+    "Ziyi Wang",
+    "Ziqi Huang",
+    "Ziwei Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.36564",
+   "pdf_url": "https://arxiv.org/pdf/2611.36564",
+   "html_url": "https://arxiv.org/html/2611.36564",
+   "code_url": "https://github.com/WeichenFan/LEAP",
+   "hf_url": "https://huggingface.co/papers/2611.36564",
+   "comment": "",
+   "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embodiment constraints from user preferences. An objective selects one member of the set, which is checked against the same specification before the robot moves, using exact interval arithmetic and, optionally, the Lean kernel; the check covers only what the family states. Lean thus serves as a unified representation of actions. We instantiate it in LEAP-Harness, which writes feasible actions in Lean from observations and an instruction, then samples verified joint commands. We validate its effectiveness on RoboDojo, RoboCasa365, and LIBERO-Pro.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 5.0,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.36564-leap-lean-as-policy-for-verifiable-robot-control.md"
+  },
+  {
+   "id": "2611.36990",
+   "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+   "topic": "语音与音频",
+   "venue": "EMNLP 2026",
+   "score": 8.05,
+   "published": "2026-11-27",
+   "authors": [
+    "Zinuo Li",
+    "Yongxin Guo",
+    "Xin Li",
+    "Hao Tan",
+    "Zhao Zhong",
+    "Liefeng Bo",
+    "Mohammed Bennamoun",
+    "Farid Boussaid",
+    "Qiuhong Ke"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.36990",
+   "pdf_url": "https://arxiv.org/pdf/2611.36990",
+   "html_url": "https://arxiv.org/html/2611.36990",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "EMNLP 2026 SAC Highlight Award",
+   "abstract": "Video captioning directly reflects a Video Large Language Model's perception, making caption fidelity a strong proxy for audio-visual grounding. Existing approaches often rely on costly annotations or stronger external teachers, limiting scalability. In this paper, we instead explore whether a VideoLLM can improve its own captions by exploiting structure already present within the model through self-supervision. Our exploration builds on two asymmetries we observe in current VideoLLMs. The first is a task asymmetry: captioning requires broad open-ended perception, whereas question answering narrows reasoning to specific dimensions. The second is an information asymmetry: the same model reasons more reliably with richer context or higher-fidelity audio-visual inputs. Motivated by these observations, we propose SODA (Self-Supervised On-Policy Distillation via Dual-Stream Auditing), a framework that enables a VideoLLM to critique and refine its own captions. A student first produces an initial caption from a low-budget video view, followed by a dual-stream audit: a Caption QA Stream identifies factual errors, and a Video QA Stream detects omitted content. Conditioned on this Revision QA Bank, a teacher using a larger input budget rewrites the caption, and the refined outputs are distilled back into the student. Experiments suggest that, despite training only on the captioning objective, SODA improves caption fidelity, reduces hallucination, and remains competitive on general video understanding.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 2.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.36990-self-supervised-on-policy-distillation-for-omni.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2611.38531",
+   "title": "Rethinking Task Success for Embodied LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.7,
+   "abs_url": "https://arxiv.org/abs/2611.38531"
+  },
+  {
+   "id": "2611.38183",
+   "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.45,
+   "abs_url": "https://arxiv.org/abs/2611.38183"
+  },
+  {
+   "id": "2611.35081",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.15,
+   "abs_url": "https://arxiv.org/abs/2611.35081"
+  },
+  {
+   "id": "2611.37158",
+   "title": "Beyond Sharpening: Proper Scoring Policy Optimization for Online LLM Reasoning",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2611.37158"
+  },
+  {
+   "id": "2611.37799",
+   "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2611.37799"
+  },
+  {
+   "id": "2611.37854",
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2611.37854"
+  },
+  {
+   "id": "2611.38407",
+   "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2611.38407"
+  },
+  {
+   "id": "2611.38540",
+   "title": "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2611.38540"
+  }
+ ],
+ "digest_path": "digests/2026-12-01.md",
+ "summary_mode": "manual",
+ "finalized_at": "2026-12-01T10:43:24+08:00"
+}

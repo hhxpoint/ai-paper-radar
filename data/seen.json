@@ -320,6 +320,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2611.36834": {
+   "date": "2026-12-01",
+   "title": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2611.37423": {
+   "date": "2026-12-01",
+   "title": "Comments on \"Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process\"",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "TPAMI 2023"
+  },
+  "2611.37670": {
+   "date": "2026-12-01",
+   "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2611.36564": {
+   "date": "2026-12-01",
+   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2611.36990": {
+   "date": "2026-12-01",
+   "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "EMNLP 2026"
   }
  },
  "titles": {
@@ -362,7 +402,12 @@
   "when which and what to fork the launch policy design space for llm agents": "2611.35172",
   "looptitan what does parameter revisit buy a mixture of experts": "2611.34821",
   "separating measurement failures from defence failures in split language model privacy": "2611.31752",
-  "bisat bidirectionally aligned semantic acoustic tokenization for speech language models": "2611.30723"
+  "bisat bidirectionally aligned semantic acoustic tokenization for speech language models": "2611.30723",
+  "holonav 0 specialist foundation models as tools for generalist navigation": "2611.36834",
+  "comments on surrogate modeling for bayesian optimization beyond a single gaussian process": "2611.37423",
+  "skillace fine grained agent skill evolution via an adaptive error taxonomy": "2611.37670",
+  "leap lean as policy for verifiable robot control": "2611.36564",
+  "self supervised on policy distillation for omni modal video captioning": "2611.36990"
  },
- "updated_at": "2026-11-30T10:16:33+08:00"
+ "updated_at": "2026-12-01T10:43:24+08:00"
 }
