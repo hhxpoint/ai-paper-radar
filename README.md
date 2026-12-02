@@ -164,3 +164,12 @@ python scripts/paper_radar.py check --strict         # 发布前检查仓库内�
 ## License
 
 MIT © 2026 hhxpoint
+
+<!-- project-chart:start -->
+
+## Commit History
+
+<a href="assets/commit-history.svg"><img src="assets/commit-history.svg" alt="Cumulative commit history of hhxpoint/ai-paper-radar" width="100%"></a>
+
+<sub>Cumulative commits · generated from git history on 2026-12-02</sub>
+<!-- project-chart:end -->
