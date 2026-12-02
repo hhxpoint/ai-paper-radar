@@ -400,6 +400,46 @@
     "其他"
    ],
    "venue": ""
+  },
+  "2612.01196": {
+   "date": "2026-12-03",
+   "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.00761": {
+   "date": "2026-12-03",
+   "title": "Knowing Without Saying: How Contextual Evidence Survives but Fails to Surface in Transformers",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.02145": {
+   "date": "2026-12-03",
+   "title": "Do Models Fail to Understand Images, or Do Benchmarks Fail to Understand Models? Probing Image Utility and Understanding in MNER",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.00671": {
+   "date": "2026-12-03",
+   "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.01470": {
+   "date": "2026-12-03",
+   "title": "Speaker Separation via Audio Language Modeling",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "Interspeech 2026"
   }
  },
  "titles": {
@@ -452,7 +492,12 @@
   "edits without abilities weight space programming on a small vision language model": "2611.39858",
   "sampler replay train the sampler not the trainer in reinforcement learning with verifiable rewards": "2611.41862",
   "native position reindexing for sparse attention": "2611.37952",
-  "what makes decoder based sentence embeddings strong rethinking encoder and decoder architectures for sentence embeddings": "2611.41554"
+  "what makes decoder based sentence embeddings strong rethinking encoder and decoder architectures for sentence embeddings": "2611.41554",
+  "vishingarena evaluating role dependent safety of ai agents under social engineering attacks": "2612.01196",
+  "knowing without saying how contextual evidence survives but fails to surface in transformers": "2612.00761",
+  "do models fail to understand images or do benchmarks fail to understand models probing image utility and understanding in mner": "2612.02145",
+  "breaking data bottlenecks in hyperspectral remote sensing the ofa hsi dataset": "2612.00671",
+  "speaker separation via audio language modeling": "2612.01470"
  },
- "updated_at": "2026-12-02T10:13:05+08:00"
+ "updated_at": "2026-12-03T02:13:21+08:00"
 }

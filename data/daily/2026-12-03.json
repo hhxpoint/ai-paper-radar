@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-03",
+ "status": "final",
+ "created_at": "2026-12-03T02:12:32+08:00",
+ "updated_at": "2026-12-03T02:13:21+08:00",
+ "window": {
+  "start": "2026-11-29",
+  "end": "2026-12-03"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-29",
+   "end": "2026-12-03"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1617,
+  "excluded_seen": 3,
+  "excluded_negative": 38,
+  "excluded_short": 0,
+  "pool": 1576
+ },
+ "topic_distribution": {
+  "大模型与推理": 594,
+  "多模态与视觉": 394,
+  "理论、评测与数据": 265,
+  "效率、系统与安全": 121,
+  "强化学习与智能体": 91,
+  "其他": 57,
+  "语音与音频": 54
+ },
+ "selected": [
+  {
+   "id": "2612.01196",
+   "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 13.95,
+   "published": "2026-12-01",
+   "authors": [
+    "Jeongmin Lee",
+    "Seung Yun",
+    "Jinxia Huang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.01196",
+   "pdf_url": "https://arxiv.org/pdf/2612.01196",
+   "html_url": "https://arxiv.org/html/2612.01196",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI-27 (AI Alignment Track)",
+   "abstract": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model and assessed in a single interaction setup. We argue instead that AI safety must also be evaluated with respect to the role an AI occupies within an interaction. To study this, we introduce VishingArena, an adversarial multi-turn social-engineering environment in which an attacker attempts to manipulate a principal simulator into disclosing sensitive information or authorizing consequential actions. Within this environment, we vary the AI's position in the interaction---whether it directly faces the attacker, acts on instructions relayed by the principal, or intervenes in an ongoing attacker-principal exchange---while holding the underlying model, principal, and attack objective fixed. This design enables us to evaluate whether safety behavior remains consistent across interaction configurations and to characterize role-dependent safety failures. In particular, VishingArena instantiates the obedience-protection dilemma---obeying a principal's immediate instructions versus protecting their underlying interests when those instructions may have been shaped by adversarial manipulation---and lets us locate where the resulting risk actually concentrates. Evaluating AI systems across interaction roles is therefore necessary for assessing the safety of agentic systems that act within consequential human interactions.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.01196-vishingarena-evaluating-role-dependent-safety-of.md"
+  },
+  {
+   "id": "2612.00761",
+   "title": "Knowing Without Saying: How Contextual Evidence Survives but Fails to Surface in Transformers",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 11.2,
+   "published": "2026-12-01",
+   "authors": [
+    "Ruochen Jin",
+    "Tianyu Pang",
+    "Chenxi Lin",
+    "Lei Hsiung",
+    "Jun Jie Ou Yang",
+    "Tao Wen",
+    "Yujun Yan",
+    "Yaoqing Yang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.00761",
+   "pdf_url": "https://arxiv.org/pdf/2612.00761",
+   "html_url": "https://arxiv.org/html/2612.00761",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Published in NeurIPS 2026",
+   "abstract": "Large language models frequently ignore in-context evidence that contradicts their parametric priors, producing answers that reflect default beliefs rather than the supplied passage, a phenomenon termed knowledge conflict. This failure is commonly attributed to insufficient encoding of the contextual signal. We challenge this explanation. Through systematic, layer-by-layer analysis in a controlled multi-hop question-answering setting, we show that models can favor the context-supported answer in their intermediate representations, yet suppress it in the final layers before generation. We term this late-layer reversal: the representational support for the evidence answer rises through the middle layers, then collapses in the final approximately 40% of the network. To explain this phenomenon, we identify a Dual-Track computational structure within the transformer's hidden state. A knowledge direction, recovered by a learned linear probe, makes answer-related information linearly readable; a nearly orthogonal output direction, aligned with the unembedding geometry, determines the model's prediction. Interventions along the knowledge direction have much weaker effects than those along the output direction: targeted suppression of prior-restoring computation makes the model prefer the contextual answer over the prior in 96.9% of collapse cases. Our findings across nine model-dataset combinations show that knowledge conflict failures can arise after contextual evidence has entered the model's computation, when the generation pathway restores the prior answer.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.00761-knowing-without-saying-how-contextual-evidence.md"
+  },
+  {
+   "id": "2612.02145",
+   "title": "Do Models Fail to Understand Images, or Do Benchmarks Fail to Understand Models? Probing Image Utility and Understanding in MNER",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.26,
+   "published": "2026-12-01",
+   "authors": [
+    "Shakib Yazdani",
+    "Bela Gipp",
+    "Jan Philip Wahle"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.02145",
+   "pdf_url": "https://arxiv.org/pdf/2612.02145",
+   "html_url": "https://arxiv.org/html/2612.02145",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "EACL 2027 (main)",
+   "abstract": "Research on multimodal named entity recognition (MNER) has largely focused on methods for resolving image-text mismatch, often reporting that text-only baselines are not competitive and that multimodal models lack visual understanding. We argue that this conclusion is partly an artifact of task design. We revisit the role of the visual modality using six multimodal large language models (MLLMs), comparing text-only, image-only, and image+text inputs on three datasets. Our results show that images barely affect performance in these textually dense Twitter datasets. Across three popular multimodal benchmarks, namely Twitter15, Twitter17, and MNER-MI, we find that textual examples are usually sufficient to identify entities, and only a small fraction of examples contain images necessary for disambiguation. Replacing an image with a random one leaves model performance essentially unchanged, and image-text fine-tuning improves only marginally over text-only, indicating that models rely on image content far less than assumed. A human study on 500 samples confirms that more than ninety percent of the images are not necessary for MNER, with only a small subset adding signal.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 7.71,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.02145-do-models-fail-to-understand-images-or-do.md"
+  },
+  {
+   "id": "2612.00671",
+   "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.15,
+   "published": "2026-12-01",
+   "authors": [
+    "Sirui Wang",
+    "Jiang He",
+    "Zhenghang Yuan",
+    "Shanwen Wang",
+    "Xin Sun",
+    "Xiao Xiang Zhu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.00671",
+   "pdf_url": "https://arxiv.org/pdf/2612.00671",
+   "html_url": "https://arxiv.org/html/2612.00671",
+   "code_url": "https://github.com/zhu-xlab/OFA-HSI",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 7.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.00671-breaking-data-bottlenecks-in-hyperspectral.md"
+  },
+  {
+   "id": "2612.01470",
+   "title": "Speaker Separation via Audio Language Modeling",
+   "topic": "语音与音频",
+   "venue": "Interspeech 2026",
+   "score": 8.0,
+   "published": "2026-12-01",
+   "authors": [
+    "Luca A. Lanzendörfer",
+    "Constantin Pinkl",
+    "Florian Grötschla",
+    "Roger Wattenhofer"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.01470",
+   "pdf_url": "https://arxiv.org/pdf/2612.01470",
+   "html_url": "https://arxiv.org/html/2612.01470",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at Interspeech 2026",
+   "abstract": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain. LlaSep generates per-speaker codec token streams in a single decoding pass, conditioned on the tokenized mixture and semantic features from a pretrained speech encoder. LlaSep is trained via supervised fine-tuning on ground-truth speaker tokens from a large-scale synthetic multilingual conversation dataset spanning seven languages and 15k hours. Evaluation on LibriCSS and CallHome demonstrates competitive separation and diarization performance and substantially higher audio quality compared to previous baselines, demonstrating that token-level language modeling is a viable paradigm for multi-speaker speech processing.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 1.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.01470-speaker-separation-via-audio-language-modeling.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.00917",
+   "title": "Can VLMs Reason When to Stop for Human Safety?",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.148,
+   "abs_url": "https://arxiv.org/abs/2612.00917"
+  },
+  {
+   "id": "2612.01162",
+   "title": "NegSep: Analyzing and Mitigating Background Shortcuts in Negative-Label Zero-Shot OOD Detection",
+   "topic": "多模态与视觉",
+   "venue": "NeurIPS 2026",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.01162"
+  },
+  {
+   "id": "2612.00604",
+   "title": "Benchmarking Continual Learning in Orchestration Agents",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.00604"
+  },
+  {
+   "id": "2612.02039",
+   "title": "Point2RBox++: Revisiting Point-Supervised Oriented Object Detection",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.02039"
+  },
+  {
+   "id": "2612.02077",
+   "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.02077"
+  },
+  {
+   "id": "2612.01434",
+   "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.85,
+   "abs_url": "https://arxiv.org/abs/2612.01434"
+  },
+  {
+   "id": "2612.01291",
+   "title": "Beyond a Single Score: No-reference Multi-dimensional Geometric Quality Assessment of Denoised Point Clouds",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.01291"
+  },
+  {
+   "id": "2612.02056",
+   "title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.02056"
+  }
+ ],
+ "digest_path": "digests/2026-12-03.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-03T02:13:21+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.01196",
+   "2612.00761",
+   "2612.02145",
+   "2612.00671",
+   "2612.01470"
+  ],
+  "at": "2026-12-03T02:13:21+08:00"
+ }
+}
