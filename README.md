@@ -161,10 +161,6 @@ python scripts/paper_radar.py check --strict         # 发布前检查仓库内�
 | [venues/top-venues.md](venues/top-venues.md) | 主流 AI 顶会与期刊官方入口表 |
 | [venues/reading-list.md](venues/reading-list.md) | 值得优先补课的经典论文清单 |
 
-## License
-
-MIT © 2026 hhxpoint
-
 <!-- project-chart:start -->
 
 ## Commit History
@@ -173,3 +169,8 @@ MIT © 2026 hhxpoint
 
 <sub>Cumulative commits · generated from git history on 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## License
+
+MIT © 2026 hhxpoint
+
