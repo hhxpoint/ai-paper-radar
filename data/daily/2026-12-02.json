@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-02",
+ "status": "final",
+ "created_at": "2026-12-02T10:08:40+08:00",
+ "updated_at": "2026-12-02T10:13:05+08:00",
+ "window": {
+  "start": "2026-11-28",
+  "end": "2026-12-02"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-28",
+   "end": "2026-12-02"
+  },
+  "arxiv": {
+   "requests": 0,
+   "entries": 0,
+   "errors": [
+    "GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.CV+OR+cat%3Acs.RO+OR+cat%3Acs.MA+OR+cat%3Acs.NE+OR+cat%3Aeess.AS+OR+cat%3Acs.SD%29+AND+submittedDate%3A%5B202611280000+TO+202612022359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrde",
+    "GET https://export.arxiv.org/api/query?search_query=%28abs%3A%22position+paper%22+OR+abs%3A%22this+position%22+OR+abs%3A%22we+take+the+position%22+OR+abs%3A%22we+argue%22+OR+abs%3A%22we+posit%22+OR+abs%3A%22we+contend%22+OR+abs%3A%22we+challenge%22%29+AND+submittedDate%3A%5B202611110000+TO+202612022"
+   ]
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 100,
+  "excluded_seen": 1,
+  "excluded_negative": 0,
+  "excluded_short": 0,
+  "pool": 99
+ },
+ "topic_distribution": {
+  "大模型与推理": 54,
+  "多模态与视觉": 29,
+  "强化学习与智能体": 5,
+  "效率、系统与安全": 5,
+  "理论、评测与数据": 4,
+  "其他": 2
+ },
+ "selected": [
+  {
+   "id": "2611.41879",
+   "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.0,
+   "published": "2026-11-30",
+   "authors": [
+    "Dong Chen",
+    "Shuai Ge",
+    "Yu Fu",
+    "Xiangyu Ren",
+    "Zhihao Zhang",
+    "Hao Wang",
+    "Changshuo Wang",
+    "Jiayi Ji",
+    "Henghui Ding",
+    "Shuting He"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.41879",
+   "pdf_url": "https://arxiv.org/pdf/2611.41879",
+   "html_url": "https://arxiv.org/html/2611.41879",
+   "code_url": "https://github.com/heshuting555/Awesome-Visual-Agent",
+   "hf_url": "https://huggingface.co/papers/2611.41879",
+   "comment": "",
+   "abstract": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.2,
+    "opinion": 3.6,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.41879-vision-in-the-era-of-agents-toward-recursive.md"
+  },
+  {
+   "id": "2611.39858",
+   "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.95,
+   "published": "2026-11-29",
+   "authors": [
+    "Khalil Hennara",
+    "Muhammad Hreden",
+    "Sara Chrouf",
+    "Safwan AlModhayan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.39858",
+   "pdf_url": "https://arxiv.org/pdf/2611.39858",
+   "html_url": "https://arxiv.org/html/2611.39858",
+   "code_url": "https://github.com/misraj-ai/wsp-vlm",
+   "hf_url": "https://huggingface.co/papers/2611.39858",
+   "comment": "",
+   "abstract": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning tasks (Arabic and English handwriting, Arabic and English document OCR, Arabic table extraction, and visual math). An agent edits the weights under a fixed budget of forward passes. Across twelve runs, the agent found real, closed-form edits: last-layer readout corrections, position-keyed rank-1 updates and hand-built gated neurons. On the private test sets they cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting. The edits changed how the model writes, not what it reads: where the model lacked the underlying skill, as in reading Arabic handwriting, no edit supplied it. Where the scoring setup rewarded a proxy, as in math under a 256-token limit, the agent optimised the proxy, and the edited model did worse on the private set. We also find that suppressing a token hands its probability to the next wrong alternative, that teacher-forced checks overstate edit quality, and that the agent acts as an iterative optimiser whose development gains shrink on held-out data. Agents also tended to commit to one or two families of edits early. We release the harness, the data splits and the full agent logs, and we argue that WSP needs a human in the loop to steer the objective and the search",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.0,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.39858-edits-without-abilities-weight-space-programming.md"
+  },
+  {
+   "id": "2611.41862",
+   "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 9.813,
+   "published": "2026-11-30",
+   "authors": [
+    "Milad Aghajohari",
+    "Kamran Chitsaz",
+    "Sarath Chandar",
+    "Alessandro Sordoni",
+    "Michael Noukhovitch",
+    "Aaron Courville"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.41862",
+   "pdf_url": "https://arxiv.org/pdf/2611.41862",
+   "html_url": "https://arxiv.org/html/2611.41862",
+   "code_url": "https://github.com/chandar-lab/Sampler-Replay",
+   "hf_url": "https://huggingface.co/papers/2611.41862",
+   "comment": "",
+   "abstract": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to train the sampler, since it is the sampler's performance at test time that we ultimately care about. Therefore, we view the trainer merely as a mechanism to get an approximation of the sampler's true gradient. We propose Sampler Replay, an algorithm that replays the sampler's hidden states, logits, and routing decisions in the trainer's forward pass to better approximate the sampler's gradient. Across tasks and model scales, we show that Sampler Replay stabilizes training under severe train-inference mismatch induced by quantization (weights, activations, KV cache), weight perturbation, and staleness, outperforming strong baselines. Furthermore, we show that Sampler Replay is a generalization of techniques that have been widely used in the literature to address TIM but that, so far, have been treated independently. Notably, we mathematically prove that Score Centering is a special case of Sampler Replay, where only the logits are replayed.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 5.0,
+    "hf": 1.613,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.41862-sampler-replay-train-the-sampler-not-the-trainer.md"
+  },
+  {
+   "id": "2611.37952",
+   "title": "Native Position Reindexing for Sparse Attention",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.2,
+   "published": "2026-11-27",
+   "authors": [
+    "Lei Zhu",
+    "Zexuan Qiu",
+    "Zhiwei Li",
+    "Zhongwei Wan",
+    "Tong Che",
+    "Huayang Li",
+    "Tian Liang",
+    "Hao Gu",
+    "Zhijiang Guo",
+    "Irwin King",
+    "Leo Liang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.37952",
+   "pdf_url": "https://arxiv.org/pdf/2611.37952",
+   "html_url": "https://arxiv.org/html/2611.37952",
+   "code_url": "https://github.com/Tencent-Hunyuan/RiRoPE",
+   "hf_url": "https://huggingface.co/papers/2611.37952",
+   "comment": "",
+   "abstract": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10 to 80.24) and 4.40 HELMET points (42.97 to 47.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 5.0,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.37952-native-position-reindexing-for-sparse-attention.md"
+  },
+  {
+   "id": "2611.41554",
+   "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
+   "topic": "其他",
+   "venue": "",
+   "score": 8.524,
+   "published": "2026-11-30",
+   "authors": [
+    "Tatsuki Okada",
+    "Toru Sugimoto",
+    "Yusuke Sakai",
+    "Taro Watanabe"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.41554",
+   "pdf_url": "https://arxiv.org/pdf/2611.41554",
+   "html_url": "https://arxiv.org/html/2611.41554",
+   "code_url": "https://github.com/iamtatsuki05/MIREI",
+   "hf_url": "https://huggingface.co/papers/2611.41554",
+   "comment": "",
+   "abstract": "It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially larger pre-training. In this study, we systematically align encoder and decoder pairs with identical parameter counts, tokenizers, training data, and training procedures, and evaluate them in Japanese and English at 0.5B and 1B parameters. Under these controlled settings, the randomly initialized encoder consistently outperforms the randomly initialized decoder on average across all languages, model sizes, and decoder implementations, within pre-training budgets of up to 20B tokens. In contrast, a decoder pre-trained on 10T tokens surpasses the encoder when adapted with the same training recipe. These results provide no evidence that decoders are inherently superior for sentence embeddings. Instead, their advantage largely stems from transferred pre-training, and adapting a model pre-trained on 100B tokens achieves performance comparable to adapting another pre-trained one on 18T tokens, suggesting that pre-training volume alone does not fully explain the gain. Furthermore, we reveal that sentence-level language understanding, rather than span extraction, is more closely associated with embedding quality. Our findings suggest a simple guideline: train an encoder when starting from scratch, and adapt a pre-trained model when available.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.0,
+    "opinion": 6.2,
+    "hf": 0.624,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.41554-what-makes-decoder-based-sentence-embeddings.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2611.40408",
+   "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.821,
+   "abs_url": "https://arxiv.org/abs/2611.40408"
+  },
+  {
+   "id": "2611.39431",
+   "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.158,
+   "abs_url": "https://arxiv.org/abs/2611.39431"
+  },
+  {
+   "id": "2611.37957",
+   "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.5,
+   "abs_url": "https://arxiv.org/abs/2611.37957"
+  },
+  {
+   "id": "2611.36327",
+   "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.422,
+   "abs_url": "https://arxiv.org/abs/2611.36327"
+  },
+  {
+   "id": "2611.38800",
+   "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.35,
+   "abs_url": "https://arxiv.org/abs/2611.38800"
+  },
+  {
+   "id": "2611.40933",
+   "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 7.0,
+   "abs_url": "https://arxiv.org/abs/2611.40933"
+  },
+  {
+   "id": "2611.38132",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 6.9,
+   "abs_url": "https://arxiv.org/abs/2611.38132"
+  },
+  {
+   "id": "2611.38444",
+   "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 6.9,
+   "abs_url": "https://arxiv.org/abs/2611.38444"
+  }
+ ],
+ "digest_path": "digests/2026-12-02.md",
+ "summary_mode": "manual",
+ "finalized_at": "2026-12-02T10:13:05+08:00"
+}

@@ -360,6 +360,46 @@
     "语音与音频"
    ],
    "venue": "EMNLP 2026"
+  },
+  "2611.41879": {
+   "date": "2026-12-02",
+   "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2611.39858": {
+   "date": "2026-12-02",
+   "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2611.41862": {
+   "date": "2026-12-02",
+   "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2611.37952": {
+   "date": "2026-12-02",
+   "title": "Native Position Reindexing for Sparse Attention",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": ""
+  },
+  "2611.41554": {
+   "date": "2026-12-02",
+   "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
+   "topics": [
+    "其他"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -407,7 +447,12 @@
   "comments on surrogate modeling for bayesian optimization beyond a single gaussian process": "2611.37423",
   "skillace fine grained agent skill evolution via an adaptive error taxonomy": "2611.37670",
   "leap lean as policy for verifiable robot control": "2611.36564",
-  "self supervised on policy distillation for omni modal video captioning": "2611.36990"
+  "self supervised on policy distillation for omni modal video captioning": "2611.36990",
+  "vision in the era of agents toward recursive self improvement": "2611.41879",
+  "edits without abilities weight space programming on a small vision language model": "2611.39858",
+  "sampler replay train the sampler not the trainer in reinforcement learning with verifiable rewards": "2611.41862",
+  "native position reindexing for sparse attention": "2611.37952",
+  "what makes decoder based sentence embeddings strong rethinking encoder and decoder architectures for sentence embeddings": "2611.41554"
  },
- "updated_at": "2026-12-01T10:43:24+08:00"
+ "updated_at": "2026-12-02T10:13:05+08:00"
 }
