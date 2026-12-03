@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-04",
+ "status": "final",
+ "created_at": "2026-12-04T06:06:59+08:00",
+ "updated_at": "2026-12-04T06:07:48+08:00",
+ "window": {
+  "start": "2026-11-30",
+  "end": "2026-12-04"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-11-30",
+   "end": "2026-12-04"
+  },
+  "arxiv": {
+   "requests": 0,
+   "entries": 0,
+   "errors": [
+    "GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.CV+OR+cat%3Acs.RO+OR+cat%3Acs.MA+OR+cat%3Acs.NE+OR+cat%3Aeess.AS+OR+cat%3Acs.SD%29+AND+submittedDate%3A%5B202611300000+TO+202612042359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrde",
+    "GET https://export.arxiv.org/api/query?search_query=%28abs%3A%22position+paper%22+OR+abs%3A%22this+position%22+OR+abs%3A%22we+take+the+position%22+OR+abs%3A%22we+argue%22+OR+abs%3A%22we+posit%22+OR+abs%3A%22we+contend%22+OR+abs%3A%22we+challenge%22%29+AND+submittedDate%3A%5B202611130000+TO+202612042"
+   ]
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 100,
+  "excluded_seen": 0,
+  "excluded_negative": 0,
+  "excluded_short": 0,
+  "pool": 100
+ },
+ "topic_distribution": {
+  "大模型与推理": 43,
+  "多模态与视觉": 36,
+  "理论、评测与数据": 7,
+  "强化学习与智能体": 6,
+  "效率、系统与安全": 5,
+  "语音与音频": 2,
+  "其他": 1
+ },
+ "selected": [
+  {
+   "id": "2612.00173",
+   "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.563,
+   "published": "2026-11-30",
+   "authors": [
+    "Zhaoyang Chu",
+    "Tianyi Zhao",
+    "Shuaiting Li",
+    "Peter O'Hearn",
+    "Mark Harman",
+    "Earl T. Barr",
+    "Federica Sarro",
+    "He Ye"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.00173",
+   "pdf_url": "https://arxiv.org/pdf/2612.00173",
+   "html_url": "https://arxiv.org/html/2612.00173",
+   "code_url": "https://github.com/terminalworld/TerminalWorld-Multimodal",
+   "hf_url": "https://huggingface.co/papers/2612.00173",
+   "comment": "",
+   "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 6.0,
+    "hf": 1.613,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.00173-terminalworld-multimodal-agentic-terminal-use-is.md"
+  },
+  {
+   "id": "2611.31891",
+   "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.263,
+   "published": "2026-11-24",
+   "authors": [
+    "Weisong Liu",
+    "Xiangtai Li",
+    "Haochen Wang",
+    "Haiquan Wen",
+    "Zhaoxiang Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2611.31891",
+   "pdf_url": "https://arxiv.org/pdf/2611.31891",
+   "html_url": "https://arxiv.org/html/2611.31891",
+   "code_url": "https://github.com/Open-OmniCoach/omnicoach",
+   "hf_url": "https://huggingface.co/papers/2611.31891",
+   "comment": "",
+   "abstract": "Training capable omni video agents requires more than diverse question-answer pairs: agents must learn to reliably find, connect, and correct task-relevant evidence in omni-setting. However, we argue that existing data pipelines provide limited control over task-relevant evidence and weak supervision for these capabilities. In this work, we present Open OmniCoach, a new framework for evidence-seeking omni video agents. It contains a high-quality dataset, OmniCoach-240K, and a new agentic reinforcement learning (RL) method, Step-Level Evidence-Guided Policy Optimization (SEPO). For the former, OmniCoach-240K comprises 248.2K interaction trajectories, including 230.7K multi-span trajectories and 17.4K reflection trajectories. We design a three-stage data pipeline by leveraging both fine-grained omni-evidence and the agent's own errors. Meanwhile, compared with other RL baselines, SEPO provides turn-level credit based on improvements in evidence coverage and temporal localization. Applying both trajectory data and the SEPO method, we obtain Open OmniAgent models. The resulting models outperform the baselines across multiple video and audio-visual understanding tasks by significant margins, demonstrating the effectiveness of the Open OmniCoach framework. In particular, Open OmniAgent-30B improves average accuracy over Qwen3-Omni by 6.3 percentage points across nine benchmarks, with gains of 12.2 and 13.3 points on LVOmniBench and LVBench, respectively.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.5,
+    "hf": 1.613,
+    "freshness": 0.2,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2611.31891-open-omnicoach-evidence-enhanced-trajectory.md"
+  },
+  {
+   "id": "2612.02623",
+   "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.124,
+   "published": "2026-12-01",
+   "authors": [
+    "Zonglin Lyu",
+    "Xiaohan Zhang",
+    "Yancheng Zhang",
+    "Guangyu Sun",
+    "Safwan Wshah",
+    "Chen Chen"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.02623",
+   "pdf_url": "https://arxiv.org/pdf/2612.02623",
+   "html_url": "https://arxiv.org/html/2612.02623",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.02623",
+   "comment": "",
+   "abstract": "Cross-view geo-localization (CVGL) matches a street-view query, typically a panorama, to a geo-tagged satellite reference image of the same location. Existing methods primarily address the severe viewpoint gap between the two modalities, but pay much less attention to appearance variation caused by weather and daylight. We model a CVGL image as x=Φ(z,v,a,ξ), where Φ is an image formation function and z denotes location-preserving content, v viewpoint, a appearance, and ξ residual nuisance. This formulation clarifies the learning objective: preserve information about z while reducing sensitivity to the remaining factors. This probabilistic view motivates ProbInfoNCE, which replaces the shared temperature in InfoNCE with a learned pair-dependent scale to account for sample-dependent ambiguity during training. We also introduce CAV-Geo, a large-scale global dataset with appearance variation, with 256K street-view locations and 440K satellite-view images. CAV-Geo further includes a cross-continental split designed to evaluate out-of-distribution generalization. It is the largest CVGL benchmark with explicit weather and daylight variation, and its cross-continental protocol provides a substantially more challenging evaluation setting than existing standard splits. With the same DINOv3 initialization, ProbInfoNCE improves R@1 over InfoNCE by 5.1% on VIGOR cross-area and 13.6% on CVACTrightarrowCVUSA. Appearance augmentation with dual-matrix training and query-to-query alignment further improves R@1 on original VIGOR cross-area queries by 3.0% relative to ProbInfoNCE trained without appearance augmentation. All percentage gains in this paper are computed as ratios to their stated baselines. Project is available https://zonglinl.github.io/ProbInfoNCE/{here}.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 6.7,
+    "hf": 0.624,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.02623-rethinking-cross-view-geo-localization-a.md"
+  },
+  {
+   "id": "2612.02018",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 8.25,
+   "published": "2026-12-01",
+   "authors": [
+    "Chenxing Jiang",
+    "Zihao Yang",
+    "Zhaohai Li",
+    "Xinyu Fang",
+    "Shifeng Liu",
+    "Songtao Jiang",
+    "Shuming Liu",
+    "Xin Zhou",
+    "Zongchuang Zhao",
+    "Zichao Nie",
+    "Sibo Song",
+    "Sirui Zhao"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.02018",
+   "pdf_url": "https://arxiv.org/pdf/2612.02018",
+   "html_url": "https://arxiv.org/html/2612.02018",
+   "code_url": "https://github.com/PrevisWorld/PrevisWorld",
+   "hf_url": "https://huggingface.co/papers/2612.02018",
+   "comment": "",
+   "abstract": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part geometry (L3). The benchmark covers 205 tasks across text, image, and video inputs, varying proxy detail while keeping each task's creative goal fixed. This design supports a systematic evaluation of component capabilities and failure modes across proxy levels. We use an evidence-grounded evaluation protocol to track task requirements from upstream proxy correctness to downstream conditioning fidelity, perceptual realism, and end-to-end task fulfillment. Experiments with eight frontier code agents and six state-of-the-art omni-reference video models reveals how upstream 3D construction, cross-modal prompting, and downstream reference conditioning interact across proxy levels, providing clear design principles for controllable agentic video generation.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 3.05,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.02018-previsworld-benchmarking-agentic-video-creation.md"
+  },
+  {
+   "id": "2612.00215",
+   "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 5.525,
+   "published": "2026-11-30",
+   "authors": [
+    "Zijun Cui",
+    "Weiguo Pian",
+    "Kai Wang",
+    "Saksham Singh Kushwaha",
+    "Sayan Nag",
+    "Qi Chen",
+    "Kuldeep Kulkarni",
+    "Yapeng Tian"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.00215",
+   "pdf_url": "https://arxiv.org/pdf/2612.00215",
+   "html_url": "https://arxiv.org/html/2612.00215",
+   "code_url": "https://github.com/ZijunCui02/GRAVITY",
+   "hf_url": "https://huggingface.co/papers/2612.00215",
+   "comment": "",
+   "abstract": "Removing an object from interactions changes the state of the world, and a different state leads to a different future: other objects could take new paths, contact new objects of different materials, and make new sounds. Recent video object removal methods begin to delete an object together with some of its effects: if a hand were deleted, the balloon it held would float up. However, these models fail when the removal leads to new contacts with different objects, and they do not generate the sounds of these new contacts. We introduce physically grounded audio-visual object removal, a new task that requires the edited audio and video to follow the causal consequences described in the removal instruction consistently with mechanics and acoustics. To observe how the same scene evolves from different world states, we simulate each scene with and without the target object in Isaac Sim and solve for the sound with modal synthesis and a GPU-accelerated wave solver. From these simulations, we build IsaacWave, the first dataset of its kind, with 49.6 hours of audio and video counterfactual pairs. We then train GRAVITY by fine-tuning a pretrained joint audio-video diffusion model (LTX-2.5) on IsaacWave and using two control branches to condition the model on a visual mask and an audio mask. On simulated scenes, given the same instructions, GRAVITY generates the new contacts and their sounds more faithfully than video removal, audio-visual editing, and cascaded methods, including those fine-tuned on IsaacWave. Trained only in simulation, GRAVITY generalizes what it learns to recordings of the real world. Removing an object is one of many ways to change the state of the world. We will release IsaacWave and we hope it will serve as a testbed for research on audio-visual world models.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 1.2,
+    "hf": 2.375,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.00215-gravity-physically-grounded-audio-visual-object.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.00750",
+   "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.6,
+   "abs_url": "https://arxiv.org/abs/2612.00750"
+  },
+  {
+   "id": "2612.03900",
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 7.85,
+   "abs_url": "https://arxiv.org/abs/2612.03900"
+  },
+  {
+   "id": "2612.00589",
+   "title": "VERVE: Verified Visual Search",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 7.8,
+   "abs_url": "https://arxiv.org/abs/2612.00589"
+  },
+  {
+   "id": "2612.04362",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 7.75,
+   "abs_url": "https://arxiv.org/abs/2612.04362"
+  },
+  {
+   "id": "2611.39516",
+   "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.721,
+   "abs_url": "https://arxiv.org/abs/2611.39516"
+  },
+  {
+   "id": "2611.24892",
+   "title": "On Evaluating User Simulators for Interactive Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2611.24892"
+  },
+  {
+   "id": "2611.36706",
+   "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.4,
+   "abs_url": "https://arxiv.org/abs/2611.36706"
+  },
+  {
+   "id": "2612.03216",
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 7.15,
+   "abs_url": "https://arxiv.org/abs/2612.03216"
+  }
+ ],
+ "digest_path": "digests/2026-12-04.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-04T06:07:48+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.00173",
+   "2611.31891",
+   "2612.02623",
+   "2612.02018",
+   "2612.00215"
+  ],
+  "at": "2026-12-04T06:07:48+08:00"
+ }
+}

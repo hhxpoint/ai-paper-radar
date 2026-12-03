@@ -440,6 +440,46 @@
     "语音与音频"
    ],
    "venue": "Interspeech 2026"
+  },
+  "2612.00173": {
+   "date": "2026-12-04",
+   "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2611.31891": {
+   "date": "2026-12-04",
+   "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.02623": {
+   "date": "2026-12-04",
+   "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.02018": {
+   "date": "2026-12-04",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.00215": {
+   "date": "2026-12-04",
+   "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -497,7 +537,12 @@
   "knowing without saying how contextual evidence survives but fails to surface in transformers": "2612.00761",
   "do models fail to understand images or do benchmarks fail to understand models probing image utility and understanding in mner": "2612.02145",
   "breaking data bottlenecks in hyperspectral remote sensing the ofa hsi dataset": "2612.00671",
-  "speaker separation via audio language modeling": "2612.01470"
+  "speaker separation via audio language modeling": "2612.01470",
+  "terminalworld multimodal agentic terminal use is visual": "2612.00173",
+  "open omnicoach evidence enhanced trajectory learning for omni video agents": "2611.31891",
+  "rethinking cross view geo localization a probabilistic motivation": "2612.02623",
+  "previsworld benchmarking agentic video creation through multi level 3d previsualization": "2612.02018",
+  "gravity physically grounded audio visual object removal": "2612.00215"
  },
- "updated_at": "2026-12-03T10:38:26+08:00"
+ "updated_at": "2026-12-04T06:07:48+08:00"
 }
