@@ -480,6 +480,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.06254": {
+   "date": "2026-12-05",
+   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "ACL 2027"
+  },
+  "2612.04649": {
+   "date": "2026-12-05",
+   "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.03306": {
+   "date": "2026-12-05",
+   "title": "Rethinking Active Perception with Passive VLMs",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.05184": {
+   "date": "2026-12-05",
+   "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.05889": {
+   "date": "2026-12-05",
+   "title": "When the Output Goes Silent: Diagnosing Temporal Readout Mismatch in Streaming Sortformer",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICASSP 2027"
   }
  },
  "titles": {
@@ -542,7 +582,12 @@
   "open omnicoach evidence enhanced trajectory learning for omni video agents": "2611.31891",
   "rethinking cross view geo localization a probabilistic motivation": "2612.02623",
   "previsworld benchmarking agentic video creation through multi level 3d previsualization": "2612.02018",
-  "gravity physically grounded audio visual object removal": "2612.00215"
+  "gravity physically grounded audio visual object removal": "2612.00215",
+  "rethinking text simplification evaluation as preference learning": "2612.06254",
+  "separating injection presence from executor compromise in residual stream probes of multi agent llm pipelines": "2612.04649",
+  "rethinking active perception with passive vlms": "2612.03306",
+  "rubricrobustness evaluating the sensitivity of rubrics based benchmarks to simple perturbations": "2612.05184",
+  "when the output goes silent diagnosing temporal readout mismatch in streaming sortformer": "2612.05889"
  },
- "updated_at": "2026-12-04T06:07:48+08:00"
+ "updated_at": "2026-12-05T12:18:11+08:00"
 }

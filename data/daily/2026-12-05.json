@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-05",
+ "status": "final",
+ "created_at": "2026-12-05T12:17:18+08:00",
+ "updated_at": "2026-12-05T12:18:11+08:00",
+ "window": {
+  "start": "2026-12-01",
+  "end": "2026-12-05"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-01",
+   "end": "2026-12-05"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1606,
+  "excluded_seen": 2,
+  "excluded_negative": 37,
+  "excluded_short": 0,
+  "pool": 1567
+ },
+ "topic_distribution": {
+  "大模型与推理": 546,
+  "多模态与视觉": 463,
+  "理论、评测与数据": 241,
+  "效率、系统与安全": 126,
+  "强化学习与智能体": 99,
+  "其他": 51,
+  "语音与音频": 41
+ },
+ "selected": [
+  {
+   "id": "2612.06254",
+   "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+   "topic": "理论、评测与数据",
+   "venue": "ACL 2027",
+   "score": 14.763,
+   "published": "2026-12-03",
+   "authors": [
+    "Michele Papucci",
+    "Felice Dell'Orletta",
+    "Giulia Venturi"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.06254",
+   "pdf_url": "https://arxiv.org/pdf/2612.06254",
+   "html_url": "https://arxiv.org/html/2612.06254",
+   "code_url": "https://github.com/michelepapucci/simple-score",
+   "hf_url": "https://huggingface.co/papers/2612.06254",
+   "comment": "Accepted at Findings of the European Chapter of ACL (EACL) 2027",
+   "abstract": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 6.7,
+    "hf": 1.613,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.06254-rethinking-text-simplification-evaluation-as.md"
+  },
+  {
+   "id": "2612.04649",
+   "title": "Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 13.95,
+   "published": "2026-12-02",
+   "authors": [
+    "Mariame Diabate",
+    "Oudoum Ali Houmed",
+    "Eyiara Oladipo",
+    "Ifeoluwa Jayeola",
+    "Elena Ajayi",
+    "Chijioke Ubajaka",
+    "Anagha Late",
+    "Lawrence Wagner"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.04649",
+   "pdf_url": "https://arxiv.org/pdf/2612.04649",
+   "html_url": "https://arxiv.org/html/2612.04649",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "15 pages. Accepted at the New in ML Workshop at NeurIPS 2026",
+   "abstract": "Indirect prompt injections pose a security risk due to their ability to enter an agent's context and propagate between agents, resulting in unauthorized tool calls. We argue that presence, propagation, and execution constitute distinct attack phases. Existing attack-success metrics fail to distinguish among these phases and may therefore be misleading. This work tests whether a probe that identifies the presence of an injection reliably predicts execution. We conduct a factorial analysis of Qwen3-32B in a pipeline consisting of a planner, worker, and executor, using a simulated tool, covering 108 injected trajectories drawn from 27 documents, alongside matched clean trajectories. A third hop cuts execution roughly threefold in Qwen3-32B without diminishing propagation. The executor does not receive the injected document, yet a supervised residual-stream probe at the executor reliably detects injections (AUROC 0.91 to 0.94), though performance declines with delegation depth. However, detecting an injection is not the same as predicting whether the injection will be executed. Design factors alone predict which propagated injections are executed (AUROC = 0.898), and addition of the probe only slightly improves this (0.914). A stress test of 1,296 trajectories across three models (Qwen3-32B, Qwen3.5-27B, and Qwen3.5-9B) confirms that greater delegation depth and the removal of authority cues lower execution in every model. The extent to which model activations provide information beyond the experimental conditions varies across models, suggesting that probe-based monitors should be evaluated on their ability to predict unauthorized actions rather than solely on their ability to detect injections.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.04649-separating-injection-presence-from-executor.md"
+  },
+  {
+   "id": "2612.03306",
+   "title": "Rethinking Active Perception with Passive VLMs",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 11.4,
+   "published": "2026-12-02",
+   "authors": [
+    "Sangoh Lee",
+    "Sangwoo Mo",
+    "Wook-Shin Han"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.03306",
+   "pdf_url": "https://arxiv.org/pdf/2612.03306",
+   "html_url": "https://arxiv.org/html/2612.03306",
+   "code_url": "https://github.com/Leesangoh/rethinking-active-perception-code",
+   "hf_url": "https://huggingface.co/papers/2612.03306",
+   "comment": "Project page: https://leesangoh.github.io/rethinking-active-perception/",
+   "abstract": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before choosing its next action. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B and Muse Glimmer-30B reach 72.8% and 68.3% average task accuracy, within 0.7 and 2.5 points of their oracle-view accuracies, and on held-out scenes Qwen exceeds the strongest of five exploration baselines by 11.2 points with fewer actions. This elicitation helps when the model reasons over it, raising Qwen's accuracy over the benchmark's original setup by 5.9 points with reasoning but only 0.5 points without it. Most remaining errors come from answering incorrectly despite sufficient evidence or stopping before acquiring it, not from running out of actions. On a physical mobile manipulator, Qwen answers 66.9% of 160 questions across eight tasks, against 24.4% from the initial view and 71.9% from oracle views captured by a human operator.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 7.2,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.03306-rethinking-active-perception-with-passive-vlms.md"
+  },
+  {
+   "id": "2612.05184",
+   "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 11.1,
+   "published": "2026-12-03",
+   "authors": [
+    "Manasi Sharma",
+    "Brad Kenstler",
+    "Bing Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.05184",
+   "pdf_url": "https://arxiv.org/pdf/2612.05184",
+   "html_url": "https://arxiv.org/html/2612.05184",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge to assess open-ended generation, the intrinsic robustness of these evaluation harnesses to fundamental validity assessments remains critically under-investigated. To bridge this gap, we introduce RubricRobustness, a systematic sensitivity analysis framework that subjects these benchmarks to three common sense perturbations: semantic negation, stochastic deletion and irrelevant addition. We investigate the extent to which manipulating the semantic veracity of a model's response impacts its resulting score by applying the robustness framework to two of the most popular rubrics-based benchmarks: HealthBench and WildBench. Our findings reveal systematic vulnerabilities: while both benchmarks respond sharply to semantic negation (e.g., degradation slopes of approximately -0.38 on HealthBench and -0.55 on WildBench), they are substantially less responsive to irrelevant addition, often requiring over 35% of sentences to be perturbed before inducing even a 25% score drop. We argue that perturbation-based sensitivity analyses of this form are a necessary prerequisite for validating rubric coverage, ensuring that automated evaluation frameworks reliably penalize basic semantic failures. We will release our framework as an open-source tool for building more resilient benchmarks.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 8.55,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.05184-rubricrobustness-evaluating-the-sensitivity-of.md"
+  },
+  {
+   "id": "2612.05889",
+   "title": "When the Output Goes Silent: Diagnosing Temporal Readout Mismatch in Streaming Sortformer",
+   "topic": "语音与音频",
+   "venue": "ICASSP 2027",
+   "score": 9.2,
+   "published": "2026-12-03",
+   "authors": [
+    "Wenxuan He",
+    "Zewei Li",
+    "Yongke Yang",
+    "Yunpeng Li",
+    "Yuze Li",
+    "Yin Cao",
+    "Shan Liang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.05889",
+   "pdf_url": "https://arxiv.org/pdf/2612.05889",
+   "html_url": "https://arxiv.org/html/2612.05889",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Submitted to IEEE ICASSP 2027. 5 pages, 2 figures, 2 tables",
+   "abstract": "In streaming end-to-end neural diarization, a missed-speech output alone does not reveal whether speech evidence was lost in the representation or retained but not read out. We study this ambiguity in Streaming Sortformer, a representative recent architecture that can exhibit all-slot suppression, where all speaker slots become inactive during single-speaker speech. This failure accounts for 48.2% of miss time in our analysis. The two cases require different improvement strategies. Tracing the failure inward, we find that the correct speaker often remains top-ranked and suppressed speech remains separable from silence before the speaker head. Access to preceding hidden states improves this separation, and preserving their order adds another gain. We call this temporal readout mismatch, where speech evidence is distributed across hidden states but not fully exploited by the framewise speaker head. This diagnosis motivates Hidden-Evidence Top-Slot Recovery (HTR), which detects missed speech with a lightweight causal reader receiving the pre-head state sequence and assigns speaker identity using the original ranking, without retraining Sortformer. HTR reduces baseline pooled DER by 4.08-4.64 points and outperforms global threshold retuning across three analysis corpora. These results indicate that similar failures should be addressed first at the readout interface rather than through representation retraining.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 3.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.05889-when-the-output-goes-silent-diagnosing-temporal.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.04946",
+   "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.848,
+   "abs_url": "https://arxiv.org/abs/2612.04946"
+  },
+  {
+   "id": "2612.04113",
+   "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.7,
+   "abs_url": "https://arxiv.org/abs/2612.04113"
+  },
+  {
+   "id": "2612.05833",
+   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.05833"
+  },
+  {
+   "id": "2612.03295",
+   "title": "SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.03295"
+  },
+  {
+   "id": "2612.03206",
+   "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.03206"
+  },
+  {
+   "id": "2612.02758",
+   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.85,
+   "abs_url": "https://arxiv.org/abs/2612.02758"
+  },
+  {
+   "id": "2612.05702",
+   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.8,
+   "abs_url": "https://arxiv.org/abs/2612.05702"
+  },
+  {
+   "id": "2612.04593",
+   "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.04593"
+  }
+ ],
+ "digest_path": "digests/2026-12-05.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-05T12:18:11+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.06254",
+   "2612.04649",
+   "2612.03306",
+   "2612.05184",
+   "2612.05889"
+  ],
+  "at": "2026-12-05T12:18:11+08:00"
+ }
+}
