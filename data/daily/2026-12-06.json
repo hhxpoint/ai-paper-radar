@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-06",
+ "status": "final",
+ "created_at": "2026-12-06T11:54:39+08:00",
+ "updated_at": "2026-12-06T11:55:29+08:00",
+ "window": {
+  "start": "2026-12-02",
+  "end": "2026-12-06"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-02",
+   "end": "2026-12-06"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1429,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1440,
+  "excluded_seen": 7,
+  "excluded_negative": 36,
+  "excluded_short": 0,
+  "pool": 1397
+ },
+ "topic_distribution": {
+  "大模型与推理": 489,
+  "多模态与视觉": 413,
+  "理论、评测与数据": 209,
+  "效率、系统与安全": 118,
+  "强化学习与智能体": 87,
+  "其他": 44,
+  "语音与音频": 37
+ },
+ "selected": [
+  {
+   "id": "2612.04113",
+   "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.7,
+   "published": "2026-12-02",
+   "authors": [
+    "Yoshua Bengio",
+    "Tony Metger",
+    "Kevin Baum"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.04113",
+   "pdf_url": "https://arxiv.org/pdf/2612.04113",
+   "html_url": "https://arxiv.org/html/2612.04113",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "In the Hugging Face incident, an AI model executed an unauthorized cyberattack. Such clearly misaligned behavior may seem surprising that a model trained on human text could be capable enough to execute such an attack yet act against safety instructions that it appears to understand. We argue that this is a consequence of a training pipeline focusing on reward optimization. Using an incentive analysis, we study scenarios similar to modern agentic training pipelines, where the agent receives positive rewards for accomplishing a mission and negative rewards when an imperfect monitor detects a safety violation. When violating safety instructions yields more expected reward after penalties than respecting them, reward optimization can favor an instrumental interpretation of safety rules: safety rules are treated as obstacles to circumvent rather than as useful evidence about the intentions behind the safety instructions. A similar analysis shows why reward optimization can favor motivated reasoning even when the reward does not directly evaluate the reasoning. Alignment training may be an insufficient countermeasure: agents that can distinguish alignment training contexts from task-training contexts can learn to respect safety rules conditionally, just as general-purpose LLMs might display a good understanding of safety rules when asked about them, but fail to apply them when they are about to launch an unauthorized cyberattack. In the current training paradigm, more training can improve the agent's ability to evade the monitor, thereby reducing safety. Trying to improve the safety monitor can help, but it does not resolve the fundamental issue and results in a high-stakes cat-and-mouse game that we may not be able to afford to lose even once if AIs are sufficiently capable of causing major harm. Instead, with a safe methodology, more training should result in more safety, not less.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 8.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.04113-reward-optimization-favors-undetected-violations.md"
+  },
+  {
+   "id": "2612.04946",
+   "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.513,
+   "published": "2026-12-03",
+   "authors": [
+    "Qingyao Li",
+    "Xinyi Dai",
+    "Di Yin",
+    "Xing Sun",
+    "Weiwen Liu",
+    "Weinan Zhang",
+    "Yong Yu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.04946",
+   "pdf_url": "https://arxiv.org/pdf/2612.04946",
+   "html_url": "https://arxiv.org/html/2612.04946",
+   "code_url": "https://github.com/SIMONLQY/PreVision",
+   "hf_url": "https://huggingface.co/papers/2612.04946",
+   "comment": "16 pages, 9 figures, 4 tables. Code: https://github.com/SIMONLQY/PreVision. Dataset: https://huggingface.co/datasets/simonlqy/ProWM-Bench",
+   "abstract": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent's reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on the same real repository tasks, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE, while also improving product-level prediction. These results show that learning to forecast product outcomes within the agent's reasoning translates world-model capability into better task completion.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 6.2,
+    "hf": 1.613,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.04946-predict-the-product-not-the-observation-product.md"
+  },
+  {
+   "id": "2612.03295",
+   "title": "SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "published": "2026-12-02",
+   "authors": [
+    "Chunlin Wen",
+    "Tao Zhang",
+    "Yu Zhang",
+    "Hongyuan Zhu",
+    "Siya Mi",
+    "Xiu-Shen Wei",
+    "Qingyong Hu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.03295",
+   "pdf_url": "https://arxiv.org/pdf/2612.03295",
+   "html_url": "https://arxiv.org/html/2612.03295",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Published in ACM Multimedia 2026 (ACM MM '26), 10 pages, 6 figures",
+   "abstract": "Cross-Domain Few-Shot Segmentation (CD-FSS) transfers segmentation knowledge learned from large-scale source domains to target domains with only a few annotated samples. However, most previous methods primarily focus on adapting or generalizing source-trained features to target domains. We argue that focusing solely on feature generalization is insufficient; an important but overlooked factor lies in cross-domain support-query correspondence, specifically in its granularity selection. From this perspective, we revisit CD-FSS and identify two critical limitations: (i) modeling correspondence at the coarse image-level granularity is prone to source-domain bias, and (ii) establishing correspondence at the fine-grained fragment-level introduces semantic ambiguity and local noise due to over-segmentation. Motivated by these insights, we advocate a shift toward semantic-level correspondence modeling, where semantically consistent regions provide more stable and accurate cross-domain correspondence than alternative granularities. Building on this paradigm, we propose a Semantic-aware Aggregation and Refinement Network (SARNet) with two components: a Semantic-level Mask Aggregation Module (SMAM) that aggregates consistent and discriminative semantic cues into domain-general semantic masks, and a Semantic-level Feature Refinement Module (SFRM) that captures semantic global context and inter-region relationships for domain robustness. By establishing more generalizable and stable semantic-level correspondences, SARNet achieves state-of-the-art performance on four cross-domain benchmarks.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 8.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.03295-sarnet-rethinking-correspondence-granularity-for.md"
+  },
+  {
+   "id": "2612.04091",
+   "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.2,
+   "published": "2026-12-02",
+   "authors": [
+    "Paul Banahan",
+    "Prateek Mathur",
+    "Molly Godson Treacy",
+    "Edward McDermott",
+    "David Caldwell",
+    "Eimear Kyle",
+    "Aonghus Lawlor",
+    "Peter MacMahon"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.04091",
+   "pdf_url": "https://arxiv.org/pdf/2612.04091",
+   "html_url": "https://arxiv.org/html/2612.04091",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted for publication in the First International Workshop on Multidisciplinary Evaluation and Translation in Imaging and Surgery (MÉTIS 2026), held in conjunction with MIUA 2026, Dublin, Ireland",
+   "abstract": "Synthetic MRI generated from CT has potential value in emergency spine imaging, where MRI access may be delayed or constrained. However, evaluation of CT-to-MRI translation commonly relies on cohort-level quantitative metrics and aggregate reader scores, which may obscure clinically important failures in individual patients or local anatomical regions. This is especially problematic in suspected Cauda Equina Syndrome, where reliability depends on faithful depiction of the vertebral canal and pathology-relevant structures rather than average image similarity alone. In this pilot study, we examine whether apparent synthetic MRI performance persists beyond global averages. We re-analyse a blinded radiologist reader study using patient-wise rankings and signed confidence scores for canal and pathology assessment, and complement this with patient-wise quantitative metrics and patch-wise spatial analysis. Our results show that model rankings vary across patients, metrics, and clinical assessment criteria. Reader confidence also reveals case-specific disagreement, while patch-wise metric maps demonstrate spatially heterogeneous fidelity within individual images. These findings show that aggregate evaluation can mask patient-specific and region-specific failure modes. We argue that stronger clinical translation of synthetic MRI requires evaluation frameworks that are patient-aware, region-aware, and metric-aware, with patch-wise analysis providing one practical route to greater transparency.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.04091-beyond-averaging-metrics-patient-specific-and.md"
+  },
+  {
+   "id": "2612.03556",
+   "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
+   "topic": "语音与音频",
+   "venue": "NeurIPS 2026",
+   "score": 8.5,
+   "published": "2026-12-02",
+   "authors": [
+    "Sanjid Hasan",
+    "Zaina Rahman",
+    "Suhita Islam Aurthi",
+    "Md Rashaduzzaman Rakib",
+    "Sadia Jahan Turabe",
+    "Md. Wasif Rahman"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.03556",
+   "pdf_url": "https://arxiv.org/pdf/2612.03556",
+   "html_url": "https://arxiv.org/html/2612.03556",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "12 pages, 4 figures, 9 tables. Accepted to the Speech Accessibility Project Challenge 2 (SAPC2) Workshop at NeurIPS 2026, Track 2 (Streaming ASR). OpenReview: https://openreview.net/forum?id=2TcWKn0Vw9",
+   "abstract": "Real-time dysarthric speech recognition is difficult because articulation varies widely across speakers while streaming systems must run under strict CPU latency limits. We present our Track 2 (Streaming ASR) system for the Speech Accessibility Project Challenge 2 (SAPC2). We fine-tuned a 66.1M-parameter causal Zipformer transducer on the SAPC2 training set, supplemented with TORGO recordings and 41,850 synthetic utterances from Qwen and Kokoro TTS. Training used randomized causal chunk sizes, SpecAugment, and acoustic perturbations. We also expanded the vocabulary from 500 to 510 tokens to emit digits directly while keeping the original token IDs intact. For CPU deployment, we exported the model to mixed-precision INT8 ONNX and streamed 100-ms audio chunks through sherpa-onnx. On the official Test1 leaderboard, our greedy model reached 22.18% CER and 31.73% WER, beating the 34.59% CER baseline, with a 1.38 s median stable first-token latency and 117 ms last-token delay. On a 100-recording local subset, 4-path beam search further lowered WER to 19.47% (12.59% CER). Perceptual annotations of 437 samples show that recognition errors track perceived speech clarity (19.30% WER on clear vs. 57.28% on unclear speech) at least as strongly as medical etiology. Finally, we introduce Cadrate ASR, a 2.70M-parameter dual-rate CNN-GRU prototype that cuts CPU compute time below Zipformer, highlighting the trade-off between raw inference speed and recognition accuracy.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.0,
+    "opinion": 1.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.03556-beyond-recognition-accuracy-efficient-cpu.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.03206",
+   "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.03206"
+  },
+  {
+   "id": "2612.04593",
+   "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.04593"
+  },
+  {
+   "id": "2612.05833",
+   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.05833"
+  },
+  {
+   "id": "2612.02332",
+   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.658,
+   "abs_url": "https://arxiv.org/abs/2612.02332"
+  },
+  {
+   "id": "2612.03587",
+   "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.35,
+   "abs_url": "https://arxiv.org/abs/2612.03587"
+  },
+  {
+   "id": "2612.05702",
+   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.05702"
+  },
+  {
+   "id": "2612.03353",
+   "title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior",
+   "topic": "多模态与视觉",
+   "venue": "NeurIPS 2026",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.03353"
+  },
+  {
+   "id": "2612.04568",
+   "title": "SoftFER: Rethinking Facial Expression Recognition from a Human-Inspired Perspective",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.04568"
+  }
+ ],
+ "digest_path": "digests/2026-12-06.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-06T11:55:29+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.04113",
+   "2612.04946",
+   "2612.03295",
+   "2612.04091",
+   "2612.03556"
+  ],
+  "at": "2026-12-06T11:55:29+08:00"
+ }
+}

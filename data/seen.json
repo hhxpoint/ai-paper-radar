@@ -520,6 +520,46 @@
     "语音与音频"
    ],
    "venue": "ICASSP 2027"
+  },
+  "2612.04113": {
+   "date": "2026-12-06",
+   "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.04946": {
+   "date": "2026-12-06",
+   "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.03295": {
+   "date": "2026-12-06",
+   "title": "SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.04091": {
+   "date": "2026-12-06",
+   "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.03556": {
+   "date": "2026-12-06",
+   "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "NeurIPS 2026"
   }
  },
  "titles": {
@@ -587,7 +627,12 @@
   "separating injection presence from executor compromise in residual stream probes of multi agent llm pipelines": "2612.04649",
   "rethinking active perception with passive vlms": "2612.03306",
   "rubricrobustness evaluating the sensitivity of rubrics based benchmarks to simple perturbations": "2612.05184",
-  "when the output goes silent diagnosing temporal readout mismatch in streaming sortformer": "2612.05889"
+  "when the output goes silent diagnosing temporal readout mismatch in streaming sortformer": "2612.05889",
+  "reward optimization favors undetected violations and motivated reasoning": "2612.04113",
+  "predict the product not the observation product level world models for coding agents": "2612.04946",
+  "sarnet rethinking correspondence granularity for cross domain few shot segmentation": "2612.03295",
+  "beyond averaging metrics patient specific and spatially localised evaluation of synthetic mri for suspected cauda equina syndrome": "2612.04091",
+  "beyond recognition accuracy efficient cpu streaming asr for dysarthric speech": "2612.03556"
  },
- "updated_at": "2026-12-05T12:18:11+08:00"
+ "updated_at": "2026-12-06T11:55:29+08:00"
 }
