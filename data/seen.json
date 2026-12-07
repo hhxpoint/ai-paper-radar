@@ -560,6 +560,46 @@
     "语音与音频"
    ],
    "venue": "NeurIPS 2026"
+  },
+  "2612.06865": {
+   "date": "2026-12-07",
+   "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.07577": {
+   "date": "2026-12-07",
+   "title": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.06883": {
+   "date": "2026-12-07",
+   "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NAACL 2027"
+  },
+  "2612.06700": {
+   "date": "2026-12-07",
+   "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2612.07640": {
+   "date": "2026-12-07",
+   "title": "The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "AAAI"
   }
  },
  "titles": {
@@ -632,7 +672,12 @@
   "predict the product not the observation product level world models for coding agents": "2612.04946",
   "sarnet rethinking correspondence granularity for cross domain few shot segmentation": "2612.03295",
   "beyond averaging metrics patient specific and spatially localised evaluation of synthetic mri for suspected cauda equina syndrome": "2612.04091",
-  "beyond recognition accuracy efficient cpu streaming asr for dysarthric speech": "2612.03556"
+  "beyond recognition accuracy efficient cpu streaming asr for dysarthric speech": "2612.03556",
+  "rethinking parameter portability in heterogeneous model transfer": "2612.06865",
+  "prism rethinking the imputation pipeline for irregular multivariate time series forecasting": "2612.07577",
+  "reasoning on demand for production multi agent assistants": "2612.06883",
+  "seeing is not necessary rethinking the limitation of visual grounding in multimodal reinforcement learning with verifiable rewards": "2612.06700",
+  "the corrupted yardstick clean references can mislead head attribution under audio pipeline corruption": "2612.07640"
  },
- "updated_at": "2026-12-06T11:55:29+08:00"
+ "updated_at": "2026-12-07T12:15:04+08:00"
 }

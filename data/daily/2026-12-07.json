@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-07",
+ "status": "final",
+ "created_at": "2026-12-07T12:14:08+08:00",
+ "updated_at": "2026-12-07T12:15:04+08:00",
+ "window": {
+  "start": "2026-12-03",
+  "end": "2026-12-07"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-03",
+   "end": "2026-12-07"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1374,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1397,
+  "excluded_seen": 5,
+  "excluded_negative": 44,
+  "excluded_short": 0,
+  "pool": 1348
+ },
+ "topic_distribution": {
+  "大模型与推理": 489,
+  "多模态与视觉": 361,
+  "理论、评测与数据": 221,
+  "效率、系统与安全": 119,
+  "强化学习与智能体": 70,
+  "其他": 54,
+  "语音与音频": 34
+ },
+ "selected": [
+  {
+   "id": "2612.06865",
+   "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI",
+   "score": 12.0,
+   "published": "2026-12-04",
+   "authors": [
+    "Zijing Niu",
+    "Fanghui Sun",
+    "Yongzheng Lu",
+    "Yan Zou",
+    "Junjun Wu",
+    "Guoqi Li",
+    "Jianguo Wu",
+    "Ying Ma"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.06865",
+   "pdf_url": "https://arxiv.org/pdf/2612.06865",
+   "html_url": "https://arxiv.org/html/2612.06865",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI-27. This version includes the technical appendix",
+   "abstract": "Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the task. We formalize this ambiguity as carrier-conditional heterogeneous transferability. For source parameters $S$, route information $Z_r$, and required recipient behavior $B_t$, our theory distinguishes recovery from $S$, $Z_r$, and their combination. A linear specialization quantifies the source's value beyond route information. For activation-based routes, fixed-count correspondence analysis gives subspace and local-function recovery guarantees. In a hidden-cycle Gaussian model, we derive a matching weak-signal threshold. Matched correct-versus-wrong-source interventions connect these distinctions to six systems. In the primary audit, the matched correct source exceeds a trained near-task wrong source by only 0.19 macro F1. By contrast, increasing target replay from 0 to 300 examples raises the source-free constructor's F1 by 70.89 points on NYT. Static parameter-only probes remain weak, while paired activations and teacher behavior restore task-specific source dependence in richer routes. Portability therefore depends on carrier and route.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.06865-rethinking-parameter-portability-in.md"
+  },
+  {
+   "id": "2612.07577",
+   "title": "PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 11.5,
+   "published": "2026-12-04",
+   "authors": [
+    "Longjun Qian",
+    "Yulong Wang",
+    "Danda Pani Paudel",
+    "Kai Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.07577",
+   "pdf_url": "https://arxiv.org/pdf/2612.07577",
+   "html_url": "https://arxiv.org/html/2612.07577",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027 (Main Technical Track). Extended version with supplementary material",
+   "abstract": "Irregular multivariate time series are characterized by observations at non-uniform intervals and pervasive variable-wise missingness, limiting the direct application of standard models that assume regularly sampled and fully observed inputs. Many imputation models are trained with heuristic masking strategies, often adopting random masks consistent with Missing Completely At Random (MCAR), which may inadequately capture structured real-world missingness. Moreover, they operate in value space, imposing a decode-then-re-encode pipeline on downstream models, which introduces a potential information bottleneck. To address these issues, we propose PRISM, a two-stage framework that combines learned observation-process modeling with direct latent state inference. First, a Temporal Point Process (TPP)-based Missingness Sampler treats each irregular observation as an event governed by learnable conditional intensity functions with cross-variable interactions, thereby generating structured training views that better match real-world observation patterns. Second, a Multi-Scale Latent-State Imputer aggregates irregular evidence at multiple temporal scales through locality-aware cross-attention with adaptive gating. Crucially, rather than decoding imputed values that downstream models must re-encode, PRISM directly outputs regular-grid latent states, bypassing the potential \\(d{\\to}V{\\to}d\\) information bottleneck. Dual-view consistency and temporal coherence constraints further regularize these latent representations to enhance robustness. Extensive experiments on four real-world datasets demonstrate that PRISM consistently improves downstream forecasting performance over the evaluated imputation methods.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.07577-prism-rethinking-the-imputation-pipeline-for.md"
+  },
+  {
+   "id": "2612.06883",
+   "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+   "topic": "大模型与推理",
+   "venue": "NAACL 2027",
+   "score": 9.95,
+   "published": "2026-12-04",
+   "authors": [
+    "Rohit Kumar",
+    "Eeshan Dhawan",
+    "Prateek Kulkarni"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.06883",
+   "pdf_url": "https://arxiv.org/pdf/2612.06883",
+   "html_url": "https://arxiv.org/html/2612.06883",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "11 pages, 2 figures, 5 tables, Under review at NAACL 2027 Industry Track, Work done at MiQ Digital India",
+   "abstract": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes to live campaigns. Over identical agents, we compare continuous reasoning, upfront planning, and Reasoning on Demand (RoD), which executes an upfront plan and invokes an LLM only when rules flag a runtime anomaly or before a consequential hand-off. On 400 queries executed live and scored by domain experts, RoD matches the cost of upfront planning and the quality of continuous reasoning, at about 40% lower cost and half the median latency of ReAct. Our analysis reveals that static plans rarely suffer from execution failures; instead, they suffer from overcompletion, executing actions no longer justified by retrieved context. RoD excels at preventing these unwarranted actions, though it remains vulnerable to semantically flawed plans that execute without runtime anomalies.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 3.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.06883-reasoning-on-demand-for-production-multi-agent.md"
+  },
+  {
+   "id": "2612.06700",
+   "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 9.7,
+   "published": "2026-12-04",
+   "authors": [
+    "Quanlin Chen",
+    "Kun Xiang",
+    "Terry Jingchen Zhang",
+    "Bokai Zhou",
+    "Xiuwei Chen",
+    "Chunjin Ye",
+    "Haijun Wu",
+    "Weijie Huang",
+    "Shunlin Rong",
+    "Xianming Liu",
+    "Xiaodan Liang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.06700",
+   "pdf_url": "https://arxiv.org/pdf/2612.06700",
+   "html_url": "https://arxiv.org/html/2612.06700",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual grounding remains unclear. We investigate this through Blind RL, which removes visual inputs during training but restores them at evaluation. Surprisingly, Blind RL mostly improves performance even on vision-necessary tasks, sometimes rivaling standard RL. Through controlled ToySet experiments and behavioral analyses, we find that these gains are largely associated with language-side optimization, including reduced reasoning non-convergence and reinforced transferable answer completion patterns. Our findings demonstrate that benchmark accuracy can be substantially boosted without visual grounding during training. Moreover, our results reveal that language priors are not inherently harmful or necessarily associated with increased hallucination.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.06700-seeing-is-not-necessary-rethinking-the.md"
+  },
+  {
+   "id": "2612.07640",
+   "title": "The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption",
+   "topic": "语音与音频",
+   "venue": "AAAI",
+   "score": 8.7,
+   "published": "2026-12-04",
+   "authors": [
+    "Tu Vo",
+    "Sheir A. Zaheer",
+    "Chan Y. Park"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.07640",
+   "pdf_url": "https://arxiv.org/pdf/2612.07640",
+   "html_url": "https://arxiv.org/html/2612.07640",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted for publication at AAAI-27; 9 pages, 5 figures",
+   "abstract": "Frozen contrastive audio-text models lose accuracy under acoustic noise, motivating training-free repairs that modify selected attention heads. Such methods depend on a diagnostic signal to identify which heads to intervene on. We compare two causal signals: a cross-modal signal based on each head's effect on the model's text-anchored true-class log-probability, and a unimodal signal based on whether head ablation restores similarity to a clean reference embedding. Across 105 conditions, three complete 30-cell grids plus one 15-cell partial grid, text-score-selected repair performs better overall. Its advantage concentrates on a fragile backbone under codec, band-limiting, and resampling corruption; the signals are largely indistinguishable on healthy backbones and when the backbone performs near chance. We identify reference-path corruption as a contributing mechanism in a targeted failure cell: routing the reference around the corruption improves downstream repair by only +0.61 points and does not close the full gap, while two registered extensions are mixed. An access-matched control shows that ground-truth label access does not solely explain the result and is consistent with a cross-modal-anchor benefit. On noisy speech recognition the pattern holds for two Whisper-encoder audio LLMs but reverses on a Conformer-based Granite model, showing architecture dependence. Same-path references can silently become unreliable, but neither a text anchor nor trusted rerouting is universally superior across architectures and tasks.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.07640-the-corrupted-yardstick-clean-references-can.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.07281",
+   "title": "Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.07281"
+  },
+  {
+   "id": "2612.05833",
+   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.05833"
+  },
+  {
+   "id": "2612.07273",
+   "title": "Cooperative agents specialize more but explore less",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.07273"
+  },
+  {
+   "id": "2612.02332",
+   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.658,
+   "abs_url": "https://arxiv.org/abs/2612.02332"
+  },
+  {
+   "id": "2612.06676",
+   "title": "Learning to See Through Language: An Exploration of Language Modeling's Effect on Visual Representations",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.06676"
+  },
+  {
+   "id": "2612.05702",
+   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.05702"
+  },
+  {
+   "id": "2612.07648",
+   "title": "Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.07648"
+  },
+  {
+   "id": "2612.06967",
+   "title": "EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.06967"
+  }
+ ],
+ "digest_path": "digests/2026-12-07.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-07T12:15:04+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.06865",
+   "2612.07577",
+   "2612.06883",
+   "2612.06700",
+   "2612.07640"
+  ],
+  "at": "2026-12-07T12:15:03+08:00"
+ }
+}
