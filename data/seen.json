@@ -600,6 +600,46 @@
     "语音与音频"
    ],
    "venue": "AAAI"
+  },
+  "2612.08240": {
+   "date": "2026-12-08",
+   "title": "A Common Decomposition of Errors in User Simulation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.10684": {
+   "date": "2026-12-08",
+   "title": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.08801": {
+   "date": "2026-12-08",
+   "title": "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.10588": {
+   "date": "2026-12-08",
+   "title": "MathClarify: Proactive Clarification for Real-World Multimodal Mathematical Reasoning",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.06721": {
+   "date": "2026-12-08",
+   "title": "Rethinking Text-First Pretraining for Audio Language Models",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -677,7 +717,12 @@
   "prism rethinking the imputation pipeline for irregular multivariate time series forecasting": "2612.07577",
   "reasoning on demand for production multi agent assistants": "2612.06883",
   "seeing is not necessary rethinking the limitation of visual grounding in multimodal reinforcement learning with verifiable rewards": "2612.06700",
-  "the corrupted yardstick clean references can mislead head attribution under audio pipeline corruption": "2612.07640"
+  "the corrupted yardstick clean references can mislead head attribution under audio pipeline corruption": "2612.07640",
+  "a common decomposition of errors in user simulation": "2612.08240",
+  "assemble from motifs efficient training free milp instance generation via agentic refinement": "2612.10684",
+  "rail gad relation aware inconsistency learning for cross domain zero shot node anomaly detection on multiplex graphs": "2612.08801",
+  "mathclarify proactive clarification for real world multimodal mathematical reasoning": "2612.10588",
+  "rethinking text first pretraining for audio language models": "2612.06721"
  },
- "updated_at": "2026-12-07T12:15:04+08:00"
+ "updated_at": "2026-12-08T16:11:23+08:00"
 }

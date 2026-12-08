@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-08",
+ "status": "final",
+ "created_at": "2026-12-08T16:10:32+08:00",
+ "updated_at": "2026-12-08T16:11:23+08:00",
+ "window": {
+  "start": "2026-12-04",
+  "end": "2026-12-08"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-04",
+   "end": "2026-12-08"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1654,
+  "excluded_seen": 0,
+  "excluded_negative": 44,
+  "excluded_short": 1,
+  "pool": 1609
+ },
+ "topic_distribution": {
+  "大模型与推理": 574,
+  "多模态与视觉": 398,
+  "理论、评测与数据": 270,
+  "效率、系统与安全": 146,
+  "强化学习与智能体": 114,
+  "其他": 63,
+  "语音与音频": 44
+ },
+ "selected": [
+  {
+   "id": "2612.08240",
+   "title": "A Common Decomposition of Errors in User Simulation",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 12.95,
+   "published": "2026-12-04",
+   "authors": [
+    "Doruk Okur",
+    "Furkan Pala",
+    "Cem Pehlivan",
+    "Abdulsamet Alan",
+    "Eren Ekrem Kallıkç",
+    "Baran Ataş",
+    "Ömer Veysel Çağatan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.08240",
+   "pdf_url": "https://arxiv.org/pdf/2612.08240",
+   "html_url": "https://arxiv.org/html/2612.08240",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Grounded User Simulation for Model Evaluation and Training: Diversity, Fidelity, and Validity Workshop, NeurIPS 2026",
+   "abstract": "Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number aggregates several distinct failure modes that different subcommunities already study separately (persona controllability, population representativeness, behavioral realism, judge reliability, and sample coverage) under different names and with non-comparable metrics. We offer a common decomposition, running from a latent persona to a constructed representation to the human and LLM behavioral distributions and finally to a measurement, under which these scattered problems become facets of one pipeline. Mapping recent findings onto this decomposition, we find that their reported failures correspond to different terms, and that a single aggregate score cannot say which term is responsible for a poor result, since the terms are separable only by targeted intervention and not from a scalar. Fidelity should therefore be reported per axis, and kept distinct from downstream predictive validity. The result is a reporting card, one row per axis, that records what to report, what evidence establishes it, and what claim that evidence licenses---so a study can state which failures it has ruled out, and which it has not.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.08240-a-common-decomposition-of-errors-in-user.md"
+  },
+  {
+   "id": "2612.10684",
+   "title": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 12.05,
+   "published": "2026-12-07",
+   "authors": [
+    "Tianxing Yang",
+    "Hua Xu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.10684",
+   "pdf_url": "https://arxiv.org/pdf/2612.10684",
+   "html_url": "https://arxiv.org/html/2612.10684",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027",
+   "abstract": "Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage. Existing MILP instance generators typically reconstruct problem structures, require class-specific generation algorithms, or synthesize formulation code, thereby coupling structural design with program validity and parameter alignment. We argue that the target of generation should instead be an explicit, compositional generator for an instance class. Based on this insight, we introduce \\emph{motifs}, typed and problem-agnostic modeling primitives that construct entity structures, instantiate variable families, and emit groups of linear constraints. Motifs and typed linkers compose into a Motif-DAG, whose parameters and random seeds define an induced instance distribution and whose execution deterministically produces MILP instances. We further propose MIGAR (Motif-based Instance Generation via Agentic Refinement), a training-free framework that refines Motif-DAGs through a Rollout-Propose-Generate loop. \\emph{Rollout} uses complementary similarity views and deterministic critics to produce feature-wise discrepancy reports. \\emph{Propose} employs a general-purpose coding agent to edit the Motif-DAG and, when necessary, extend its motif, linker, or critic libraries. \\emph{Generate} instantiates and evaluates the updated distribution. Across standard and structurally complex ML4CO benchmarks, MIGAR achieves the best or tied-best performance in similarity comparisons. We also demonstrate that the problem instances generated by MIGAR can effectively enhance the learning-based solver.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.10684-assemble-from-motifs-efficient-training-free.md"
+  },
+  {
+   "id": "2612.08801",
+   "title": "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs",
+   "topic": "多模态与视觉",
+   "venue": "AAAI",
+   "score": 10.3,
+   "published": "2026-12-05",
+   "authors": [
+    "Chundong Liang",
+    "Yongqi Huang",
+    "Dongxiao He",
+    "Peiyuan Li",
+    "Ming Weng",
+    "Zhiyong Feng"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.08801",
+   "pdf_url": "https://arxiv.org/pdf/2612.08801",
+   "html_url": "https://arxiv.org/html/2612.08801",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "9 pages, 5 figures. Accepted to AAAI-27",
+   "abstract": "Multiplex graphs represent real-world systems in which nodes interact through multiple types of relations. Multiplex graph anomaly detection (MGAD) aims to identify nodes that exhibit anomalous behavior within individual relations or inconsistent behavior across relations, with important applications in financial fraud detection, cybersecurity, and other risk-sensitive domains. However, existing MGAD methods typically require retraining on each target graph, limiting their generalization to unseen domains. We argue that a generalizable MGAD model should learn a transferable criterion of relational consistency, both within individual relations and across relations. Based on this insight, we propose RAIL-GAD, a Relation-Aware Inconsistency Learning framework for cross-domain zero-shot node Anomaly Detection on multiplex Graphs. RAIL-GAD employs a complementary dual-expert architecture. The relation expert captures inconsistencies across relations for each node, while the neighborhood expert captures discrepancies between nodes and their neighborhoods within each relation. Moreover, a collaborative objective encourages the experts to specialize in different anomaly patterns, and their scores are combined for direct inference on unseen graphs without target-domain adaptation. Experiments on four multiplex graphs demonstrate that RAIL-GAD consistently outperforms existing baselines in zero-shot cross-domain settings. Further analyses validate the effectiveness of its inconsistency modeling and adaptive dual-expert integration.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.08801-rail-gad-relation-aware-inconsistency-learning.md"
+  },
+  {
+   "id": "2612.10588",
+   "title": "MathClarify: Proactive Clarification for Real-World Multimodal Mathematical Reasoning",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "published": "2026-12-07",
+   "authors": [
+    "Yucheng Ji",
+    "Yu Wu",
+    "Yang Li",
+    "Ran Ding",
+    "Suqi Cheng",
+    "Daiting Shi",
+    "Min Cao",
+    "Xiuyi Chen"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.10588",
+   "pdf_url": "https://arxiv.org/pdf/2612.10588",
+   "html_url": "https://arxiv.org/html/2612.10588",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Multimodal mathematical reasoning benchmarks are currently dominated by clean images, on which MLLM-based methods have achieved impressive performance. However, these methods fail in real-world scenarios where visual inputs are imperfect and often exhibit Missing Critical Information (MCI). Recent works attempt to bridge this gap under a static paradigm: forcing models to merely guess, retrieve, or refuse when facing MCI. We argue that this static paradigm is the root cause of the performance gap. In this work, we reframe the task under a proactive clarification paradigm and introduce MathClarify, a benchmark of 2,421 authentic high-school math problems paired with an interactive evaluation framework that scores the model's ability to detect MCI, pose targeted clarification questions, and solve the problem based on confirmed clarification. Evaluations of 31 widely used MLLMs reveal that while accuracy recovers substantially when clarifications are provided, models rarely pose targeted clarification unprompted. This indicates that the primary bottleneck is not post-clarification reasoning, but the largely unmeasured ability to recognize and query MCI.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.10588-mathclarify-proactive-clarification-for-real.md"
+  },
+  {
+   "id": "2612.06721",
+   "title": "Rethinking Text-First Pretraining for Audio Language Models",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 8.739,
+   "published": "2026-12-04",
+   "authors": [
+    "Joosung Lee",
+    "Shukjae Choi",
+    "Cheonbok Park",
+    "Shinyoung Joo",
+    "Hwiyeol Jo",
+    "Soyoon Kim",
+    "Joonsuk Park",
+    "Jeonghoon Kim"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.06721",
+   "pdf_url": "https://arxiv.org/pdf/2612.06721",
+   "html_url": "https://arxiv.org/html/2612.06721",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.06721",
+   "comment": "",
+   "abstract": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining. This text-first strategy reuses an already capable linguistic backbone, but it also commits part of the total training budget to a text-only objective before the model begins joint text--audio learning. Determining whether this sequential allocation is more effective than learning both modalities from the beginning requires a controlled comparison. We therefore compare text-first continued pretraining (CPT) with joint text--audio pretraining from scratch (SPT) under matched end-to-end training budgets. We conduct a controlled sweep over training budgets, text--audio mixture ratios, and model scales while holding the decoder-only architecture and data sources fixed across CPT and SPT. Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT. Because cumulative text--audio allocations are matched, the observed gap cannot be explained by the budget consumed by text replay alone. Instead, the results highlight the importance of when the text-only and audio-side objectives are introduced during training. SPT's advantage, however, does not appear to arise from simple positive cross-modal transfer, as the two objectives can still interfere. Together, these findings are consistent with the view that allowing both objectives to shape the model throughout training supports a better balance between text and audio capabilities. This trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 6.2,
+    "hf": 0.989,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.06721-rethinking-text-first-pretraining-for-audio.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.11450",
+   "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 12.0,
+   "abs_url": "https://arxiv.org/abs/2612.11450"
+  },
+  {
+   "id": "2612.09775",
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 11.2,
+   "abs_url": "https://arxiv.org/abs/2612.09775"
+  },
+  {
+   "id": "2612.11154",
+   "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.6,
+   "abs_url": "https://arxiv.org/abs/2612.11154"
+  },
+  {
+   "id": "2612.08243",
+   "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.05,
+   "abs_url": "https://arxiv.org/abs/2612.08243"
+  },
+  {
+   "id": "2611.37676",
+   "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.048,
+   "abs_url": "https://arxiv.org/abs/2611.37676"
+  },
+  {
+   "id": "2612.11688",
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.11688"
+  },
+  {
+   "id": "2612.10920",
+   "title": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 9.75,
+   "abs_url": "https://arxiv.org/abs/2612.10920"
+  },
+  {
+   "id": "2612.10760",
+   "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.10760"
+  }
+ ],
+ "digest_path": "digests/2026-12-08.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-08T16:11:23+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.08240",
+   "2612.10684",
+   "2612.08801",
+   "2612.10588",
+   "2612.06721"
+  ],
+  "at": "2026-12-08T16:11:22+08:00"
+ }
+}
