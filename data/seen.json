@@ -640,6 +640,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.09775": {
+   "date": "2026-12-09",
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.11450": {
+   "date": "2026-12-09",
+   "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.12804": {
+   "date": "2026-12-09",
+   "title": "Rethinking Masking Policies for Federated Masked Image Modeling under Data Heterogeneity",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.09934": {
+   "date": "2026-12-09",
+   "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": ""
+  },
+  "2612.13078": {
+   "date": "2026-12-09",
+   "title": "BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -722,7 +762,12 @@
   "assemble from motifs efficient training free milp instance generation via agentic refinement": "2612.10684",
   "rail gad relation aware inconsistency learning for cross domain zero shot node anomaly detection on multiplex graphs": "2612.08801",
   "mathclarify proactive clarification for real world multimodal mathematical reasoning": "2612.10588",
-  "rethinking text first pretraining for audio language models": "2612.06721"
+  "rethinking text first pretraining for audio language models": "2612.06721",
+  "knowledge circuits for knowledge manipulation in large language models": "2612.09775",
+  "rethinking tabular foundation models for decision making with enterprise data ontology renormalization for transferable representations": "2612.11450",
+  "rethinking masking policies for federated masked image modeling under data heterogeneity": "2612.12804",
+  "minimax h3 on ascend npus comprehensive optimization for efficient deployment": "2612.09934",
+  "biggergeosound scaling and rethinking bioacoustic cross view geo localization": "2612.13078"
  },
- "updated_at": "2026-12-08T16:11:23+08:00"
+ "updated_at": "2026-12-09T15:40:47+08:00"
 }

@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-09",
+ "status": "final",
+ "created_at": "2026-12-09T15:39:52+08:00",
+ "updated_at": "2026-12-09T15:40:47+08:00",
+ "window": {
+  "start": "2026-12-05",
+  "end": "2026-12-09"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-05",
+   "end": "2026-12-09"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1617,
+  "excluded_seen": 2,
+  "excluded_negative": 43,
+  "excluded_short": 0,
+  "pool": 1572
+ },
+ "topic_distribution": {
+  "大模型与推理": 547,
+  "多模态与视觉": 383,
+  "理论、评测与数据": 294,
+  "效率、系统与安全": 137,
+  "强化学习与智能体": 94,
+  "其他": 62,
+  "语音与音频": 55
+ },
+ "selected": [
+  {
+   "id": "2612.09775",
+   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 13.075,
+   "published": "2026-12-06",
+   "authors": [
+    "Yunzhi Yao",
+    "Ningyu Zhang",
+    "Buqiang Xu",
+    "Hao Deng",
+    "Xu Wang",
+    "Shumin Deng",
+    "Mengru Wang",
+    "Xiang Wang",
+    "Huajun Chen"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.09775",
+   "pdf_url": "https://arxiv.org/pdf/2612.09775",
+   "html_url": "https://arxiv.org/html/2612.09775",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.09775",
+   "comment": "",
+   "abstract": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this paper, we study knowledge editing from a circuit-level perspective. We argue that factual knowledge should not be understood solely as localized FFN memories, but rather as computations supported by distributed circuits involving information extraction, routing, and integration. Our analysis of knowledge circuits reveals that FFN-centered editing methods may update local associations without ensuring that the new knowledge is accessible to the reasoning pathways that depend on it. Motivated by this finding, we propose CaKE+, a continual editing method that incorporates circuit-level constraints into the editing process. CaKE+ first constructs circuit-aware data aligned with the model's multi-hop reasoning procedure, and then identifies batch-level critical circuit components to guide constrained parameter updates. Experiments on continual editing benchmarks demonstrate that CaKE+ substantially improves the use of edited knowledge in multi-hop question answering, while maintaining locality and general capability preservation. These results indicate that mechanistic interpretability can serve not only as an analysis tool, but also as a principled basis for designing more reliable knowledge editing methods.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 8.4,
+    "hf": 2.375,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.09775-knowledge-circuits-for-knowledge-manipulation-in.md"
+  },
+  {
+   "id": "2612.11450",
+   "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 12.0,
+   "published": "2026-12-07",
+   "authors": [
+    "Joongyeub Yeo",
+    "Christopher T. Symons"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.11450",
+   "pdf_url": "https://arxiv.org/pdf/2612.11450",
+   "html_url": "https://arxiv.org/html/2612.11450",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "To appear in the 40th Conference on Neural Information Processing Systems (NeurIPS 2026) Workshop: PTA: From Pretrained Representations to Acting Agents",
+   "abstract": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operational units, with heterogeneous and often non-overlapping schemas. We address this challenge through ontology renormalization; rather than forcing heterogeneous schemas into a shared feature vocabulary, we map each row into a fixed set of G persistent, objective-aligned groups. We pretrain a tabular backbone with self-supervised grouped tabular JEPA (GT-JEPA). We study this framework in healthcare engagement, where new programs frequently face severe cold-start and sparse feedback. On proprietary program tables, leave-one-program-out evaluation with a frozen backbone and label-only holdout shows that GT-JEPA improves engagement-propensity ranking relative to the same grouped encoder without SSL. This suggests that the learned representation can transfer across programs, even when their data schemas differ and they come from several clients, and that downstream decision-making can be effectively supported from the shared backbone.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.11450-rethinking-tabular-foundation-models-for.md"
+  },
+  {
+   "id": "2612.12804",
+   "title": "Rethinking Masking Policies for Federated Masked Image Modeling under Data Heterogeneity",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 12.0,
+   "published": "2026-12-08",
+   "authors": [
+    "Xuanyu Chen",
+    "Shuai Wang",
+    "Nan Yang",
+    "Dong Yuan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.12804",
+   "pdf_url": "https://arxiv.org/pdf/2612.12804",
+   "html_url": "https://arxiv.org/html/2612.12804",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027",
+   "abstract": "Masked image modeling (MIM) enables effective representation learning from distributed unlabeled data, but its behavior under heterogeneous federated environments remains insufficiently understood. Existing federated MIM methods largely inherit random masking from centralized training, overlooking the inconsistency that independently sampled masks may introduce across non-IID clients. We theoretically analyze the role of masking and show that masking-dependent deviation governs worst-case semantic representability and representation sensitivity, establishing masking as a key factor in federated MIM robustness. We further demonstrate that deviation-aware guided masking achieves a more favorable worst-case semantic representability bound than random masking. Motivated by this finding, we propose FedProtoMask, a plug-and-play framework combining Prototype-Guided Masking and Adaptive Reconstruction Weighting. The former coordinates client-side mask construction using aggregated semantic prototypes, while the latter adaptively reweights patch-level reconstruction losses. Experiments across various non-IID settings show that FedProtoMask outperforms leading federated self-supervised learning methods and consistently improves existing federated MIM frameworks as an add-on.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.12804-rethinking-masking-policies-for-federated-masked.md"
+  },
+  {
+   "id": "2612.09934",
+   "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 11.013,
+   "published": "2026-12-06",
+   "authors": [
+    "Yunfeng Wu",
+    "Liwei Xu",
+    "Zihao He",
+    "Songhua Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.09934",
+   "pdf_url": "https://arxiv.org/pdf/2612.09934",
+   "html_url": "https://arxiv.org/html/2612.09934",
+   "code_url": "https://github.com/WillWu111/MiniMax-H3-on-Ascend-NPUs",
+   "hf_url": "https://huggingface.co/papers/2612.09934",
+   "comment": "",
+   "abstract": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields scattered KV accesses and fragmented tiles on Ascend NPUs, limiting Cube utilization. To address these drawbacks, we redesign the VSA kernel to process selected KV blocks in groups and pack fragmented blocks into dense tiles suited to the NPU's Cube units. Second, we identify a trade-off in conventional coarse-to-fine generation: mild refinement can preserve the draft's layout while failing to recover fine structures that native high-resolution generation can produce, whereas stronger refinement can disrupt the original composition. We argue that a self-contained coarse layout is necessary for the refinement stage to recover high-resolution detail with only fine-grained corrections. To bring the best of both worlds, we therefore propose (1) cross-resolution distribution-matching distillation to improve coarse layouts under the guidance of a native high-resolution teacher, and (2) a Bezier-inspired refinement mechanism that restores fine details while preserving the draft's composition. Moreover, we improve inference efficiency through device-count-aware communication scheduling, layer pruning, quantization, and AdaLN precomputation. Experiments on a single Ascend 910B NPU show that Ascend-H3 achieves 24.7x and 66.3x speedups over MiniMax-H3 for 124- and 345-frame videos, respectively. Ascend-H3 also runs on a Huawei smartphone NPU and outperforms recent state-of-the-art baselines in generation quality.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.0,
+    "opinion": 6.2,
+    "hf": 1.613,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.09934-minimax-h3-on-ascend-npus-comprehensive.md"
+  },
+  {
+   "id": "2612.13078",
+   "title": "BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 9.15,
+   "published": "2026-12-08",
+   "authors": [
+    "Robin-Nico Kampa",
+    "Fabian Deuser",
+    "Konrad Habel",
+    "Anna Bößendörfer",
+    "Tobias Hallmen",
+    "Norbert Oswald"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.13078",
+   "pdf_url": "https://arxiv.org/pdf/2612.13078",
+   "html_url": "https://arxiv.org/html/2612.13078",
+   "code_url": "https://github.com/Strolchii/Spectrum4Geo",
+   "hf_url": "",
+   "comment": "Accepted to WACV 2027",
+   "abstract": "Sound carries rich geographic information - acoustic patterns correlate with environments, making audio a natural cue for geo-localization. While this task may never be solved at high precision, deep learning approaches enable soundscape mapping for urban planning, noise monitoring, and biodiversity assessment. To advance sound-driven cross-view geo-localization and soundscape mapping, especially for biodiversity assessment, we introduce the BiggerGeoSound dataset, new continent-aware metrics, and our Spectrum4Geo approach. BiggerGeoSound comprises over 1.47 million recordings totaling more than 14,000 hours of audio, with an emphasis on animal vocalizations drawn from over 1.28 million observations. Our continent-aware metrics reveal continent-level bias in the model's retrieval behavior. This matters for sound-driven geo-localization, where such bias can be amplified by the task's high uncertainty. Spectrum4Geo avoids textual metadata and modality-specific branches by using a shared-weight Vision Transformer trained with contrastive learning to align mel-spectrograms and overhead imagery. Its spectrogram chunking strategy supports variable-length audio in training and evaluation, with the largest retrieval gains on long recordings. Spectrum4Geo achieves state-of-the-art retrieval on GeoSound without metadata and even surpasses metadata-based approaches on SoundingEarth. Altogether, our contributions form a continent-aware framework for sound-driven cross-view geo-localization and large-scale soundscape mapping. We demonstrate its soundscape mapping potential, including a showcase distinguishing acoustically similar sister species, while the metrics provide new insights into geographic bias. Our code, model weights and dataset metadata are publicly available at https://github.com/Strolchii/Spectrum4Geo.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.13078-biggergeosound-scaling-and-rethinking.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.11154",
+   "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.224,
+   "abs_url": "https://arxiv.org/abs/2612.11154"
+  },
+  {
+   "id": "2612.12986",
+   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 10.75,
+   "abs_url": "https://arxiv.org/abs/2612.12986"
+  },
+  {
+   "id": "2612.13578",
+   "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.45,
+   "abs_url": "https://arxiv.org/abs/2612.13578"
+  },
+  {
+   "id": "2612.13699",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.25,
+   "abs_url": "https://arxiv.org/abs/2612.13699"
+  },
+  {
+   "id": "2612.11688",
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.11688"
+  },
+  {
+   "id": "2612.12811",
+   "title": "IAPure: Rethinking Purification-Resistant Personalization Defenses via Identity-Aware Diffusion Purification",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.12811"
+  },
+  {
+   "id": "2612.11844",
+   "title": "Coding2Anything",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.11844"
+  },
+  {
+   "id": "2612.11873",
+   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+   "topic": "强化学习与智能体",
+   "venue": "TMLR",
+   "score": 9.8,
+   "abs_url": "https://arxiv.org/abs/2612.11873"
+  }
+ ],
+ "digest_path": "digests/2026-12-09.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-09T15:40:47+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.09775",
+   "2612.11450",
+   "2612.12804",
+   "2612.09934",
+   "2612.13078"
+  ],
+  "at": "2026-12-09T15:40:47+08:00"
+ }
+}
