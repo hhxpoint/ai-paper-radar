@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-10",
+ "status": "final",
+ "created_at": "2026-12-10T19:16:10+08:00",
+ "updated_at": "2026-12-10T19:17:00+08:00",
+ "window": {
+  "start": "2026-12-06",
+  "end": "2026-12-10"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-06",
+   "end": "2026-12-10"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1611,
+  "excluded_seen": 4,
+  "excluded_negative": 39,
+  "excluded_short": 0,
+  "pool": 1568
+ },
+ "topic_distribution": {
+  "大模型与推理": 550,
+  "多模态与视觉": 376,
+  "理论、评测与数据": 287,
+  "效率、系统与安全": 122,
+  "强化学习与智能体": 89,
+  "其他": 73,
+  "语音与音频": 71
+ },
+ "selected": [
+  {
+   "id": "2612.14308",
+   "title": "Consensus Is Not Evidence: Rethinking Self-Reward for Test-Time VLM Improvement",
+   "topic": "多模态与视觉",
+   "venue": "AAAI",
+   "score": 14.2,
+   "published": "2026-12-09",
+   "authors": [
+    "Mingsi Liu",
+    "Haipeng Li",
+    "Jingyu Hu",
+    "Jiahao Ge",
+    "Linlong Fan",
+    "Zhengzhe Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.14308",
+   "pdf_url": "https://arxiv.org/pdf/2612.14308",
+   "html_url": "https://arxiv.org/html/2612.14308",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI-27. This version includes the supplementary material",
+   "abstract": "Label-free, model-intrinsic test-time methods often improve vision-language models (VLMs) by sampling multiple responses and treating their agreement as evidence of correctness, either for response selection or model adaptation. Repeated sampling can reduce stochastic variation, but the reliability of the resulting consensus still depends on how agreement is measured, how certain the response distribution is, and whether repeated answers are grounded in the current visual input rather than a shared response bias. We therefore ask: when is such consensus actually reliable? Across constrained and open-vocabulary visual question answering benchmarks, we identify three recurring failures. Exact matching splits semantically equivalent responses and underestimates support for the same answer. Consensus becomes less reliable when sampled responses are divided among more competing answers. Moreover, highly consistent predictions can remain unchanged after image intervention, showing that repeated agreement does not necessarily reflect evidence from the image. Test-time self-improvement thus requires that semantic agreement, group uncertainty, and visual dependence be expressed as label-free candidate-level signals, rather than group-level statistics. We introduce PROVE, a unified verifier that measures semantic support, adjusts reward sharpness according to group uncertainty, and estimates image dependence through visual intervention. PROVE requires neither external supervision nor an auxiliary model. The same score supports both test-time scaling (TTS) and test-time reinforcement learning (TTRL). Across eleven benchmarks, PROVE outperforms the strongest TTS baseline by 4.08/6.69 points and the strongest TTRL baseline by 2.56/12.55 points on constrained/open-vocabulary tasks, showing that reliable consensus must be semantic, uncertainty-aware, and visually grounded.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.14308-consensus-is-not-evidence-rethinking-self-reward.md"
+  },
+  {
+   "id": "2612.15336",
+   "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 13.65,
+   "published": "2026-12-09",
+   "authors": [
+    "Hanyun Cui",
+    "Fansen Meng",
+    "Yuan Meng",
+    "Yufeng Yao",
+    "Kangye Ji",
+    "Zhi Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.15336",
+   "pdf_url": "https://arxiv.org/pdf/2612.15336",
+   "html_url": "https://arxiv.org/html/2612.15336",
+   "code_url": "https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027. 17 pages (including appendix). Code: https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration",
+   "abstract": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked design space and explore two fundamental questions: what calibration data should be used, and how should it be used across heterogeneous VLM modules? Specifically, across five VLM backbones spanning frozen and multimodally adapted language models, representative pruning families, and four evaluation benchmarks, we establish three key findings. First, task matching is an unreliable calibration-source heuristic. Input-representation proximity to the evaluation data does not predict post-pruning activation fidelity. Second, joint and factorized calibration are not interchangeable. A shared multimodal stream favors visual-token fidelity at the expense of textual representations, and the preferred stream is governed by whether the language model underwent multimodal adaptation during training. Third, factorization exposes asymmetric source requirements across modules that source diversity alone cannot explain. The vision encoder remains broadly robust across natural-image sources and visual domain shifts, whereas the language model degrades with generic web text and benefits from text that preserves visually grounded linguistic structure. Overall, our study reframes calibration from a fixed procedural step into a practical optimization dimension for VLM pruning, revealing cross-modal heterogeneity as a key to unlocking the performance potential of model compression.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.15336-rethinking-calibration-for-vision-language-model.md"
+  },
+  {
+   "id": "2612.11844",
+   "title": "Coding2Anything",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 12.8,
+   "published": "2026-12-06",
+   "authors": [
+    "Ke Wang",
+    "Jingtong Tan",
+    "Chengyu Shen",
+    "Zhen Hao Wong",
+    "Runming He",
+    "Haoyuan Liang",
+    "Xi Chen",
+    "Dave Christian Thio",
+    "Yunpu Xu",
+    "Guowen Li",
+    "Qiuyan Sun",
+    "Zhen Huang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.11844",
+   "pdf_url": "https://arxiv.org/pdf/2612.11844",
+   "html_url": "https://arxiv.org/html/2612.11844",
+   "code_url": "https://github.com/OpenDCAI/Coding2Anything",
+   "hf_url": "https://huggingface.co/papers/2612.11844",
+   "comment": "",
+   "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 8.6,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.11844-coding2anything.md"
+  },
+  {
+   "id": "2612.13699",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 12.75,
+   "published": "2026-12-08",
+   "authors": [
+    "Xiaoyu Liu",
+    "Yongdong Luo",
+    "Yuhao Chen",
+    "YiFan Zhang",
+    "Minghua Wu",
+    "Xiawu Zheng",
+    "Yibo Hu",
+    "Meiguang Jin",
+    "Chaoyou Fu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.13699",
+   "pdf_url": "https://arxiv.org/pdf/2612.13699",
+   "html_url": "https://arxiv.org/html/2612.13699",
+   "code_url": "https://github.com/lxysl/TWMI-Bench",
+   "hf_url": "https://huggingface.co/papers/2612.13699",
+   "comment": "Accepted to AAAI 2027. Project page: https://lxysl.github.io/TWMI-Bench/",
+   "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 3.05,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.13699-twmi-bench-benchmarking-active-visual-agents.md"
+  },
+  {
+   "id": "2612.14317",
+   "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 8.674,
+   "published": "2026-12-09",
+   "authors": [
+    "Jie Jin",
+    "Ziyin Ma",
+    "Min Yin",
+    "Jinyu Chen",
+    "Haigang Song",
+    "Zhaoyi Zhang",
+    "Shude Yang",
+    "Yu Yao"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.14317",
+   "pdf_url": "https://arxiv.org/pdf/2612.14317",
+   "html_url": "https://arxiv.org/html/2612.14317",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.14317",
+   "comment": "17 pages, 1 figure",
+   "abstract": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability. We train the same 350M autoregressive talker, with the same data, architecture, steps and audio exposure, to write ten targets. With reconstruction references within 0.4 CER points, the writability gap on long Chinese and English replies is +0.4-0.8 points for the audio encoder space of a speech LLM (before or after its projector), +1.9 for semantic S3 tokens at a matching frame rate, and +2.9 for codec tokens, across two training seeds. Discreteness accounts for a large part of the codec's gap: regressing the continuous latent of the same codec, rendered by the same decoder, lowers it to +0.9-1.2, though independent recognisers still place it behind the encoder spaces. Continuity is not sufficient either: off-the-shelf Whisper features are as hard as semantic tokens (+2.2), whereas two encoders initialised from the same Whisper model and then trained inside audio LLMs, Qwen2-Audio and Kimi-Audio, are as easy to write as ours (+0.4 and +0.8). Fine-tuning Whisper on in-domain transcription roughly halves its gap whether it is read by its own decoder (+1.0) or by an LLM (+0.7); the difference between readers is within run-to-run variation. On short read sentences only the token targets stay clearly behind, and in a listening test the codec path is rated least natural. We then describe a full-duplex system that speaks in a speech LLM's own audio-input embedding: a 350M talker writes it (2.6% CER), a streaming decoder renders it with a prompted voice, the same frozen LLM reads its own output without re-encoding audio, and first audio arrives in 0.24 s on one H100.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 5.0,
+    "hf": 0.624,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.14317-easy-to-reconstruct-hard-to-generate-measuring.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.13678",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 11.795,
+   "abs_url": "https://arxiv.org/abs/2612.13678"
+  },
+  {
+   "id": "2612.15230",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.15230"
+  },
+  {
+   "id": "2612.12986",
+   "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 10.75,
+   "abs_url": "https://arxiv.org/abs/2612.12986"
+  },
+  {
+   "id": "2612.06285",
+   "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.3,
+   "abs_url": "https://arxiv.org/abs/2612.06285"
+  },
+  {
+   "id": "2612.12811",
+   "title": "IAPure: Rethinking Purification-Resistant Personalization Defenses via Identity-Aware Diffusion Purification",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.12811"
+  },
+  {
+   "id": "2612.13082",
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.13082"
+  },
+  {
+   "id": "2612.14245",
+   "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.14245"
+  },
+  {
+   "id": "2612.14655",
+   "title": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.85,
+   "abs_url": "https://arxiv.org/abs/2612.14655"
+  }
+ ],
+ "digest_path": "digests/2026-12-10.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-10T19:17:00+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.14308",
+   "2612.15336",
+   "2612.11844",
+   "2612.13699",
+   "2612.14317"
+  ],
+  "at": "2026-12-10T19:17:00+08:00"
+ }
+}

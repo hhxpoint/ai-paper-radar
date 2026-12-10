@@ -680,6 +680,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.14308": {
+   "date": "2026-12-10",
+   "title": "Consensus Is Not Evidence: Rethinking Self-Reward for Test-Time VLM Improvement",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.15336": {
+   "date": "2026-12-10",
+   "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.11844": {
+   "date": "2026-12-10",
+   "title": "Coding2Anything",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.13699": {
+   "date": "2026-12-10",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.14317": {
+   "date": "2026-12-10",
+   "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -767,7 +807,12 @@
   "rethinking tabular foundation models for decision making with enterprise data ontology renormalization for transferable representations": "2612.11450",
   "rethinking masking policies for federated masked image modeling under data heterogeneity": "2612.12804",
   "minimax h3 on ascend npus comprehensive optimization for efficient deployment": "2612.09934",
-  "biggergeosound scaling and rethinking bioacoustic cross view geo localization": "2612.13078"
+  "biggergeosound scaling and rethinking bioacoustic cross view geo localization": "2612.13078",
+  "consensus is not evidence rethinking self reward for test time vlm improvement": "2612.14308",
+  "rethinking calibration for vision language model weight pruning source selection stream design and module specific sensitivity": "2612.15336",
+  "coding2anything": "2612.11844",
+  "twmi bench benchmarking active visual agents across multiple images": "2612.13699",
+  "easy to reconstruct hard to generate measuring the writability of speech generation targets": "2612.14317"
  },
- "updated_at": "2026-12-09T15:40:47+08:00"
+ "updated_at": "2026-12-10T19:17:00+08:00"
 }
