@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-11",
+ "status": "final",
+ "created_at": "2026-12-11T20:00:26+08:00",
+ "updated_at": "2026-12-11T20:01:20+08:00",
+ "window": {
+  "start": "2026-12-07",
+  "end": "2026-12-11"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-07",
+   "end": "2026-12-11"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1601,
+  "excluded_seen": 5,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 1561
+ },
+ "topic_distribution": {
+  "大模型与推理": 555,
+  "多模态与视觉": 354,
+  "理论、评测与数据": 300,
+  "效率、系统与安全": 127,
+  "强化学习与智能体": 96,
+  "语音与音频": 65,
+  "其他": 64
+ },
+ "selected": [
+  {
+   "id": "2612.15230",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 13.45,
+   "published": "2026-12-09",
+   "authors": [
+    "Xikai Liu",
+    "Chunyang Li",
+    "Yingxin Li",
+    "Kaiyu Jiang",
+    "Bin Wen",
+    "Tingting Gao"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.15230",
+   "pdf_url": "https://arxiv.org/pdf/2612.15230",
+   "html_url": "https://arxiv.org/html/2612.15230",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.15230",
+   "comment": "16 pages",
+   "abstract": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 7.9,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.15230-rethinking-search-agents-beyond-weights-harness.md"
+  },
+  {
+   "id": "2612.16893",
+   "title": "C$^{3}$-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 12.258,
+   "published": "2026-12-10",
+   "authors": [
+    "Peiyuan Zhang",
+    "Qiuwei Ren",
+    "Xueying Li",
+    "Yibo Wang",
+    "Wenhui Jin",
+    "Hongbo Liu",
+    "Ningjing Liu",
+    "Xiangyu Zhao",
+    "Pengfei Chen",
+    "Yu Tian",
+    "Shaofeng Zhang",
+    "Zhihang Zhong"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.16893",
+   "pdf_url": "https://arxiv.org/pdf/2612.16893",
+   "html_url": "https://arxiv.org/html/2612.16893",
+   "code_url": "https://github.com/VisionXLab/C3-Edit",
+   "hf_url": "https://huggingface.co/papers/2612.16893",
+   "comment": "",
+   "abstract": "Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging. Existing benchmarks offer only a fragmented view of editing complexity, failing to systematically characterize the factors governing real-world difficulty. To bridge this gap, we present C$^{3}$-Edit Bench, grounded in three complementary dimensions: sCene complexity, fine-grained Constraints, and operation Compositions. It comprises 1,300 carefully curated tasks across four difficulty tiers and combines atomic checklist verification for instruction following with region-decoupled visual consistency assessment for target attribute preservation and non-target consistency. Extensive evaluations of existing editing approaches reveal their persistent limitations in complete instruction execution and uninstructed content preservation; even the top-performing model, GPT Image 2, fully satisfies only 41.38% of Extreme tasks. To address these limitations, we propose C$^{3}$-Edit Agent, a training-free framework integrating multi-strategy exploration, verifiable progressive refinement, and source-pixel anchoring. Across all 21 evaluated approaches, our agent achieves competitive overall strict instruction accuracy and the highest non-target consistency (31.50 dB PSNR, 0.9046 SSIM). Together, our benchmark and agent establish a solid foundation for more comprehensive evaluation and reliable execution of complex image editing.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 7.9,
+    "hf": 2.158,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.16893-c-3-edit-rethinking-complex-instruction-guided.md"
+  },
+  {
+   "id": "2612.17346",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.95,
+   "published": "2026-12-10",
+   "authors": [
+    "Hongyang Du",
+    "Yunfei Xie",
+    "Cheng Wan",
+    "Xiaoyan Cong",
+    "Shihang Gui",
+    "Shitian Zhao",
+    "Vitor Guizilini",
+    "Chen Wei",
+    "Junjie Ye",
+    "Yue Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.17346",
+   "pdf_url": "https://arxiv.org/pdf/2612.17346",
+   "html_url": "https://arxiv.org/html/2612.17346",
+   "code_url": "https://github.com/Hongyang-Du/code_as_pixels",
+   "hf_url": "https://huggingface.co/papers/2612.17346",
+   "comment": "",
+   "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.5,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.17346-code-as-pixels-language-model-programs-for.md"
+  },
+  {
+   "id": "2612.14777",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.45,
+   "published": "2026-12-09",
+   "authors": [
+    "Liujia Ma",
+    "Yiming Hao",
+    "Jiewen Xiao",
+    "Yuantao Chen",
+    "Mutian Xu",
+    "Xiaoguang Han"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.14777",
+   "pdf_url": "https://arxiv.org/pdf/2612.14777",
+   "html_url": "https://arxiv.org/html/2612.14777",
+   "code_url": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "hf_url": "https://huggingface.co/papers/2612.14777",
+   "comment": "Technical report. 22 pages, 11 figures, 7 tables",
+   "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.0,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.14777-object-anchor-scaling-instance-centric.md"
+  },
+  {
+   "id": "2612.14291",
+   "title": "Larynx segmentation in mid-sagittal speech production real-time MRI",
+   "topic": "语音与音频",
+   "venue": "Interspeech 2026",
+   "score": 7.9,
+   "published": "2026-12-09",
+   "authors": [
+    "Yubin Zhang",
+    "Xuan Shi",
+    "Kevin Huang",
+    "Prakash Kumar",
+    "Kevin Lee",
+    "Louis Goldstein",
+    "Krishna Nayak",
+    "Shrikanth Narayanan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.14291",
+   "pdf_url": "https://arxiv.org/pdf/2612.14291",
+   "html_url": "https://arxiv.org/html/2612.14291",
+   "code_url": "https://github.com/pkuzyb/larynx_segmentation",
+   "hf_url": "",
+   "comment": "accepted to Interspeech 2026",
+   "abstract": "The spatiotemporal dynamics and coordination of laryngeal movements remain incompletely characterized. This study introduces a larynx segmentation and analysis pipeline for mid-sagittal speech production real-time MRI using Mask2Former, combining supervised learning with semi-supervised refinement. Our results suggest sufficient segmentation performance with 33-79 annotations per participant (25-60% of 794 training samples / 6 participants) using a 5% marginal gain threshold. Additional annotations beyond this yield diminishing returns. Semi-supervised learning achieves modest improvements but sometimes degrades performance and cannot reach the fully supervised upper bound. Results from a sample phonetic study on Mandarin tones demonstrate the capability of mid-sagittal speech production real-time MRI to capture spatiotemporal laryngeal dynamics, including both intrinsic and extrinsic pitch control and laryngeal constriction mechanisms. The proposed pipeline opens new avenues for studying laryngeal behaviors in linguistic contrasts such as voicing, tone, and phonation types using real-time MRI. Code repository: https://github.com/pkuzyb/larynx_segmentation.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 1.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.14291-larynx-segmentation-in-mid-sagittal-speech.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.15895",
+   "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 11.2,
+   "abs_url": "https://arxiv.org/abs/2612.15895"
+  },
+  {
+   "id": "2612.17231",
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.17231"
+  },
+  {
+   "id": "2612.16707",
+   "title": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.25,
+   "abs_url": "https://arxiv.org/abs/2612.16707"
+  },
+  {
+   "id": "2612.15941",
+   "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.15941"
+  },
+  {
+   "id": "2612.16679",
+   "title": "Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.16679"
+  },
+  {
+   "id": "2612.16751",
+   "title": "The Knowledge-Context Protocol for Chemistry",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.05,
+   "abs_url": "https://arxiv.org/abs/2612.16751"
+  },
+  {
+   "id": "2612.14245",
+   "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.14245"
+  },
+  {
+   "id": "2612.16595",
+   "title": "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.86,
+   "abs_url": "https://arxiv.org/abs/2612.16595"
+  }
+ ],
+ "digest_path": "digests/2026-12-11.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-11T20:01:20+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.15230",
+   "2612.16893",
+   "2612.17346",
+   "2612.14777",
+   "2612.14291"
+  ],
+  "at": "2026-12-11T20:01:20+08:00"
+ }
+}

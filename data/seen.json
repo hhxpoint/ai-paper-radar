@@ -720,6 +720,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.15230": {
+   "date": "2026-12-11",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.16893": {
+   "date": "2026-12-11",
+   "title": "C$^{3}$-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.17346": {
+   "date": "2026-12-11",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.14777": {
+   "date": "2026-12-11",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.14291": {
+   "date": "2026-12-11",
+   "title": "Larynx segmentation in mid-sagittal speech production real-time MRI",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "Interspeech 2026"
   }
  },
  "titles": {
@@ -812,7 +852,12 @@
   "rethinking calibration for vision language model weight pruning source selection stream design and module specific sensitivity": "2612.15336",
   "coding2anything": "2612.11844",
   "twmi bench benchmarking active visual agents across multiple images": "2612.13699",
-  "easy to reconstruct hard to generate measuring the writability of speech generation targets": "2612.14317"
+  "easy to reconstruct hard to generate measuring the writability of speech generation targets": "2612.14317",
+  "rethinking search agents beyond weights harness evolution via recursive self improvement": "2612.15230",
+  "c 3 edit rethinking complex instruction guided image editing across scenes constraints and compositions": "2612.16893",
+  "code as pixels language model programs for better image diffusion": "2612.17346",
+  "object anchor scaling instance centric generative video rendering": "2612.14777",
+  "larynx segmentation in mid sagittal speech production real time mri": "2612.14291"
  },
- "updated_at": "2026-12-10T19:17:00+08:00"
+ "updated_at": "2026-12-11T20:01:20+08:00"
 }
