@@ -760,6 +760,46 @@
     "语音与音频"
    ],
    "venue": "Interspeech 2026"
+  },
+  "2612.17231": {
+   "date": "2026-12-12",
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.15895": {
+   "date": "2026-12-12",
+   "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.16679": {
+   "date": "2026-12-12",
+   "title": "Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.16595": {
+   "date": "2026-12-12",
+   "title": "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.15285": {
+   "date": "2026-12-12",
+   "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "AAAI"
   }
  },
  "titles": {
@@ -857,7 +897,12 @@
   "c 3 edit rethinking complex instruction guided image editing across scenes constraints and compositions": "2612.16893",
   "code as pixels language model programs for better image diffusion": "2612.17346",
   "object anchor scaling instance centric generative video rendering": "2612.14777",
-  "larynx segmentation in mid sagittal speech production real time mri": "2612.14291"
+  "larynx segmentation in mid sagittal speech production real time mri": "2612.14291",
+  "typed plans lightweight judges rethinking representation and verification in tool calling agents": "2612.17231",
+  "beyond speedups capability correctness and coverage in agentic kernel generation": "2612.15895",
+  "accurate but not always reliable auditing calibration and interpretability of federated gastrointestinal endoscopy classifiers under client heterogeneity": "2612.16679",
+  "current data and evaluation practice fail to show whether content based detection of llm era bots works": "2612.16595",
+  "each base learner should have unique features interpretable stacked generalization in audio based developmental health screening": "2612.15285"
  },
- "updated_at": "2026-12-11T20:01:20+08:00"
+ "updated_at": "2026-12-12T20:19:34+08:00"
 }

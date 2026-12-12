@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-12",
+ "status": "final",
+ "created_at": "2026-12-12T20:18:43+08:00",
+ "updated_at": "2026-12-12T20:19:34+08:00",
+ "window": {
+  "start": "2026-12-08",
+  "end": "2026-12-12"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-08",
+   "end": "2026-12-12"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1601,
+  "excluded_seen": 9,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 1557
+ },
+ "topic_distribution": {
+  "大模型与推理": 553,
+  "多模态与视觉": 355,
+  "理论、评测与数据": 299,
+  "效率、系统与安全": 126,
+  "强化学习与智能体": 96,
+  "语音与音频": 64,
+  "其他": 64
+ },
+ "selected": [
+  {
+   "id": "2612.17231",
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.95,
+   "published": "2026-12-10",
+   "authors": [
+    "Akshat Pandey",
+    "Aryan Jain",
+    "Sarwari Mallela",
+    "Mohith Kotiya"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.17231",
+   "pdf_url": "https://arxiv.org/pdf/2612.17231",
+   "html_url": "https://arxiv.org/html/2612.17231",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods. These approaches have two problems. They are costly, because they run a heavy model on every call, even for simple tasks that a small model could handle. They are also not deterministic: an LLM reviewer can hallucinate, so it may approve a wrong plan or break a correct one, and the outcome cannot be predicted in advance. We propose a JEV-based architecture that adds certainty to planning at lower cost. A Qwen3-4B[17] planner writes a typed intermediate representation (IR) with explicit data references, return types and a safe/danger tag; JEV, a decision-only verifier that returns label probabilities and is applied with a fixed threshold, screens the plan before execution and each step after it; and a 27B editor and judge run only when JEV flags a problem. We compare with Reinforced Agent (GPT-4o with an o3-mini reviewer) on BFCL. On BFCL Non-Live, our 4B planner matches the reviewer system (91.2 vs. 91.8 relevance, and above the 90.9 of GPT-4o alone) while using 9.5x fewer reviewer calls, 19x less harm (0.6% vs. 11.7%) and a 2.9x higher help : harm ratio (9.1:1 vs. 3.1:1). LoRA tuning raises relevance to 94.9, and typed IR is broken less by the reviewer than a graph plan (help : harm 9.1:1 vs. 3.7:1). Similar performance is seen on TaskBench and τ2-bench. Typed plans with selective, probabilistic verification thus match a large reviewer at a fraction of the cost.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.17231-typed-plans-lightweight-judges-rethinking.md"
+  },
+  {
+   "id": "2612.15895",
+   "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.7,
+   "published": "2026-12-09",
+   "authors": [
+    "Ankita Nayak",
+    "Burak Bartan",
+    "Taras Sereda",
+    "Natalie Serrino"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.15895",
+   "pdf_url": "https://arxiv.org/pdf/2612.15895",
+   "html_url": "https://arxiv.org/html/2612.15895",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accompanying blog post: https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation",
+   "abstract": "Large language model (LLM) agents can now generate high-performance kernels for GPUs and other accelerators, reporting ever-larger speedups over reference baselines. We argue that these speedups are an unreliable measure of progress. Baseline performance varies widely, so a speedup conveys little without knowing how strong the baseline is. Furthermore, a fast kernel may be quietly wrong, or fast only on the specific shape it was tuned for. Drawing on our experience building agentic kernel generation systems and, crucially, deploying their kernels into production inference on real hardware, we reframe agentic kernel generation around three first-class objectives that speedup alone cannot capture. Capability measures a kernel by its fraction of speed-of-light on the target hardware rather than its speedup over a baseline, correctness holds it to the intended production contract beyond the tested tolerance and input range, and coverage demands performance across shapes rather than a single tuned configuration. We describe Auto-KForge, our agentic kernel generation system, and use real failure cases from it to show methods that address each objective and the improvements they yield. We close with a call to build these objectives into generation systems and benchmarks that surface them alongside speedups.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.0,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.15895-beyond-speedups-capability-correctness-and.md"
+  },
+  {
+   "id": "2612.16679",
+   "title": "Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.2,
+   "published": "2026-12-10",
+   "authors": [
+    "Muhammad Danial Ahmad Qureshi",
+    "Yasir Mahmood",
+    "Syed Farooq Ali",
+    "Ehtesham ul Haq Dar"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.16679",
+   "pdf_url": "https://arxiv.org/pdf/2612.16679",
+   "html_url": "https://arxiv.org/html/2612.16679",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Federated learning lets hospitals train gastrointestinal (GI) endoscopy classifiers without pooling images, and such models are routinely reported as both accurate and well-calibrated. We show that this reassurance is conditional: the standard evaluation, on identically distributed (IID) clients, overstates how reliable these models remain once clients differ, as they do in any real multi-institutional setting. Using a combined Kvasir set of 4,000 images across eight classes, we benchmark ten models under a single Federated Averaging protocol and audit the strongest, a fine-tuned federated ConvNeXt-Tiny, not only for accuracy but for calibration and explanation faithfulness. Under balanced IID clients the framework is trustworthy on every axis: it reaches 94.17% accuracy and a 0.996 macro AUC at an expected calibration error (ECE) of 0.007; a controlled comparison shows federated-IID training is statistically indistinguishable from centralized training (McNemar, not significant); and Grad-CAM, LIME, and SHAP agree that predictions rest on clinically meaningful mucosal and lesion regions. Under a realistic non-IID partition, however, reliability degrades faster than headline accuracy implies: for the same backbone, accuracy falls to 84.0% while ECE rises roughly four-fold (0.014 to 0.063), so the model becomes not merely less accurate but overconfident -- precisely the failure that undermines its intended use as a triage-ready second reader. We argue that calibration and interpretability, measured under heterogeneity rather than assumed from IID splits, should be reporting standards for federated clinical imaging.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.16679-accurate-but-not-always-reliable-auditing.md"
+  },
+  {
+   "id": "2612.16595",
+   "title": "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.86,
+   "published": "2026-12-10",
+   "authors": [
+    "Nan Li",
+    "Bo Kang",
+    "Tijl De Bie"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.16595",
+   "pdf_url": "https://arxiv.org/pdf/2612.16595",
+   "html_url": "https://arxiv.org/html/2612.16595",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "LLM-generated content is increasingly common on social media, rising concern over large-scale manipulation through advanced bots. AI-detectors are remarkably effective at detecting LLM-generated texts, and thus hold promise for detecting such social media bots. However, the length of social media posts is often well below the threshold above which AI-detectors are reliable. For this reason, social media bot detectors also exploit other modalities, such as network connectivity, profile information, and measures of coordination between suspected accounts. Although the use of such other modalities is important, we argue it is important to assess how much the text modality by itself can contribute to LLM-era bot detection, as a function of the number of posts available. Understanding this is important to enable the design of bot detection systems that maximally exploit post texts, and that are robust against current or future campaigns that better evade detection through other modalities. Unfortunately, we find that the currently available benchmark datasets and evaluation practices are insufficient for assessing how effective LLM-era bot detectors are at exploiting post texts. We put forward four criteria any useful benchmark dataset must satisfy, and find that none of the existing ones satisfy all four. Furthermore, we suggest five design choices that must be made in an evaluation pipeline. To enable robust interpretation of the evaluation result, these must be reported, but that is rarely done in practice. We conclude our paper with concrete improvements in evaluation practices of text-based LLM-era bot detectors.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 7.56,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.16595-current-data-and-evaluation-practice-fail-to.md"
+  },
+  {
+   "id": "2612.15285",
+   "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+   "topic": "语音与音频",
+   "venue": "AAAI",
+   "score": 6.3,
+   "published": "2026-12-09",
+   "authors": [
+    "Paulo Mario P. Medina",
+    "Lanz Railey Fermin",
+    "James Patrick Verdan",
+    "Jose Marie Antonio Miñoza",
+    "Sebastian C. Ibañez",
+    "Erika Fille T. Legara"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.15285",
+   "pdf_url": "https://arxiv.org/pdf/2612.15285",
+   "html_url": "https://arxiv.org/html/2612.15285",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "24 pages, 2 figures, To be published in the 41st Annual AAAI Conference on Artificial Intelligence (Special Track on AI for Social Impact), Extended Version",
+   "abstract": "Learning and communication disorders affect approximately 5% and 8-9% of children worldwide, respectively, yet many remain unidentified due to limited access to developmental and allied health specialists. In the Philippines, 61% of students with disabilities in the public education system lack formal diagnoses, two out of three teachers report insufficient training to screen students, and practical constraints limit specialist deployment. To address these challenges, in partnership with specialists, we co-developed SABAY (Screening using AI-Based Assistance for Young Children), an end-to-end AI-assisted screening system that collects children's speech through a specialist-validated gamified application, analyzes recordings using a novel interpretable stacked generalization framework, and visualizes screening results through an interactive dashboard for targeted specialist deployment. Unlike conventional stacking approaches, the proposed framework trains each base learner on a distinct speech feature group (vocal, prosody, articulation, and Mel-frequency cepstral coefficient (MFCC)), improving interpretability while maintaining predictive performance. Evaluated using a five-fold group stratified cross-validation on a dataset of 81 children (45 with learning disorders or difficulties and 46 with communication disorders or difficulties), SABAY achieved mean recalls of $0.85$ (F1 = $0.83$) for learning disorders and $0.97$ (F1 = $0.82$) for communication disorders. These quantitative results are complemented by a Likert-scale survey of 5 test administrators who rated the AI-assisted screening tool significantly higher on end goal alignment ($p=0.0625$), sense of fulfillment ($p=0.0625$), ease of administration ($p=0.0938$), and time-efficiency ($p=0.0938$) than existing screening tools.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 0.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.15285-each-base-learner-should-have-unique-features.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.16707",
+   "title": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.25,
+   "abs_url": "https://arxiv.org/abs/2612.16707"
+  },
+  {
+   "id": "2612.15941",
+   "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.15941"
+  },
+  {
+   "id": "2612.16751",
+   "title": "The Knowledge-Context Protocol for Chemistry",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.05,
+   "abs_url": "https://arxiv.org/abs/2612.16751"
+  },
+  {
+   "id": "2612.16437",
+   "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.8,
+   "abs_url": "https://arxiv.org/abs/2612.16437"
+  },
+  {
+   "id": "2612.16121",
+   "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.61,
+   "abs_url": "https://arxiv.org/abs/2612.16121"
+  },
+  {
+   "id": "2612.14245",
+   "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.4,
+   "abs_url": "https://arxiv.org/abs/2612.14245"
+  },
+  {
+   "id": "2612.14655",
+   "title": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.35,
+   "abs_url": "https://arxiv.org/abs/2612.14655"
+  },
+  {
+   "id": "2612.13673",
+   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.13673"
+  }
+ ],
+ "digest_path": "digests/2026-12-12.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-12T20:19:34+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.17231",
+   "2612.15895",
+   "2612.16679",
+   "2612.16595",
+   "2612.15285"
+  ],
+  "at": "2026-12-12T20:19:34+08:00"
+ }
+}
