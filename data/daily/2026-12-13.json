@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-13",
+ "status": "final",
+ "created_at": "2026-12-13T17:59:15+08:00",
+ "updated_at": "2026-12-13T18:00:04+08:00",
+ "window": {
+  "start": "2026-12-09",
+  "end": "2026-12-13"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-09",
+   "end": "2026-12-13"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1300,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1310,
+  "excluded_seen": 13,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 1262
+ },
+ "topic_distribution": {
+  "大模型与推理": 444,
+  "多模态与视觉": 294,
+  "理论、评测与数据": 238,
+  "效率、系统与安全": 106,
+  "强化学习与智能体": 81,
+  "语音与音频": 50,
+  "其他": 49
+ },
+ "selected": [
+  {
+   "id": "2612.16707",
+   "title": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.75,
+   "published": "2026-12-10",
+   "authors": [
+    "Foivos Fioravantes",
+    "Fionn Mc Inerney"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.16707",
+   "pdf_url": "https://arxiv.org/pdf/2612.16707",
+   "html_url": "https://arxiv.org/html/2612.16707",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "To appear in the proceedings of AAAI 2027",
+   "abstract": "Majority illusion is a phenomenon in social networks concerning the consensus on the popularity of conflicting opinions. Given two opposing opinions, one held by the majority of the network's agents, and the other by the minority, an agent is under illusion if the majority of its neighbors believe in the minority opinion. This is undesirable, as the agent may form an erroneous picture of the prevalence of these opinions in the network. As such, multiple works have considered the optimization problem of minimally modifying the network so that no agent is under illusion. We continue this line of work, exploring the modification operation of isolating agents from the rest of the network, i.e., deleting the corresponding vertices. We provide a systematic algorithmic study of this problem. We first show that it is NP-hard and inapproximable. Despite this, we design a linear-time algorithm for trees. We then consider the more refined parameterized complexity paradigm. We prove that the problem is at least W[2]-hard parameterized by the solution size, diameter, maximum degree or even the pathwidth of the input graph, with the latter ruling out extending the positive result for trees to ``tree-like'' graphs. However, we prove that it is fixed-parameter tractable (FPT) parameterized by the neighborhood diversity, a parameter that generalizes the well-established vertex cover number.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 4.45,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.16707-eliminating-majority-illusion-via-vertex.md"
+  },
+  {
+   "id": "2612.15941",
+   "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "published": "2026-12-10",
+   "authors": [
+    "Sudipto Guha"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.15941",
+   "pdf_url": "https://arxiv.org/pdf/2612.15941",
+   "html_url": "https://arxiv.org/html/2612.15941",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Explainability matters most when a decision is about to be acted on. We posit that algorithms that produce a quantity should explain it themselves. In many legacy ML applications, however, third-party explainers fill the gap, often with assumptions and methods that may not fit the context. TreeSHAP gives a concrete case. Its fast implementations integrate over exponentially many subsets with powerful but context-limited numerical methods: fixed quadrature rules, roots of unity, and long products of small probabilities. Each is exact only under conditions, a bounded degree or infinite precision, that are checked on finite benchmarks before use. Fixing parameters on benchmarks leaves correctness a derived, unchecked quantity. Where the computation succeeds, checking it is cheap; the failures likely need different, correct algorithms. Explanations are sought precisely when simple downstream rules have failed and imminent action is considered; benchmark averages do not represent how these algorithms behave in actual use. This issue will be increasingly germane in decentralized, agentic ML. One-pass streaming algorithms meet the same issue by certifying their own work and replaying under a revised guess. We apply this to tree explanations: each answer carries a bound, a decision is released only when the bound certifies it, and otherwise the query moves to a costlier rung or is returned undecided. Formats, quadrature orders and schedules become rungs, so correctness stays fixed while time and memory vary. We provide space-efficient midpoint recovery for low-resource settings, a subset table for squared loss on forests, and certification on a GPU (Apple Metal). Designed in, certification is not only inexpensive, but also allows for optimization and some of our certified kernels improve the state of the art in several cases.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.15941-who-explains-the-explanations-correctness-memory.md"
+  },
+  {
+   "id": "2612.14707",
+   "title": "Rethinking Mapping Conflicts in Joint Low-Light Image Enhancement and Deblurring",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.2,
+   "published": "2026-12-09",
+   "authors": [
+    "Ruxue Li",
+    "Hansen Feng",
+    "Lizhi Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.14707",
+   "pdf_url": "https://arxiv.org/pdf/2612.14707",
+   "html_url": "https://arxiv.org/html/2612.14707",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Joint low-light image enhancement and deblurring remains challenging in dynamic scenes due to an inherent exposure trade-off: longer exposures improve the signal-to-noise ratio but introduce motion blur, whereas shorter exposures reduce blur but leave significant noise. These degradations place competing demands on joint restoration. Yet existing methods rarely consider potential conflicts in their learned restoration mappings. We rethink this task from the perspective of mapping conflicts: inter-task conflicts between noise suppression and structural reconstruction, and intra-task conflicts arising from multiple plausible luminance targets without explicit conditioning. To alleviate these conflicts, we propose the Dual-Prior Guided Network (DPG-Net), which incorporates structural and illumination priors. Specifically, the Structure Guidance Module (SGM) extracts and refines illumination-robust multi-scale structural priors to guide structural reconstruction via cross-attention, thereby alleviating inter-task conflicts. The Illumination Guidance Module (IGM) constructs a spatially varying illumination prior from the target luminance and input luminance map, explicitly conditioning restoration to enable controllable brightness adjustment while alleviating intra-task conflicts. Experiments on synthetic benchmarks and real-world low-light scenes demonstrate competitive quantitative and perceptual performance.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.14707-rethinking-mapping-conflicts-in-joint-low-light.md"
+  },
+  {
+   "id": "2612.16121",
+   "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.11,
+   "published": "2026-12-10",
+   "authors": [
+    "Anran Xu",
+    "Lindsey J. Heagy",
+    "Kamran Karimi",
+    "Doug Schouten"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.16121",
+   "pdf_url": "https://arxiv.org/pdf/2612.16121",
+   "html_url": "https://arxiv.org/html/2612.16121",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural representation methods, have recently emerged as a promising approach for geophysical inversion. These methods provide implicit regularization effects, that can complement explicit regularization. Previous studies have focused on effective neural network architectures, but how these methods learn during an inversion has received little attention. Drawing on studies of implicit regularization in supervised learning, we show that the benefits of TTL come not only from the inductive bias of the network but also from the implicit bias of the optimizer. We find that the learning rate can be tuned to control smoothness of boundaries and compactness of target in inverted geophysical models. We compare sharpness values (curvature of the loss landscape at a limit) and show the catapult effect (loss increases at beginning of learning, before decreasing and converging). We find that a larger learning rate tends to cause the optimization to land in a flatter minimum and that flatter minima are associated with sharper boundaries of the recovered target. We argue that the effect of a large learning rate is associated with two-phase learning, which is a process that allows the optimization to escape a sharp region, which is observed and explained in supervised learning methods. We also find that positional encoding introduces an inductive bias that affects the convergence rate and the features recovered. We test our hypotheses using synthetic examples in three-dimensional muon tomography surveys, two-dimensional direct current resistivity surveys, and two-dimensional seismic tomography surveys.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 7.56,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.16121-understanding-neural-network-reparameterization.md"
+  },
+  {
+   "id": "2612.17207",
+   "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+   "topic": "语音与音频",
+   "venue": "TMLR",
+   "score": 5.05,
+   "published": "2026-12-10",
+   "authors": [
+    "Adhiraj Banerjee"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.17207",
+   "pdf_url": "https://arxiv.org/pdf/2612.17207",
+   "html_url": "https://arxiv.org/html/2612.17207",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "22 pages main, pre-print, submission to Transactions on Machine Learning Research (TMLR)",
+   "abstract": "We introduce \\emph{Algebraic Velocity Fields} (AVF), structured neural predictors that replace direct velocity prediction with explicit additive and multiplicative interactions in flow matching. We develop learned and gated affine residuals (LearnedAffine, GatedAffine), observation- and state-mediated affine predictors (ObsAffine, StateAffine, DualAffine), and an endpoint-safe path-derived predictor (PathAffine). AVF retains the probability path and aggregate regression objective while exposing velocity allocation and numerical integration. We derive sharp conditional-risk and transport bounds, learning-geometry identities and allocation-dependent solver guarantees. The mathematical results underlying all eight principal claims are machine-checked in Lean~4, with 323 audited theorem declarations and no nonstandard axioms. Analytical screening and 798 trained configurations, with three seeds per recipe, establish their utility in generative transport, nine controlled corruption mechanisms, natural-image restoration and speech denoising. LearnedAffine reduces field MSE by 21.8--33.6\\% across four generative laws and improves image PSNR in all 54 matched four-NFE comparisons. DualAffine improves conditional field accuracy in 25/27 comparisons. In a Gaussian witness, geometry-aligned AVF achieves lower field MSE than both unrestricted and contrast-certified direct predictors. In speech denoising, DualAffine and O-terminal improve SI-SDR, PESQ, STOI, DNSMOS OVRL and WER over the matched direct predictor in all six dataset--seed comparisons at four Euler NFE. PathAffine improves exponential integration in controlled restoration. These results motivate structured velocity prediction as a design principle for flow matching.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 0.0,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.17207-algebraic-velocity-fields-structured-neural.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.16751",
+   "title": "The Knowledge-Context Protocol for Chemistry",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.55,
+   "abs_url": "https://arxiv.org/abs/2612.16751"
+  },
+  {
+   "id": "2612.14245",
+   "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.4,
+   "abs_url": "https://arxiv.org/abs/2612.14245"
+  },
+  {
+   "id": "2612.14655",
+   "title": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.35,
+   "abs_url": "https://arxiv.org/abs/2612.14655"
+  },
+  {
+   "id": "2612.16437",
+   "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.16437"
+  },
+  {
+   "id": "2612.14284",
+   "title": "Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.14284"
+  },
+  {
+   "id": "2612.14550",
+   "title": "ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.1,
+   "abs_url": "https://arxiv.org/abs/2612.14550"
+  },
+  {
+   "id": "2612.14732",
+   "title": "Rethinking Capacity in Lightweight 3D Medical Image Segmentation",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.0,
+   "abs_url": "https://arxiv.org/abs/2612.14732"
+  },
+  {
+   "id": "2612.05288",
+   "title": "Perdura: The Model Decides, the Runtime Keeps State",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.972,
+   "abs_url": "https://arxiv.org/abs/2612.05288"
+  }
+ ],
+ "digest_path": "digests/2026-12-13.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-13T18:00:04+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.16707",
+   "2612.15941",
+   "2612.14707",
+   "2612.16121",
+   "2612.17207"
+  ],
+  "at": "2026-12-13T18:00:04+08:00"
+ }
+}

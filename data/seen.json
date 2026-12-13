@@ -800,6 +800,46 @@
     "语音与音频"
    ],
    "venue": "AAAI"
+  },
+  "2612.16707": {
+   "date": "2026-12-13",
+   "title": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.15941": {
+   "date": "2026-12-13",
+   "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.14707": {
+   "date": "2026-12-13",
+   "title": "Rethinking Mapping Conflicts in Joint Low-Light Image Enhancement and Deblurring",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.16121": {
+   "date": "2026-12-13",
+   "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.17207": {
+   "date": "2026-12-13",
+   "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "TMLR"
   }
  },
  "titles": {
@@ -902,7 +942,12 @@
   "beyond speedups capability correctness and coverage in agentic kernel generation": "2612.15895",
   "accurate but not always reliable auditing calibration and interpretability of federated gastrointestinal endoscopy classifiers under client heterogeneity": "2612.16679",
   "current data and evaluation practice fail to show whether content based detection of llm era bots works": "2612.16595",
-  "each base learner should have unique features interpretable stacked generalization in audio based developmental health screening": "2612.15285"
+  "each base learner should have unique features interpretable stacked generalization in audio based developmental health screening": "2612.15285",
+  "eliminating majority illusion via vertex deletion algorithms complexity": "2612.16707",
+  "who explains the explanations correctness memory shape and streams": "2612.15941",
+  "rethinking mapping conflicts in joint low light image enhancement and deblurring": "2612.14707",
+  "understanding neural network reparameterization in geophysical inversion from an optimization perspective": "2612.16121",
+  "algebraic velocity fields structured neural parameterizations for flow matching": "2612.17207"
  },
- "updated_at": "2026-12-12T20:19:34+08:00"
+ "updated_at": "2026-12-13T18:00:04+08:00"
 }
