@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-14",
+ "status": "final",
+ "created_at": "2026-12-14T18:42:04+08:00",
+ "updated_at": "2026-12-14T18:42:56+08:00",
+ "window": {
+  "start": "2026-12-10",
+  "end": "2026-12-14"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-10",
+   "end": "2026-12-14"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1234,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1254,
+  "excluded_seen": 10,
+  "excluded_negative": 26,
+  "excluded_short": 0,
+  "pool": 1218
+ },
+ "topic_distribution": {
+  "大模型与推理": 414,
+  "多模态与视觉": 287,
+  "理论、评测与数据": 242,
+  "效率、系统与安全": 129,
+  "强化学习与智能体": 72,
+  "其他": 40,
+  "语音与音频": 34
+ },
+ "selected": [
+  {
+   "id": "2612.17804",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 14.85,
+   "published": "2026-12-11",
+   "authors": [
+    "Rudrendu Kumar Paul",
+    "Sourav Nandy"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.17804",
+   "pdf_url": "https://arxiv.org/pdf/2612.17804",
+   "html_url": "https://arxiv.org/html/2612.17804",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at the Managing Agents that Manage Agents: Workshop on Responsible Use of Meta-Agents, NeurIPS 2026. Camera-ready version",
+   "abstract": "Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; industry surveys report aggregate adoption percentages. Neither connects a specific architectural pattern to the organizational conditions required to operate it safely in production. We synthesize evidence from recent empirical studies of production agent systems and industry research (Gartner, Menlo Ventures, McKinsey, Deloitte) into a six-pattern conceptual taxonomy of enterprise LLM deployments, ordered by the governance surface each pattern introduces: prompt-and-respond chatbots, RAG-augmented assistants, workflow automation agents, multi-agent orchestration systems, embedded copilots, and autonomous decision agents. For each pattern we characterize the architecture, the failures reported in the cited literature, and the governance implications of each added boundary. Read through the lens of environment interactivity (this is not an environment-design study), the enterprise IT and governance context functions as an interactive environment whose feedback and verification infrastructure becomes the binding constraint as agent autonomy scales. We argue that governance overhead compounds non-linearly as systems add components, and that organizations adopting multi-agent orchestration without first operating simpler patterns court predictable breakdowns rooted in missing observability and audit infrastructure. We illustrate the taxonomy with a hypothetical deployment scenario and propose a Deployment Pattern Maturity Model (DPMM), a qualitative diagnostic heuristic, not a validated predictive model, that maps organizational readiness indicators to recommended deployment patterns.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 8.55,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.17804-from-chatbot-to-agent-fleet-a-deployment-pattern.md"
+  },
+  {
+   "id": "2612.18209",
+   "title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 12.0,
+   "published": "2026-12-11",
+   "authors": [
+    "Zeliang Zong",
+    "Kai Zhang",
+    "Xin Fang",
+    "Qi Zhao",
+    "Yuchao Xu",
+    "Lixing Shen",
+    "Bo Huang",
+    "Wenming Tan",
+    "Ye Ren",
+    "Wenqi Ren",
+    "Jilin Hu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.18209",
+   "pdf_url": "https://arxiv.org/pdf/2612.18209",
+   "html_url": "https://arxiv.org/html/2612.18209",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "An extended version of the paper accepted to AAAI 2027",
+   "abstract": "Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation. Although fixed Top-K routing imposes a uniform compute budget, the predetermined K is often over-provisioned, leaving several selected experts to contribute negligibly to the final output. Existing training-free methods decide which experts to drop predominantly from the router's gating scores. We argue this signal is insufficient on its own: these scores are optimized for load balancing and stability, not to reflect how much each expert actually contributes to the output. A more faithful criterion is the marginal change in the output induced by skipping an expert, yet this quantity appears intractable, as it depends on the very expert output we seek to avoid computing. We propose CASE (Contribution-Aware Skipping of Experts), a plug-and-play method that estimates this marginal effect via a lightweight local approximation around the layer output. The estimator uses only quantities already available in the forward pass together with a lightweight surrogate for the expert evaluation. It yields an accurate per-activated-expert importance ranking while adding about 2\\% of Full-$K$ expert-projection FLOPs, and is realized as a fused Triton kernel with negligible overhead. Requiring no training, calibration, or model modification, CASE skips 50\\% of exact expert evaluations across 10 math, code, and reasoning benchmarks while retaining 99\\% of full-model accuracy on most models, delivering up to 1.5x end-to-end throughput speedup.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.18209-beyond-the-gate-contribution-aware-expert.md"
+  },
+  {
+   "id": "2612.18040",
+   "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.55,
+   "published": "2026-12-11",
+   "authors": [
+    "Heeseok Jung",
+    "Soo-Kyoung Sohn",
+    "Minjae Won",
+    "Kun Hoon Kim",
+    "Eun-Sol Kim"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.18040",
+   "pdf_url": "https://arxiv.org/pdf/2612.18040",
+   "html_url": "https://arxiv.org/html/2612.18040",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027",
+   "abstract": "Reliable robot control requires anticipating how a visual scene will evolve following an action. Prior work models this through video prediction in a compact visual token space. However, despite remarkable progress in video prediction, semantically consistent future prediction remains a major challenge. We argue that an important factor underlying this limitation is the instability of visual tokenization. Since existing visual tokenizers are primarily optimized for frame reconstruction, they often produce spurious changes in token assignments across time, introducing unnecessary uncertainty into temporal prediction and leading to inconsistent visual plans. To investigate this phenomenon, we analyze the geometry of the tokenizer's latent space and show that insufficient separation between latent modes is associated with unstable token assignments and degraded prediction quality. Motivated by this observation, we propose a contrastive tokenizer training objective that explicitly encourages mode separation while preserving reconstruction fidelity. We integrate the resulting tokenizer, which yields temporally stable visual tokens, into a standard autoregressive video prediction framework and evaluate it on three complementary benchmarks spanning language-conditioned video prediction, visual planning, and robot manipulation. Our method achieves state-of-the-art performance across all benchmarks and, importantly, improves downstream model-predictive control performance on robotic manipulation tasks.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.18040-learning-stable-visual-tokens-for-predictive.md"
+  },
+  {
+   "id": "2612.18557",
+   "title": "FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection",
+   "topic": "效率、系统与安全",
+   "venue": "NeurIPS 2026",
+   "score": 9.5,
+   "published": "2026-12-11",
+   "authors": [
+    "Xiaoming Wu",
+    "Wei Wenyu",
+    "Xin Wang",
+    "Ming Yang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.18557",
+   "pdf_url": "https://arxiv.org/pdf/2612.18557",
+   "html_url": "https://arxiv.org/html/2612.18557",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Presented at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+   "abstract": "Federated adaptation of large vision-language models (VLMs) is appealing for privacy-sensitive applications but must contend with client data heterogeneity, strict communication budgets, and on-device inference constraints. Recent methods predominantly introduce additive adaptation interfaces, such as learnable prompts or adapter modules, which attach extra trainable components to the frozen backbone, inflating both parameter counts and inference latency. We challenge this additive paradigm and ask: can robust federated VLM adaptation be achieved through a compact intrinsic interface alone? We answer this question with FedIBS (Federated Intrinsic Bias Selection), a module-free framework that fine-tunes only the biases in feed-forward network projections. FedIBS operates on existing backbone parameters and introduces zero additional inference cost. To make such compact intrinsic adaptation viable under heterogeneous clients, we further propose a Fisher-guided progressive masking mechanism that disentangles shareable and personalized bias blocks. Each client retains personalized blocks locally and communicates only the shareable subset for aggregation, enabling sparse communication while preserving client-specific adaptation. Extensive experiments on diverse datasets and heterogeneity settings demonstrate that FedIBS consistently outperforms recent federated prompt- and adapter-based baselines in both personalization and generalization, all while achieving substantially lower communication cost.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 3.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.18557-fedibs-federated-vision-language-adaptation-via.md"
+  },
+  {
+   "id": "2612.18411",
+   "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+   "topic": "语音与音频",
+   "venue": "AAAI 2027",
+   "score": 8.6,
+   "published": "2026-12-11",
+   "authors": [
+    "Mustafa Talha İlerisoy",
+    "Tsai-Ning Wang",
+    "Mathias Funk",
+    "Mykola Pechenizkiy",
+    "Aaqib Saeed"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.18411",
+   "pdf_url": "https://arxiv.org/pdf/2612.18411",
+   "html_url": "https://arxiv.org/html/2612.18411",
+   "code_url": "https://github.com/mtilerisoy/AuscultSafe",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027",
+   "abstract": "As audio-language models move from classification toward open-ended clinical text generation, reliability becomes central: a system must not only produce an answer, but also judge whether that answer can be trusted. We study this in medical auscultation, where the question is not if the output is uncertain but where reliability breaks down. A fluent response may fail because the recording is unusable, because the model ignores the audio, or because the generation is genuinely uncertain. These three failure modes have distinct origins, they are not interchangeable, and, crucially, they are not equally visible to output confidence. We introduce AuscultSafe, a selective-prediction framework that estimates response-level correctness by combining input-anomaly, audio-grounding, and output-uncertainty signals through task-specific calibration, together with AuscultSafe-Bench, a reliability-focused protocol spanning coverage--accuracy trade-offs, calibration, error detection, task-wise reliability, and robustness to corrupted or out-of-distribution audio. AuscultSafe raises accepted-case accuracy from $39.56\\%$ to $53.44\\%$ as coverage decreases and yields better-calibrated, more discriminative reliability estimates than output-only baselines, with consistent gains across medical and general-purpose models. Crucially, input-level failures prove nearly invisible to output-side uncertainty. Reliability in medical audio-language generation is therefore better modeled as a multi-level property of input, grounding, and output than as output confidence alone. Code: https://github.com/mtilerisoy/AuscultSafe",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.18411-auscultsafe-learning-when-not-to-answer-in.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.16751",
+   "title": "The Knowledge-Context Protocol for Chemistry",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.55,
+   "abs_url": "https://arxiv.org/abs/2612.16751"
+  },
+  {
+   "id": "2612.17986",
+   "title": "RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.17986"
+  },
+  {
+   "id": "2612.16437",
+   "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.16437"
+  },
+  {
+   "id": "2612.18712",
+   "title": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 9.3,
+   "abs_url": "https://arxiv.org/abs/2612.18712"
+  },
+  {
+   "id": "2612.18631",
+   "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.248,
+   "abs_url": "https://arxiv.org/abs/2612.18631"
+  },
+  {
+   "id": "2612.18518",
+   "title": "Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.18518"
+  },
+  {
+   "id": "2612.05288",
+   "title": "Perdura: The Model Decides, the Runtime Keeps State",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.972,
+   "abs_url": "https://arxiv.org/abs/2612.05288"
+  },
+  {
+   "id": "2612.17799",
+   "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2612.17799"
+  }
+ ],
+ "digest_path": "digests/2026-12-14.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-14T18:42:56+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.17804",
+   "2612.18209",
+   "2612.18040",
+   "2612.18557",
+   "2612.18411"
+  ],
+  "at": "2026-12-14T18:42:56+08:00"
+ }
+}

@@ -840,6 +840,46 @@
     "语音与音频"
    ],
    "venue": "TMLR"
+  },
+  "2612.17804": {
+   "date": "2026-12-14",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.18209": {
+   "date": "2026-12-14",
+   "title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.18040": {
+   "date": "2026-12-14",
+   "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.18557": {
+   "date": "2026-12-14",
+   "title": "FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.18411": {
+   "date": "2026-12-14",
+   "title": "AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "AAAI 2027"
   }
  },
  "titles": {
@@ -947,7 +987,12 @@
   "who explains the explanations correctness memory shape and streams": "2612.15941",
   "rethinking mapping conflicts in joint low light image enhancement and deblurring": "2612.14707",
   "understanding neural network reparameterization in geophysical inversion from an optimization perspective": "2612.16121",
-  "algebraic velocity fields structured neural parameterizations for flow matching": "2612.17207"
+  "algebraic velocity fields structured neural parameterizations for flow matching": "2612.17207",
+  "from chatbot to agent fleet a deployment pattern taxonomy for enterprise llm systems": "2612.17804",
+  "beyond the gate contribution aware expert skipping for moe llms": "2612.18209",
+  "learning stable visual tokens for predictive robot control": "2612.18040",
+  "fedibs federated vision language adaptation via intrinsic bias selection": "2612.18557",
+  "auscultsafe learning when not to answer in medical audio language models": "2612.18411"
  },
- "updated_at": "2026-12-13T18:00:04+08:00"
+ "updated_at": "2026-12-14T18:42:56+08:00"
 }
