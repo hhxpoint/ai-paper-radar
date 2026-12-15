@@ -880,6 +880,46 @@
     "语音与音频"
    ],
    "venue": "AAAI 2027"
+  },
+  "2612.22864": {
+   "date": "2026-12-16",
+   "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.21552": {
+   "date": "2026-12-16",
+   "title": "When Does Intrinsic Identity Bias Become Output-Level Bias? Tracing and Detecting Bias Propagation in Large Language Models",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.21621": {
+   "date": "2026-12-16",
+   "title": "ARStereo: Rethinking Monocular Geometry Priors for Zero-Shot Non-Lambertian Stereo Matching",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.19586": {
+   "date": "2026-12-16",
+   "title": "SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.21454": {
+   "date": "2026-12-16",
+   "title": "Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "AAAI"
   }
  },
  "titles": {
@@ -992,7 +1032,12 @@
   "beyond the gate contribution aware expert skipping for moe llms": "2612.18209",
   "learning stable visual tokens for predictive robot control": "2612.18040",
   "fedibs federated vision language adaptation via intrinsic bias selection": "2612.18557",
-  "auscultsafe learning when not to answer in medical audio language models": "2612.18411"
+  "auscultsafe learning when not to answer in medical audio language models": "2612.18411",
+  "interpretability propositional and mechanistic needs behavior": "2612.22864",
+  "when does intrinsic identity bias become output level bias tracing and detecting bias propagation in large language models": "2612.21552",
+  "arstereo rethinking monocular geometry priors for zero shot non lambertian stereo matching": "2612.21621",
+  "synergy post hoc llm generated text detection via syntactic embedding and relational geometry": "2612.19586",
+  "think acoustically speak expressively zero resource agent driven synthesis for controllable speech dialogue": "2612.21454"
  },
- "updated_at": "2026-12-14T18:42:56+08:00"
+ "updated_at": "2026-12-16T00:46:12+08:00"
 }

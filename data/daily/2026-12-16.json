@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-16",
+ "status": "final",
+ "created_at": "2026-12-16T00:45:22+08:00",
+ "updated_at": "2026-12-16T00:46:12+08:00",
+ "window": {
+  "start": "2026-12-12",
+  "end": "2026-12-16"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-12",
+   "end": "2026-12-16"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1314,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1362,
+  "excluded_seen": 0,
+  "excluded_negative": 42,
+  "excluded_short": 0,
+  "pool": 1320
+ },
+ "topic_distribution": {
+  "大模型与推理": 487,
+  "多模态与视觉": 280,
+  "理论、评测与数据": 259,
+  "效率、系统与安全": 103,
+  "强化学习与智能体": 83,
+  "其他": 56,
+  "语音与音频": 52
+ },
+ "selected": [
+  {
+   "id": "2612.22864",
+   "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI",
+   "score": 13.95,
+   "published": "2026-12-14",
+   "authors": [
+    "Daniel C. Friedman",
+    "Eamon Duede"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.22864",
+   "pdf_url": "https://arxiv.org/pdf/2612.22864",
+   "html_url": "https://arxiv.org/html/2612.22864",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at the Forty-First AAAI Conference on Artificial Intelligence, main track",
+   "abstract": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests. By probing LLM representations in isolation, they remain insensitive to the ecological contexts in which such states are actually deployed, and so pass candidate representations through tests which rival hypotheses (e.g., acceptance rather than belief, trained disposition rather than desire, Plan B reasoning rather than commitment-failure) would pass equally well. What restores severity is systematic manipulation of the context in which the system is deployed and its behavior observed. Drawing inspiration from an influential critique in neuroscience, we propose what we call ``ecologically sensitive behavioral analysis'' (ESBA). Rather than defend an eliminativism about mechanistic tools, our proposal is that behavior is prior and constraining in a way that generates and disciplines the hypotheses that under-the-hood investigation then tests.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.22864-interpretability-propositional-and-mechanistic.md"
+  },
+  {
+   "id": "2612.21552",
+   "title": "When Does Intrinsic Identity Bias Become Output-Level Bias? Tracing and Detecting Bias Propagation in Large Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 12.45,
+   "published": "2026-12-14",
+   "authors": [
+    "Xiaohan Qiu",
+    "Wenqing Chen"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.21552",
+   "pdf_url": "https://arxiv.org/pdf/2612.21552",
+   "html_url": "https://arxiv.org/html/2612.21552",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted for publication in AAAI 2027",
+   "abstract": "Large language models can encode identity-conditioned bias in their internal representations and express it through biased or counterfactually unstable outputs, even after alignment. Prior studies typically examine intrinsic and output-level bias separately, leaving unclear when internal bias reaches a decision and when subsequent computation suppresses it. We address this gap with a sample-level diagnostic that measures \\emph{Intrinsic Identity Bias} (IB) using a normalized candidate-output projection and crosses it with \\emph{Output-Level Bias} (OB) to distinguish four propagation regimes. Unlike separate bias measurements, our analysis traces IB-to-OB propagation through multiple internal indicators, then learns branch-specific directions to predict OB from three geometric scores. We conduct experiments on BBQ and StereoSet with base and instruction-tuned Llama and Qwen models. We find that instruction tuning reduces suppression failure on BBQ but shifts more residual OB to the IB-negative branch, where routing diverges before the final decision and exhibits architecture-specific failure patterns. Our detector achieves the highest F1 in all eight dataset--model settings, exceeding the strongest BBQ baseline by 6.1--25.4 absolute points.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 5.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.21552-when-does-intrinsic-identity-bias-become-output.md"
+  },
+  {
+   "id": "2612.21621",
+   "title": "ARStereo: Rethinking Monocular Geometry Priors for Zero-Shot Non-Lambertian Stereo Matching",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 12.4,
+   "published": "2026-12-14",
+   "authors": [
+    "Zhiyue Zhang",
+    "Muxin Liu",
+    "Xiaoyang Lyu",
+    "Xiaojuan Qi"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.21621",
+   "pdf_url": "https://arxiv.org/pdf/2612.21621",
+   "html_url": "https://arxiv.org/html/2612.21621",
+   "code_url": "https://github.com/alexxx-yyer/ARStereo",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027. Extended version with appendix. Project page: https://alexxx-yyer.github.io/ARStereo-page/",
+   "abstract": "Recent stereo foundation models, enabled by large-scale training data and pretrained visual representations, have demonstrated strong zero-shot generalization across diverse scenes. Nevertheless, they remain unreliable on non-Lambertian surfaces, such as reflective and transparent objects, where view-dependent appearance makes binocular correspondence inherently ambiguous. Although targeted training data can improve performance in these challenging regions, excessive specialization may compromise the general matching capability of stereo foundation models. To address this challenge, we propose ARStereo, a framework that combines complementary model-level and data-level designs. At the model level, we introduce a Monocular-to-Stereo Adapter (M2SA), which transforms intermediate representations from a frozen monocular depth foundation model into multi-scale, matching-aware structural features before cost-volume construction. We further incorporate surface-consistency guidance into recurrent refinement, leveraging local geometric discrepancies between monocular and stereo estimates to guide disparity updates. At the data level, we construct the Ambiguous Regions Stereo (ARS) dataset, comprising 25K synthetic stereo pairs with diverse objects, non-Lambertian materials, and illumination conditions. By balancing ARS with general stereo training data, ARStereo improves matching in challenging regions while preserving broad zero-shot generalization. Experiments show that ARStereo achieves state-of-the-art performance on Booster and substantial improvements on reflective and transparent regions, while maintaining leading or competitive zero-shot accuracy on KITTI and Middlebury. Qualitative results further demonstrate robust generalization to in-the-wild non-Lambertian scenes. Code is available at https://github.com/alexxx-yyer/ARStereo.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.21621-arstereo-rethinking-monocular-geometry-priors.md"
+  },
+  {
+   "id": "2612.19586",
+   "title": "SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.8,
+   "published": "2026-12-12",
+   "authors": [
+    "Md Tawheedul Islam Bhuian",
+    "Md Farhan Shadiq",
+    "Kyoung-Don Kang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.19586",
+   "pdf_url": "https://arxiv.org/pdf/2612.19586",
+   "html_url": "https://arxiv.org/html/2612.19586",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027",
+   "abstract": "As large language models (LLMs) generate increasingly fluent and human-like text, LLM-generated text detection has become essential for preserving academic integrity, combating misinformation, and ensuring content provenance. Existing detectors face fundamental limitations: many rely on computationally expensive rewriting, require costly model training, or summarize entire documents into coarse representations that overlook fine-grained linguistic structure. We argue that the key distinction between human and machine writing lies not only in \\emph{what} is written but also in \\emph{how} grammatical relationships are internally represented by language models. Based on this, we propose {\\sc Synergy}, a post-hoc LLM-generated text detection framework that characterizes the geometric organization of hidden representations associated with syntactic dependencies. Without backbone fine-tuning, gradient-based optimization, or rewriting, {\\sc Synergy} captures localized structural patterns that distinguish human-written and LLM-generated text. Extensive experiments across diverse domains, LLMs, and adversarial edit scenarios demonstrate that {\\sc Synergy} consistently achieves competitive performance. This indicate that geometry modeling of syntactic dependency representation provides a robust foundation for post-hoc LLM text detection by approaching the accuracy of fine-tuned methods while substantially reducing the computational costs.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.19586-synergy-post-hoc-llm-generated-text-detection.md"
+  },
+  {
+   "id": "2612.21454",
+   "title": "Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue",
+   "topic": "语音与音频",
+   "venue": "AAAI",
+   "score": 9.45,
+   "published": "2026-12-14",
+   "authors": [
+    "Siyuan Zhang",
+    "Tianrui Wang",
+    "Junyu Wang",
+    "Jian Zong",
+    "Peiyuan Jiang",
+    "Xiaobao Wang",
+    "Longbiao Wang",
+    "Shihai Xiao",
+    "Wang Geng",
+    "Bo Wen",
+    "Yuexian Hou",
+    "Jianwu Dang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.21454",
+   "pdf_url": "https://arxiv.org/pdf/2612.21454",
+   "html_url": "https://arxiv.org/html/2612.21454",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI-27. 9 pages, 3 figures",
+   "abstract": "Generating contextually appropriate expressiveness requires spoken language models to render complex, fine-grained nuances. While explicit control modeling addresses this, scaling annotated data is prohibitively expensive. Existing LLM-plus-TTS pipelines provide a scalable alternative, but often entangle speaker timbre with emotion, and assume, rather than verify, that the specified controls can be acoustically realized. To overcome this, we propose EchoLoc, a zero-resource data generation paradigm dedicated to controllable, highly expressive synthesis. EchoLoc leverages a multi-agent collaboration framework to mine situated queries from fiction and plan hierarchical expressive specifications, including valence-arousal-dominance coordinates and explicit emotion trajectories. A dual-path synthesis strategy assigns global timbre and local affect to complementary disentangled configurations. To ensure these complex controls are acoustically realizable, an automated closed loop diagnoses synthesis failures and iteratively refines the specifications. Crucially, we use this high-quality corpus to train a Thinker-Talker dialogue model that embeds these explicit controls as an intermediate representation. Rather than a black-box generation, the model is trained to first think by predicting the explicit control variables based on context before it talks to render the acoustic speech. Experiments demonstrate that internalizing this explicit control planning significantly enhances the model's contextual appropriateness, making complex and controllable expressiveness a reality, while ablation studies confirm the contribution of closed-loop calibration.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.21454-think-acoustically-speak-expressively-zero.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.19621",
+   "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
+   "topic": "大模型与推理",
+   "venue": "NAACL 2027",
+   "score": 10.8,
+   "abs_url": "https://arxiv.org/abs/2612.19621"
+  },
+  {
+   "id": "2612.21234",
+   "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.201,
+   "abs_url": "https://arxiv.org/abs/2612.21234"
+  },
+  {
+   "id": "2612.21593",
+   "title": "SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.21593"
+  },
+  {
+   "id": "2612.22626",
+   "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
+   "topic": "理论、评测与数据",
+   "venue": "TMLR 2026",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.22626"
+  },
+  {
+   "id": "2612.22608",
+   "title": "From Posed Toward Spontaneous Facial Expressions: A Ground-Truth Ceiling in Emotion Recognition under HMD Occlusion",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.22608"
+  },
+  {
+   "id": "2612.21282",
+   "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.21282"
+  },
+  {
+   "id": "2612.22815",
+   "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.22815"
+  },
+  {
+   "id": "2612.22656",
+   "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.5,
+   "abs_url": "https://arxiv.org/abs/2612.22656"
+  }
+ ],
+ "digest_path": "digests/2026-12-16.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-16T00:46:12+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.22864",
+   "2612.21552",
+   "2612.21621",
+   "2612.19586",
+   "2612.21454"
+  ],
+  "at": "2026-12-16T00:46:12+08:00"
+ }
+}
