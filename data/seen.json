@@ -920,6 +920,46 @@
     "语音与音频"
    ],
    "venue": "AAAI"
+  },
+  "2612.24386": {
+   "date": "2026-12-17",
+   "title": "What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.23883": {
+   "date": "2026-12-17",
+   "title": "Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.24641": {
+   "date": "2026-12-17",
+   "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2025"
+  },
+  "2612.24085": {
+   "date": "2026-12-17",
+   "title": "From Label Smoothing to Label Relaxation",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI 2021"
+  },
+  "2612.25128": {
+   "date": "2026-12-17",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1037,7 +1077,12 @@
   "when does intrinsic identity bias become output level bias tracing and detecting bias propagation in large language models": "2612.21552",
   "arstereo rethinking monocular geometry priors for zero shot non lambertian stereo matching": "2612.21621",
   "synergy post hoc llm generated text detection via syntactic embedding and relational geometry": "2612.19586",
-  "think acoustically speak expressively zero resource agent driven synthesis for controllable speech dialogue": "2612.21454"
+  "think acoustically speak expressively zero resource agent driven synthesis for controllable speech dialogue": "2612.21454",
+  "what are we measuring trivial baselines and the observability ceiling in video based mind wandering detection": "2612.24386",
+  "control first robustness next decoupled representation learning for visual rl generalization": "2612.23883",
+  "sea stateful execution environment for conversational big data analytics": "2612.24641",
+  "from label smoothing to label relaxation": "2612.24085",
+  "hearing notes missing melodies why frontier audio models need relational pitch geometry": "2612.25128"
  },
- "updated_at": "2026-12-16T00:46:12+08:00"
+ "updated_at": "2026-12-17T11:14:34+08:00"
 }

@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-17",
+ "status": "final",
+ "created_at": "2026-12-17T11:13:45+08:00",
+ "updated_at": "2026-12-17T11:14:34+08:00",
+ "window": {
+  "start": "2026-12-13",
+  "end": "2026-12-17"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-13",
+   "end": "2026-12-17"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1627,
+  "excluded_seen": 2,
+  "excluded_negative": 37,
+  "excluded_short": 1,
+  "pool": 1587
+ },
+ "topic_distribution": {
+  "大模型与推理": 587,
+  "多模态与视觉": 386,
+  "理论、评测与数据": 269,
+  "效率、系统与安全": 109,
+  "强化学习与智能体": 100,
+  "其他": 76,
+  "语音与音频": 60
+ },
+ "selected": [
+  {
+   "id": "2612.24386",
+   "title": "What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection",
+   "topic": "多模态与视觉",
+   "venue": "AAAI",
+   "score": 13.5,
+   "published": "2026-12-15",
+   "authors": [
+    "Anna Bodonhelyi",
+    "Mete Alp Bahadır",
+    "Mengdi Wang",
+    "Enkelejda Kasneci"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.24386",
+   "pdf_url": "https://arxiv.org/pdf/2612.24386",
+   "html_url": "https://arxiv.org/html/2612.24386",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Preprint. The copyrighted version of this paper will appear in the Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), published by the Association for the Advancement of Artificial Intelligence (www.aaai.org)",
+   "abstract": "In a classroom, a teacher notices when a student's attention drifts and responds. Online learning removes that channel: a learner watching a recorded lecture receives no signal when their mind wanders, even though mind wandering consumes a large share of study time and predicts weaker comprehension and retention. A decade of work has tried to rebuild this channel by detecting mind wandering from webcam video, and engagement-monitoring systems built on similar signals are being proposed for classrooms. Progress is measured mostly through minority-class F1 with a tuned decision threshold, and this metric has a trivial floor: a classifier that labels every clip as mind wandering achieves F1 = 2p/(1+p) for minority rate p, and published results exceed that floor only marginally. To test whether this reflects inadequate modeling, we assemble a broad pipeline combining geometric facial features, structured behavioral ratings from a vision-language model, dense visual embeddings, all fusions, LoRA adaptation, federated training, and diffusion-based augmentation. On two engagement datasets, which serve as a positive control, the pipeline clears the floor by up to 28.8 points at AUROC 91.2. On three mind-wandering benchmarks, no configuration significantly exceeds the floor, and AUROC of the main configurations ranges from 43.7 to 59.9. Two label-blind human raters judging the same clips were at chance (AUROC 54.0 and 50.4). We argue that the constraint likely lies in the construct: mind wandering is defined by attention decoupling, so a learner can be entirely off-task while appearing attentive. A system deployed on current evidence would report the class prior as if it were a measurement; we therefore propose reporting practices and a measurement agenda to establish what video can recover. The same pitfall applies wherever a rare internal state is inferred from behavioral sensor data.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.24386-what-are-we-measuring-trivial-baselines-and-the.md"
+  },
+  {
+   "id": "2612.23883",
+   "title": "Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 13.25,
+   "published": "2026-12-15",
+   "authors": [
+    "Chanyong Heo",
+    "Hyelyn Jeong",
+    "Jongchan Park",
+    "Seungjun Oh",
+    "Yusung Kim"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.23883",
+   "pdf_url": "https://arxiv.org/pdf/2612.23883",
+   "html_url": "https://arxiv.org/html/2612.23883",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+   "abstract": "Visual reinforcement learning (RL) is promising for real-world problems such as autonomous driving, robotic locomotion, and manipulation, but remains highly vulnerable to visual distribution shifts between training and deployment. Existing methods improve robustness through Q-consistency regularization, masking, and auxiliary objectives, yet most of them follow a coupled representation learning paradigm in which control-oriented and robustness-oriented representation learning are jointly optimized within the same training framework. We argue that this coupled structure can introduce harmful interference between control learning and robustness learning, degrading original-environment control performance and limiting generalization under visual shifts. To address this issue, we propose Separate Then Align Representations (STAR), which reformulates visual RL generalization as a problem of decoupled representation learning. Specifically, we first learn a control-relevant reference representation through online RL under weak augmentation, and then perform an offline post-representation alignment stage that maps strongly augmented inputs back to this reference representation. Experiments on RL-ViGen benchmarks spanning DMControl and Robosuite show that STAR achieves strong generalization under visual distribution shifts while better preserving performance in the original environment than prior coupled approaches. Our project page is available at https://mark-98.github.io/star-project-page/",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.23883-control-first-robustness-next-decoupled.md"
+  },
+  {
+   "id": "2612.24641",
+   "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2025",
+   "score": 13.2,
+   "published": "2026-12-15",
+   "authors": [
+    "Rohit Kumar",
+    "Ajay Anil Kumar"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.24641",
+   "pdf_url": "https://arxiv.org/pdf/2612.24641",
+   "html_url": "https://arxiv.org/html/2612.24641",
+   "code_url": "https://github.com/ajayanilkumar/SEA-Stateful-Execution-Environment-for-Conversational-Big-Data-Analytics",
+   "hf_url": "",
+   "comment": "13 pages, 4 figures, 1 table. NeurIPS 2025 Workshop on Scaling Environments for Agents (SEA)",
+   "abstract": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domain. In the case of conversational big data analytics, this structure follows a predictable workflow - from data discovery to subsetting, analysis, and presentation. This reframes the agent's role from complex, open-ended planning to a more tractable task: strategically selecting where to resume a structured process to maximize state reuse. To this end, we introduce the Stateful Execution Environment (SEA), a framework that models this workflow as a directed acyclic graph and separates high-latency data subsetting from low-latency insight generation. A dual-representation state model enables the LLM-based planner to reason over lightweight symbolic summaries while execution operates over full computational artifacts. On the new GloboMart benchmark for conversational analytics, SEA achieves over 95% planner accuracy, 84% end-to-end correctness, and a 36% reduction in latency for follow-up queries. Our results highlight a general design principle: structuring environments with workflow priors can make LLM agents more efficient, reliable, and transparent. Code: https://github.com/ajayanilkumar/SEA-Stateful-Execution-Environment-for-Conversational-Big-Data-Analytics . Data: https://huggingface.co/datasets/ajay-anil-kumar/Globo-Mart",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 6.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.24641-sea-stateful-execution-environment-for.md"
+  },
+  {
+   "id": "2612.24085",
+   "title": "From Label Smoothing to Label Relaxation",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2021",
+   "score": 12.5,
+   "published": "2026-12-15",
+   "authors": [
+    "Julian Lienen",
+    "Eyke Hüllermeier"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.24085",
+   "pdf_url": "https://arxiv.org/pdf/2612.24085",
+   "html_url": "https://arxiv.org/html/2612.24085",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Published at AAAI 2021. This version additionally contains the technical appendix (proofs and experimental details), which is not part of the proceedings, and corrects minor errors of the published version (sign in Eq. 2, tied ranks in Tables 1 and 3, references). 13 pages, 3 figures",
+   "abstract": "Regularization of (deep) learning models can be realized at the model, loss, or data level. As a technique somewhere in-between loss and data, label smoothing turns deterministic class labels into probability distributions, for example by uniformly distributing a certain part of the probability mass over all classes. A predictive model is then trained on these distributions as targets, using cross-entropy as loss function. While this method has shown improved performance compared to non-smoothed cross-entropy, we argue that the use of a smoothed though still precise probability distribution as a target can be questioned from a theoretical perspective. As an alternative, we propose a generalized technique called label relaxation, in which the target is a set of probabilities represented in terms of an upper probability distribution. This leads to a genuine relaxation of the target instead of a distortion, thereby reducing the risk of incorporating an undesirable bias in the learning process. Methodically, label relaxation leads to the minimization of a novel type of loss function, for which we propose a suitable closed-form expression for model optimization. The effectiveness of the approach is demonstrated in an empirical study on image data.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.24085-from-label-smoothing-to-label-relaxation.md"
+  },
+  {
+   "id": "2612.25128",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 7.7,
+   "published": "2026-12-15",
+   "authors": [
+    "Haochen Luo Qi Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.25128",
+   "pdf_url": "https://arxiv.org/pdf/2612.25128",
+   "html_url": "https://arxiv.org/html/2612.25128",
+   "code_url": "https://github.com/Haochen-Luo/pitch-rope",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch. We introduce Pitch-RoPE, a lightweight side stream that brings rotary position embeddings (RoPE) to pitch. It rotates attention by log-frequency, making intervals invariant to transposition. A third-order chroma bispectrum separates chords that share the same pairwise intervals, such as major and minor. A gate reading only the question learns by itself whether a question needs relative pitch, absolute pitch or neither, without routing labels and even for unseen phrasings. Trained on about 49k pitch items from four synthetic waveforms, Pitch-RoPE on Qwen2.5-Omni-7B raises the official PitchBench relative-pitch score from 36.3% for same-data fine-tuning to 51.9% and harmony from 23.2% to 53.5%, leads GPT-6.3 Astra by 47 to 79 points on intervals and chords, and reaches 82.9% and 83.1% on real guitar melodies and chords from MusicListenBench and 86.0% on 34 real instruments never seen in training, while preserving speech and general audio. Ablations confirm that the gain comes from the geometry itself, and the recipe transfers unchanged to other audio language models, as shown on Audio Flamingo 3 and Gemma 4. Code: https://github.com/Haochen-Luo/pitch-rope",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.25128-hearing-notes-missing-melodies-why-frontier.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.23695",
+   "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.55,
+   "abs_url": "https://arxiv.org/abs/2612.23695"
+  },
+  {
+   "id": "2612.21234",
+   "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.758,
+   "abs_url": "https://arxiv.org/abs/2612.21234"
+  },
+  {
+   "id": "2612.23905",
+   "title": "Rethinking Classical Priors in Deep Microscopy Super-Resolution: A Hypothesis-Driven Analysis",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.6,
+   "abs_url": "https://arxiv.org/abs/2612.23905"
+  },
+  {
+   "id": "2612.24602",
+   "title": "Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning",
+   "topic": "强化学习与智能体",
+   "venue": "AAAI 2027",
+   "score": 10.45,
+   "abs_url": "https://arxiv.org/abs/2612.24602"
+  },
+  {
+   "id": "2612.23209",
+   "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+   "topic": "效率、系统与安全",
+   "venue": "AAAI 2027",
+   "score": 10.3,
+   "abs_url": "https://arxiv.org/abs/2612.23209"
+  },
+  {
+   "id": "2612.23942",
+   "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.23942"
+  },
+  {
+   "id": "2612.23648",
+   "title": "SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.23648"
+  },
+  {
+   "id": "2612.24920",
+   "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+   "topic": "大模型与推理",
+   "venue": "TMLR 2026",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.24920"
+  }
+ ],
+ "digest_path": "digests/2026-12-17.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-17T11:14:34+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.24386",
+   "2612.23883",
+   "2612.24641",
+   "2612.24085",
+   "2612.25128"
+  ],
+  "at": "2026-12-17T11:14:34+08:00"
+ }
+}
