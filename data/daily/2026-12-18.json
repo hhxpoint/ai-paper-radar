@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-18",
+ "status": "final",
+ "created_at": "2026-12-18T10:14:26+08:00",
+ "updated_at": "2026-12-18T10:15:20+08:00",
+ "window": {
+  "start": "2026-12-14",
+  "end": "2026-12-18"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-14",
+   "end": "2026-12-18"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1633,
+  "excluded_seen": 6,
+  "excluded_negative": 45,
+  "excluded_short": 1,
+  "pool": 1581
+ },
+ "topic_distribution": {
+  "大模型与推理": 603,
+  "多模态与视觉": 366,
+  "理论、评测与数据": 256,
+  "效率、系统与安全": 116,
+  "强化学习与智能体": 109,
+  "其他": 80,
+  "语音与音频": 51
+ },
+ "selected": [
+  {
+   "id": "2612.26681",
+   "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 11.95,
+   "published": "2026-12-16",
+   "authors": [
+    "Gary Simethy",
+    "Daniel Ortiz-Arroyo",
+    "Petar Durdevic"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.26681",
+   "pdf_url": "https://arxiv.org/pdf/2612.26681",
+   "html_url": "https://arxiv.org/html/2612.26681",
+   "code_url": "https://github.com/AAU-Multimodal-Reasoning-Research-Group/context-as-action",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027 (Main Technical Track). 15 pages, 4 figures (includes full technical appendix). Code and benchmarks: https://github.com/AAU-Multimodal-Reasoning-Research-Group/context-as-action",
+   "abstract": "Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward. At matched parameters, data, and training budget, we compare this actuation interface against one-shot cross-attention and concatenation fusion on our synthetic causal benchmark (SynthCW) and RealCW, a new semi-synthetic benchmark injecting language interventions with exact ground-truth effects into real series. Our main finding is a composition law: the advantage is small for a single event, but grows with the number of composed interventions $K$. Theory and a timing knockout (closing 36-42% of the gap) trace this to onset timing: onset-blind summaries incur error growing linearly in $K$. Adding numeric onsets to one-shot fusion suffices for ranking additive effects on RealCW, whereas our causal interface retains the lead on dynamical effects (SynthCW) and timed ranking. Across a 4x capacity increase, tested fusion controls gain no average CRPS from text while actuation preserves its gain, and supports goal-conditioned intervention selection over discrete schedules as well as energy demand-response ranking.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.26681-context-as-action-composable-language.md"
+  },
+  {
+   "id": "2612.23695",
+   "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.05,
+   "published": "2026-12-15",
+   "authors": [
+    "Rui Xu",
+    "Yinghui Xu",
+    "Libo Wu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.23695",
+   "pdf_url": "https://arxiv.org/pdf/2612.23695",
+   "html_url": "https://arxiv.org/html/2612.23695",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027",
+   "abstract": "Persona prompting, which instructs a large language model (LLM) to answer as a person with a given identity, systematically distorts model behaviour. An irrelevant identity leaks stereotypes into unrelated reasoning, while a relevant identity is often ignored. Prompt-based debiasing is repeatedly shown ineffective, and inference-time methods flatten all persona behaviour, erasing legitimate personalization along with the leak. We argue that the reason is a tension between the requirements themselves: a persona model owes an expertise advantage to a matching identity, robustness to irrelevant attributes, and fidelity to graded ones, yet any procedure that makes a model ignore an identity also erases the expertise signal that makes personas useful. We propose CIFR, a reinforcement-learning method that operationalizes these desiderata as a reward. For each item, CIFR rolls out neutral, irrelevant, and relevant personas, then penalizes decision shift under the irrelevant persona (counterfactual invariance), rewards the correct fidelity ordering across relevant personas of graded expertise, and preserves accuracy. On the Principled-Personas suite, CIFR cuts the irrelevant-persona decision-shift rate from 23.4% to 6.1% and raises fidelity (Kendall's $τ$) from 0.31 to 0.58, while matching the accuracy of a persona-blind reinforcement-learning control and introducing no new sycophancy.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.23695-cifr-reinforcing-persona-robustness-and-fidelity.md"
+  },
+  {
+   "id": "2612.26529",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.9,
+   "published": "2026-12-16",
+   "authors": [
+    "Vadim Liventsev",
+    "Arseny Kravchenko",
+    "Joey Orlando",
+    "Innokentii Konstantinov",
+    "Ildar Iskhakov",
+    "Matvey Kukuy"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.26529",
+   "pdf_url": "https://arxiv.org/pdf/2612.26529",
+   "html_url": "https://arxiv.org/html/2612.26529",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "17 pages (8 pages main text, 1 figure, 4 tables)",
+   "abstract": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluation ecosystem inherited a short-horizon, decontextualized snapshot paradigm from stateless NLP moderation. An agent's safety cannot be judged from an isolated tool call, surface trace, or brief interaction; it depends jointly on organizational context (authority, explicit policy, provenance, and tool semantics) and trajectory horizon (prior reads, committed prerequisites, post-intervention recovery, and cumulative human cost). Cataloguing 150 benchmarks across ten families and eight operational axes, we find that 0/150 occupy the deployment-evidence corner. We trace recurring evaluation failures to context blindness, horizon compression, and measurement confounding, explaining why guardrail developers build bespoke suites (41/150), and outline how to use existing suites today, a four-part reporting floor, and decoupled shared environments for deployment evidence.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 8.6,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.26529-long-horizon-security-short-horizon-benchmarks-a.md"
+  },
+  {
+   "id": "2612.23209",
+   "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+   "topic": "效率、系统与安全",
+   "venue": "AAAI 2027",
+   "score": 10.3,
+   "published": "2026-12-14",
+   "authors": [
+    "Yuyu Guo",
+    "Hao Wu",
+    "Pengpeng Zeng",
+    "Hang Yu",
+    "Jingkuan Song"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.23209",
+   "pdf_url": "https://arxiv.org/pdf/2612.23209",
+   "html_url": "https://arxiv.org/html/2612.23209",
+   "code_url": "https://github.com/haoqianwh/MAR",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027",
+   "abstract": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe instructions through scene text, typographic prompts, or OCR-like payloads. In ordinary VLM tasks, visual content may serve as context for recognition, description, or question answering; in multimodal jailbreaks, the visual content can shift into an instruction source that the model executes. Existing defenses mitigate multimodal jailbreaks through input transformation, safety prompting, safety tuning, or inference-time intervention, while the role of multimodal content -- whether it should be interpreted as evidence or followed as an instruction -- remains underexplored as an internal control signal. We refer to this read-to-execute shift as authority transfer. Motivated by this shift, we propose Multimodal Authority Routing (MAR), an internal inference-time defense that requires no model-parameter updates. MAR uses offline-calibrated directions and thresholds to compute hidden-state routing scores for each input, then applies targeted K/V intervention to visual and text tokens only on non-benign routes. Compared with the undefended Qwen3-VL-8B model, MAR reduces attack success rate from 18.1% to 5.9% on JailbreakV-20K, from 5.3% to 3.0% on MM-SafetyBench, and from 41.4% to 8.2% on FigStep. Overall, MAR reduces ASR across three multimodal safety benchmarks on three different backbones while preserving utility on two standard multimodal benchmarks. Our code is available at https://github.com/haoqianwh/MAR.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.2,
+    "opinion": 2.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.23209-multimodal-authority-routing-for-inference-time.md"
+  },
+  {
+   "id": "2612.26562",
+   "title": "Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment",
+   "topic": "语音与音频",
+   "venue": "AAAI 2027",
+   "score": 8.55,
+   "published": "2026-12-16",
+   "authors": [
+    "Han Hu",
+    "Dongheng Lin",
+    "Jianbo Jiao"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.26562",
+   "pdf_url": "https://arxiv.org/pdf/2612.26562",
+   "html_url": "https://arxiv.org/html/2612.26562",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027. 9 pages, 5 figures",
+   "abstract": "Automatic figure skating assessment is dominated by end-to-end regression, where a model watches an entire program and predicts its final score in a single step. Official judging works differently: the technical element score (TES) is assembled element by element, the exact identity of each element determines a base value fixed by the rulebook, and only execution quality is left to judgment. Direct regression therefore entangles a value that should be looked up with a quality that should be assessed. We present a rule-aligned framework that restores this structure: it spots each element, spells its exact name among 205 rule-defined categories, retrieves the corresponding base value from the official table rather than predicting it, and scores execution separately. Naming each element exactly poses two challenges, one temporal and one structural: the decisive evidence, such as a single rotation, can be briefer than the temporal resolution of program-level features, and the 205 names form a long-tailed vocabulary whose members share components and ordinal relations. We address them with Temporal Foveation, which re-examines localised jumps and spins at sub-second density, and the Atom Patch, which injects compositional and ordinal structure into name prototypes. A separate audio-visual branch with an explicit rhythm representation predicts the program component score (PCS). On the figure skating benchmark FineFS, our method achieves state-of-the-art performance on all TES metrics and most PCS metrics, and produces an auditable score sheet of segments, exact names, base values, and execution grades. The project page is at: https://happy-new-bears.github.io/spot-spell-score/.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 3.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.26562-spot-spell-score-rule-aligned-fine-grained.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.23905",
+   "title": "Rethinking Classical Priors in Deep Microscopy Super-Resolution: A Hypothesis-Driven Analysis",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.23905"
+  },
+  {
+   "id": "2612.24602",
+   "title": "Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning",
+   "topic": "强化学习与智能体",
+   "venue": "AAAI 2027",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.24602"
+  },
+  {
+   "id": "2612.26425",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.26425"
+  },
+  {
+   "id": "2612.26924",
+   "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.26924"
+  },
+  {
+   "id": "2612.23105",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.23105"
+  },
+  {
+   "id": "2612.23942",
+   "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.23942"
+  },
+  {
+   "id": "2612.23648",
+   "title": "SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.23648"
+  },
+  {
+   "id": "2612.24920",
+   "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+   "topic": "大模型与推理",
+   "venue": "TMLR 2026",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.24920"
+  }
+ ],
+ "digest_path": "digests/2026-12-18.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-18T10:15:20+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.26681",
+   "2612.23695",
+   "2612.26529",
+   "2612.23209",
+   "2612.26562"
+  ],
+  "at": "2026-12-18T10:15:20+08:00"
+ }
+}

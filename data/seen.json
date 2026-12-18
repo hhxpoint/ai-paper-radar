@@ -960,6 +960,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.26681": {
+   "date": "2026-12-18",
+   "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.23695": {
+   "date": "2026-12-18",
+   "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.26529": {
+   "date": "2026-12-18",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.23209": {
+   "date": "2026-12-18",
+   "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.26562": {
+   "date": "2026-12-18",
+   "title": "Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "AAAI 2027"
   }
  },
  "titles": {
@@ -1082,7 +1122,12 @@
   "control first robustness next decoupled representation learning for visual rl generalization": "2612.23883",
   "sea stateful execution environment for conversational big data analytics": "2612.24641",
   "from label smoothing to label relaxation": "2612.24085",
-  "hearing notes missing melodies why frontier audio models need relational pitch geometry": "2612.25128"
+  "hearing notes missing melodies why frontier audio models need relational pitch geometry": "2612.25128",
+  "context as action composable language interventions for time series world models": "2612.26681",
+  "cifr reinforcing persona robustness and fidelity": "2612.23695",
+  "long horizon security short horizon benchmarks a critical review of ai agent guardrail evaluation": "2612.26529",
+  "multimodal authority routing for inference time jailbreak defense": "2612.23209",
+  "spot spell score rule aligned fine grained figure skating assessment": "2612.26562"
  },
- "updated_at": "2026-12-17T11:14:34+08:00"
+ "updated_at": "2026-12-18T10:15:20+08:00"
 }
