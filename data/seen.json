@@ -1000,6 +1000,46 @@
     "语音与音频"
    ],
    "venue": "AAAI 2027"
+  },
+  "2612.26425": {
+   "date": "2026-12-19",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.28483": {
+   "date": "2026-12-19",
+   "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "AAAI"
+  },
+  "2612.29065": {
+   "date": "2026-12-19",
+   "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.29393": {
+   "date": "2026-12-19",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.29415": {
+   "date": "2026-12-19",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICLR 2027"
   }
  },
  "titles": {
@@ -1127,7 +1167,12 @@
   "cifr reinforcing persona robustness and fidelity": "2612.23695",
   "long horizon security short horizon benchmarks a critical review of ai agent guardrail evaluation": "2612.26529",
   "multimodal authority routing for inference time jailbreak defense": "2612.23209",
-  "spot spell score rule aligned fine grained figure skating assessment": "2612.26562"
+  "spot spell score rule aligned fine grained figure skating assessment": "2612.26562",
+  "correlation is not agreement rethinking world models as robot policy evaluators": "2612.26425",
+  "duet dual axis view differentiation for deep graph clustering full paper": "2612.28483",
+  "stability of deep test time training memories divergence and silent collapse": "2612.29065",
+  "benchmarking embodied fluid intelligence": "2612.29393",
+  "duplexkv understanding and learning kv cache eviction in full duplex speech models": "2612.29415"
  },
- "updated_at": "2026-12-18T10:15:20+08:00"
+ "updated_at": "2026-12-19T10:08:33+08:00"
 }

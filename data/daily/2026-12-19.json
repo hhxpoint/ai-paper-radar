@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-19",
+ "status": "final",
+ "created_at": "2026-12-19T10:07:39+08:00",
+ "updated_at": "2026-12-19T10:08:33+08:00",
+ "window": {
+  "start": "2026-12-15",
+  "end": "2026-12-19"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-15",
+   "end": "2026-12-19"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1597,
+  "excluded_seen": 5,
+  "excluded_negative": 48,
+  "excluded_short": 1,
+  "pool": 1543
+ },
+ "topic_distribution": {
+  "大模型与推理": 595,
+  "多模态与视觉": 364,
+  "理论、评测与数据": 238,
+  "强化学习与智能体": 111,
+  "效率、系统与安全": 107,
+  "其他": 69,
+  "语音与音频": 59
+ },
+ "selected": [
+  {
+   "id": "2612.26425",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 11.825,
+   "published": "2026-12-16",
+   "authors": [
+    "Qin Zhao",
+    "Haobo Li",
+    "Yanhong Zeng",
+    "Xinyang Wang",
+    "Zeyu Lou",
+    "Yujun Shen",
+    "Bo Dai"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.26425",
+   "pdf_url": "https://arxiv.org/pdf/2612.26425",
+   "html_url": "https://arxiv.org/html/2612.26425",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.26425",
+   "comment": "25 pages, 10 figures, 20 tables. Supplementary material included as appendix",
+   "abstract": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 7.9,
+    "hf": 2.375,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.26425-correlation-is-not-agreement-rethinking-world.md"
+  },
+  {
+   "id": "2612.28483",
+   "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI",
+   "score": 11.6,
+   "published": "2026-12-17",
+   "authors": [
+    "Jiayi Qu",
+    "Longlong Lin"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28483",
+   "pdf_url": "https://arxiv.org/pdf/2612.28483",
+   "html_url": "https://arxiv.org/html/2612.28483",
+   "code_url": "https://github.com/swu-graph-lab/DUET",
+   "hf_url": "",
+   "comment": "Accepted at AAAI-27 (Main Technical Track). 20 pages including appendix (7 figures, 10 tables). Code: https://github.com/swu-graph-lab/DUET",
+   "abstract": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer from two limitations. First, their views are usually differentiated along a single axis, either attributes or topology, which may produce homogeneous views dominated by similar low-pass signals. Such homogenization can weaken boundary-level discrimination and restrict the discovery of long-range cluster membership. Second, cluster-guided supervision is often treated as a beneficial auxiliary objective. However, our empirical study shows that this assumption does not hold uniformly: the same cluster-guided loss improves accuracy by up to 1.53% on some datasets but degrades it by as much as 6.36% on others, a behavior we call the Polarity Latency Phenomenon (PLP). To address these issues, we propose DUET, a dual-axis contrastive graph clustering framework. Specifically, DUET first constructs a spectral-axis view through the proposed Community-Boundary Spectral Composition strategy, which combines residual low-pass community evidence with a Laplacian high-pass term to provide a controllable boundary-sensitive response. Then, it constructs a topological-axis view through the proposed Attribute-Routed Topology Reconstruction technique, which uses node-attribute-node graph diffusion to induce sparse long-range connections before propagating the original attributes. Finally, to address the PLP issue, it introduces Polarity Probing, a lightweight probe-then-decide mechanism that activates the cluster-guided loss and retains it only when the unsupervised silhouette score improves beyond a margin. Extensive experiments on five real-world attributed graphs demonstrate that DUET achieves superior performance when compared to eight baselines.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28483-duet-dual-axis-view-differentiation-for-deep.md"
+  },
+  {
+   "id": "2612.29065",
+   "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 11.2,
+   "published": "2026-12-17",
+   "authors": [
+    "Joseph Léger",
+    "Amaury Planquart",
+    "Lai Xing Ng",
+    "Joo Hwee Lim",
+    "Christophe Jouffrais",
+    "Benoit R Cottereau",
+    "Qianli Xu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.29065",
+   "pdf_url": "https://arxiv.org/pdf/2612.29065",
+   "html_url": "https://arxiv.org/html/2612.29065",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027, 10 pages plus appendix",
+   "abstract": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length. The mechanism is fragile. The memory is a network continuously rewritten by the data it must retain, and several works report instabilities. Yet no stability condition has been established for a memory that is itself a deep network. We study this stability on two independent implementations, ours and the most widely used open implementation. We find two ways in which these memories fail. The first is divergence. The error on which the memory learns, its inner loss, has a curvature that depends on the memory's weights themselves. When the weights grow, the curvature grows, the next gradient step makes them grow further, and they tend to infinity within a single forward pass. A simple design rule prevents it: bound the size of each write and keep a positive forgetting rate. Orthogonalising the write without bounding its size is not enough. The second is collapse. The memory stays finite but loses its diversity: almost all its writes end up pointing in the same direction, and the state uses only a small part of its dimensions. This collapse is learned during training, and the model's prediction loss barely moves while it happens. Collapse has a cost: after a long stream, a collapsed memory stores fewer key-value pairs than a healthy memory. The prediction loss signals neither divergence nor collapse. The rank of the memory state does signal collapse, at the cost of one singular value decomposition.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 4.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.29065-stability-of-deep-test-time-training-memories.md"
+  },
+  {
+   "id": "2612.29393",
+   "title": "Benchmarking Embodied Fluid Intelligence",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 11.121,
+   "published": "2026-12-17",
+   "authors": [
+    "Boyang Deng",
+    "Carl Vondrick",
+    "Raja Giryes",
+    "Santhosh Kumar Ramakrishnan",
+    "Kevin Chen",
+    "Gordon Wetzstein",
+    "Philipp Krähenbühl",
+    "Vladlen Koltun"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.29393",
+   "pdf_url": "https://arxiv.org/pdf/2612.29393",
+   "html_url": "https://arxiv.org/html/2612.29393",
+   "code_url": "https://github.com/apple-aiml-research/ml-flint",
+   "hf_url": "https://huggingface.co/papers/2612.29393",
+   "comment": "Accepted to ICLR 2027. Project page: https://apple-aiml-research.github.io/ml-flint/",
+   "abstract": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 3.05,
+    "hf": 1.871,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.29393-benchmarking-embodied-fluid-intelligence.md"
+  },
+  {
+   "id": "2612.29415",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "topic": "语音与音频",
+   "venue": "ICLR 2027",
+   "score": 9.35,
+   "published": "2026-12-17",
+   "authors": [
+    "Jungwon Choi",
+    "Saehoon Kim",
+    "Byungseok Roh",
+    "Juho Lee"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.29415",
+   "pdf_url": "https://arxiv.org/pdf/2612.29415",
+   "html_url": "https://arxiv.org/html/2612.29415",
+   "code_url": "https://github.com/jungwon-choi/DuplexKV",
+   "hf_url": "",
+   "comment": "Accepted to ICLR 2027. Code: https://github.com/jungwon-choi/DuplexKV",
+   "abstract": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET attains the highest judge score among prior eviction policies on both backbones even at small budgets, responding to almost every interruption, and its advantage grows as conversations become longer.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.29415-duplexkv-understanding-and-learning-kv-cache.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.29446",
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 10.963,
+   "abs_url": "https://arxiv.org/abs/2612.29446"
+  },
+  {
+   "id": "2612.27911",
+   "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.6,
+   "abs_url": "https://arxiv.org/abs/2612.27911"
+  },
+  {
+   "id": "2612.28679",
+   "title": "The Non-Player Character Bank",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 10.5,
+   "abs_url": "https://arxiv.org/abs/2612.28679"
+  },
+  {
+   "id": "2612.17766",
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 10.463,
+   "abs_url": "https://arxiv.org/abs/2612.17766"
+  },
+  {
+   "id": "2612.28436",
+   "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.28436"
+  },
+  {
+   "id": "2612.28372",
+   "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.05,
+   "abs_url": "https://arxiv.org/abs/2612.28372"
+  },
+  {
+   "id": "2612.24602",
+   "title": "Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning",
+   "topic": "强化学习与智能体",
+   "venue": "AAAI 2027",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.24602"
+  },
+  {
+   "id": "2612.28517",
+   "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.85,
+   "abs_url": "https://arxiv.org/abs/2612.28517"
+  }
+ ],
+ "digest_path": "digests/2026-12-19.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-19T10:08:33+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.26425",
+   "2612.28483",
+   "2612.29065",
+   "2612.29393",
+   "2612.29415"
+  ],
+  "at": "2026-12-19T10:08:33+08:00"
+ }
+}
