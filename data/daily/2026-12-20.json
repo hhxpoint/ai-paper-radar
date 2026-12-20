@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-20",
+ "status": "final",
+ "created_at": "2026-12-20T09:52:37+08:00",
+ "updated_at": "2026-12-20T09:53:26+08:00",
+ "window": {
+  "start": "2026-12-16",
+  "end": "2026-12-20"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-16",
+   "end": "2026-12-20"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1315,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1319,
+  "excluded_seen": 8,
+  "excluded_negative": 47,
+  "excluded_short": 1,
+  "pool": 1263
+ },
+ "topic_distribution": {
+  "大模型与推理": 477,
+  "多模态与视觉": 302,
+  "理论、评测与数据": 196,
+  "强化学习与智能体": 96,
+  "效率、系统与安全": 89,
+  "其他": 54,
+  "语音与音频": 49
+ },
+ "selected": [
+  {
+   "id": "2612.29446",
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 10.721,
+   "published": "2026-12-17",
+   "authors": [
+    "Ritesh Thawkar",
+    "Sara Ghaboura",
+    "Omkar Thawakar",
+    "Salman Khan",
+    "Fahad Shahbaz Khan",
+    "Jorma Laaksonen",
+    "Rao Muhammad Anwer"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.29446",
+   "pdf_url": "https://arxiv.org/pdf/2612.29446",
+   "html_url": "https://arxiv.org/html/2612.29446",
+   "code_url": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
+   "hf_url": "https://huggingface.co/papers/2612.29446",
+   "comment": "Accepted at ICLR 2027. Project page: https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/",
+   "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 2.9,
+    "hf": 1.871,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.29446-what-to-trust-what-to-learn-a-grounded-learning.md"
+  },
+  {
+   "id": "2612.17766",
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 10.463,
+   "published": "2026-12-10",
+   "authors": [
+    "Zeeshan Khan",
+    "Javier Alejandro Lopetegui Gonzalez",
+    "Paul Pacaud",
+    "Shizhe Chen",
+    "Cordelia Schmid"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.17766",
+   "pdf_url": "https://arxiv.org/pdf/2612.17766",
+   "html_url": "https://arxiv.org/html/2612.17766",
+   "code_url": "https://github.com/zeeshank95/PACE-GRPO",
+   "hf_url": "https://huggingface.co/papers/2612.17766",
+   "comment": "",
+   "abstract": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while keeping denoising deterministic. Temporally coherent perturbation applies one action offset to all the actions of a chunk and carries it over to the following chunks. Windowed exploration confines perturbations to a short interval within each episode. We evaluate PACE-GRPO with both a world action model and a vision-language-action model. It outperforms state-of-the-art methods across three simulation benchmarks (RoboCasa, LIBERO-Plus, and DexSuite) and on a real robot, with evaluations spanning grippers and dexterous hands. Ablations show contributions from each exploration component. Compared with prior RL methods, PACE-GRPO achieves larger gains over imitation learning baselines.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 6.7,
+    "hf": 1.613,
+    "freshness": 0.2,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.17766-rethinking-exploration-in-online-rl-with.md"
+  },
+  {
+   "id": "2612.27911",
+   "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.1,
+   "published": "2026-12-17",
+   "authors": [
+    "Ludi Wang",
+    "Yang Gao",
+    "Pengfei Huang",
+    "Chengbo Li",
+    "Kaixiang Qiu",
+    "Xueqing Chen",
+    "Xin Guan",
+    "Yiqing Lu",
+    "Yuruo Tu",
+    "Zixuan Yuan",
+    "Yaxin Huang",
+    "Zihao Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.27911",
+   "pdf_url": "https://arxiv.org/pdf/2612.27911",
+   "html_url": "https://arxiv.org/html/2612.27911",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do not show whether a new material has been discovered. What AI can learn and prove depends on the evidence its data contain. We review 130 datasets and benchmarks, classify them by task type, workflow stage, and data type, and score each for task intelligence and experimental orientation, finding the two almost unrelated ($r = 0.055$). Materials AI has become intelligent but unanchored: the most advanced tasks are judged by computational proxies, while rich experimental records are rarely used for decisions. Benchmarks have grown fast, but almost none sends its top-ranked candidates to the laboratory. A higher rank is therefore not yet proof of discovery. Most data also omit process conditions, failed attempts, uncertainty, and matched predictions and measurements, so they teach models to recommend but not to revise. The bottleneck is how data are organized, not how much data exist. We call for benchmarks that act as shared validation infrastructure and for data that record decisions and their outcomes. All assessments are available through DCAI4M.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 8.55,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.27911-intelligent-but-unanchored-rethinking-data-and.md"
+  },
+  {
+   "id": "2612.28679",
+   "title": "The Non-Player Character Bank",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 10.0,
+   "published": "2026-12-17",
+   "authors": [
+    "Xiao Zhang",
+    "Qianru Meng",
+    "Huiyuan Lai"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28679",
+   "pdf_url": "https://arxiv.org/pdf/2612.28679",
+   "html_url": "https://arxiv.org/html/2612.28679",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted by ICLR 2027. This is not the final version",
+   "abstract": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 4.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28679-the-non-player-character-bank.md"
+  },
+  {
+   "id": "2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 8.5,
+   "published": "2026-12-14",
+   "authors": [
+    "Kirill Borodin",
+    "Maxim Maslov",
+    "Vasilii Kudryavtsev",
+    "German Berezin",
+    "Ksenia Lysikova",
+    "Nikita Vasiliev",
+    "Ivan Viakhirev",
+    "Grach Mkrtchian"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.23279",
+   "pdf_url": "https://arxiv.org/pdf/2612.23279",
+   "html_url": "https://arxiv.org/html/2612.23279",
+   "code_url": "https://github.com/lab260ai/AASIST4",
+   "hf_url": "https://huggingface.co/papers/2612.23279",
+   "comment": "",
+   "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 3.55,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.23279-aasist4-a-large-scale-study-of-speech-deepfake.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.23105",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.23105"
+  },
+  {
+   "id": "2612.28436",
+   "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.28436"
+  },
+  {
+   "id": "2612.28372",
+   "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.55,
+   "abs_url": "https://arxiv.org/abs/2612.28372"
+  },
+  {
+   "id": "2612.28528",
+   "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.371,
+   "abs_url": "https://arxiv.org/abs/2612.28528"
+  },
+  {
+   "id": "2612.28517",
+   "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.35,
+   "abs_url": "https://arxiv.org/abs/2612.28517"
+  },
+  {
+   "id": "2612.27947",
+   "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.25,
+   "abs_url": "https://arxiv.org/abs/2612.27947"
+  },
+  {
+   "id": "2612.26924",
+   "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.26924"
+  },
+  {
+   "id": "2612.28750",
+   "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 9.2,
+   "abs_url": "https://arxiv.org/abs/2612.28750"
+  }
+ ],
+ "digest_path": "digests/2026-12-20.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-20T09:53:26+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.29446",
+   "2612.17766",
+   "2612.27911",
+   "2612.28679",
+   "2612.23279"
+  ],
+  "at": "2026-12-20T09:53:26+08:00"
+ }
+}

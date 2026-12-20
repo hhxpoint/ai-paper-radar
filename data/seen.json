@@ -1040,6 +1040,46 @@
     "语音与音频"
    ],
    "venue": "ICLR 2027"
+  },
+  "2612.29446": {
+   "date": "2026-12-20",
+   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.17766": {
+   "date": "2026-12-20",
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2612.27911": {
+   "date": "2026-12-20",
+   "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.28679": {
+   "date": "2026-12-20",
+   "title": "The Non-Player Character Bank",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.23279": {
+   "date": "2026-12-20",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1172,7 +1212,12 @@
   "duet dual axis view differentiation for deep graph clustering full paper": "2612.28483",
   "stability of deep test time training memories divergence and silent collapse": "2612.29065",
   "benchmarking embodied fluid intelligence": "2612.29393",
-  "duplexkv understanding and learning kv cache eviction in full duplex speech models": "2612.29415"
+  "duplexkv understanding and learning kv cache eviction in full duplex speech models": "2612.29415",
+  "what to trust what to learn a grounded learning curriculum for self evolving large multimodal models": "2612.29446",
+  "rethinking exploration in online rl with diffusion based robot policies": "2612.17766",
+  "intelligent but unanchored rethinking data and benchmarks for ai driven materials discovery": "2612.27911",
+  "the non player character bank": "2612.28679",
+  "aasist4 a large scale study of speech deepfake detection across foundation models data and benchmarks": "2612.23279"
  },
- "updated_at": "2026-12-19T10:08:33+08:00"
+ "updated_at": "2026-12-20T09:53:26+08:00"
 }
