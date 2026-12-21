@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-21",
+ "status": "final",
+ "created_at": "2026-12-21T10:00:24+08:00",
+ "updated_at": "2026-12-21T10:01:17+08:00",
+ "window": {
+  "start": "2026-12-17",
+  "end": "2026-12-21"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-17",
+   "end": "2026-12-21"
+  },
+  "arxiv": {
+   "requests": 3,
+   "entries": 712,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 745,
+  "excluded_seen": 10,
+  "excluded_negative": 46,
+  "excluded_short": 1,
+  "pool": 688
+ },
+ "topic_distribution": {
+  "大模型与推理": 255,
+  "多模态与视觉": 172,
+  "理论、评测与数据": 108,
+  "效率、系统与安全": 55,
+  "强化学习与智能体": 47,
+  "其他": 26,
+  "语音与音频": 25
+ },
+ "selected": [
+  {
+   "id": "2612.23105",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.6,
+   "published": "2026-12-14",
+   "authors": [
+    "Shuai Liu",
+    "Jiawei Gu",
+    "Li Siyao",
+    "Lingdong Kong",
+    "Jingkang Yang",
+    "Ziwei Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.23105",
+   "pdf_url": "https://arxiv.org/pdf/2612.23105",
+   "html_url": "https://arxiv.org/html/2612.23105",
+   "code_url": "https://github.com/choiszt/context-for-vla",
+   "hf_url": "https://huggingface.co/papers/2612.23105",
+   "comment": "",
+   "abstract": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 4.9,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.23105-what-should-a-planner-tell-an-action-model-an.md"
+  },
+  {
+   "id": "2612.28436",
+   "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.6,
+   "published": "2026-12-17",
+   "authors": [
+    "Shukai Liu",
+    "Yu Zhou",
+    "Qimin Xu",
+    "Siyu Wang",
+    "Cailian Chen",
+    "Xinping Guan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28436",
+   "pdf_url": "https://arxiv.org/pdf/2612.28436",
+   "html_url": "https://arxiv.org/html/2612.28436",
+   "code_url": "https://github.com/IWIN-xCPS/RTLStrategist",
+   "hf_url": "",
+   "comment": "Accepted at AAAI 2027 (Main Technical Track). Full version including technical appendices (23 pages). Code: https://github.com/IWIN-xCPS/RTLStrategist",
+   "abstract": "Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repair RTL, but reliability also depends on workflows that determine circuit representations, evidence acquisition, and semantic repair targets. Misalignment between task requirements and predefined workflows can yield non-diagnostic evidence, redundant tool invocations, or misdirected repair actions. We present RTLStrategist, which makes workflow design task-adaptive and revisable in response to execution feedback. A compact Strategy Planner predicts and revises a typed RTL Strategy Sketch encoding semantic risks, evidence utility, resources, constraints, and workflow family. A higher-capacity Workflow Realizer maps each strategy to a typed WorkflowSpec that orchestrates specialized agents and EDA tools under budget constraints. Upon execution failure, EDA evidence guides either bounded inner-loop RTL repair under the current workflow or outer-loop replanning that revises the strategy and regenerates the WorkflowSpec. Supervised fine-tuning (SFT) learns schema-valid initial strategies and feedback-conditioned revisions, while Group Relative Policy Optimization with Controlled Field Attribution (GRPO-CFA) combines group-relative sketch credit with field-localized advantages derived from matched single-field executions. Across three RTL benchmarks, RTLStrategist establishes a new state of the art among the evaluated agentic RTL systems, achieving a macro-average Pass@1 of 84.11% and outperforming the best-performing external MAS baseline by 10.16 percentage points. On VerilogEval-v2-ext, RTLStrategist achieves 94.58% Pass@1 while using 60.4% fewer raw model tokens than that baseline.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 2.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28436-rtlstrategist-task-adaptive-and-revisable.md"
+  },
+  {
+   "id": "2612.28528",
+   "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.371,
+   "published": "2026-12-17",
+   "authors": [
+    "Jin Li",
+    "Yijun Shen",
+    "Mingxi Huang",
+    "Boyao Yang",
+    "Jingheng Ma",
+    "Zhiwei Yu",
+    "Sen Cui",
+    "Changshui Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28528",
+   "pdf_url": "https://arxiv.org/pdf/2612.28528",
+   "html_url": "https://arxiv.org/html/2612.28528",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.28528",
+   "comment": "17 pages, 8 figures. Project page: https://jinnnn.dev/a2-jepa/",
+   "abstract": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A$^2$-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A$^2$-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.5,
+    "opinion": 6.2,
+    "hf": 1.871,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28528-a-2-jepa-from-continuation-to-consequences.md"
+  },
+  {
+   "id": "2612.28750",
+   "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 9.2,
+   "published": "2026-12-17",
+   "authors": [
+    "Jie Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28750",
+   "pdf_url": "https://arxiv.org/pdf/2612.28750",
+   "html_url": "https://arxiv.org/html/2612.28750",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "17 pages, 4 figures",
+   "abstract": "A policy gradient inside a model -- an exact simulator or a learned world model -- can be computed pathwise, by differentiating returns through the model (first order, FO), or from sampled returns via a score-function estimator such as REINFORCE or PPO (zeroth order, ZO). Practice has switched between the two without a mechanistic account: Dreamer moved from pathwise gradients (V1, and V2 on continuous control) to REINFORCE (V3), while imitation trackers require different reference mechanisms by estimator (PPO needs resets to reference states; differentiable physics needs demonstration replay). We argue that the estimator matters less than two problem properties: how the objective is smoothed, and where the optimizer has support. We establish three results. (1) An imperfect reference creates a spurious local maximum beyond a scale-free threshold; sufficient exploration noise removes it, and since noisy FO and ZO have identical expected gradients at every noise level, noise -- not the estimator -- decides escape, while a mass rule decides which peak wins. (2) A regression world model also smooths the dynamics, but only within its data coverage, and this limit binds both estimators. (3) ZO needs start states near the solution at a cost exponential in task length, whereas FO needs short rollouts anchored near the reference. Pre-registered tests on a 22-parameter pendulum and a 1D contact wall confirm these predictions, and ablations on low-dimensional sparse-reward control tasks agree with them.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28750-when-do-pathwise-policy-gradients-beat-reinforce.md"
+  },
+  {
+   "id": "2612.28286",
+   "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+   "topic": "语音与音频",
+   "venue": "Interspeech 2026",
+   "score": 6.9,
+   "published": "2026-12-17",
+   "authors": [
+    "Guilherme C. Oliveira",
+    "Dominic Dwyer",
+    "Stephanie Fong",
+    "Leandro A. Passos",
+    "Dan Mo",
+    "Benjamin Dixon",
+    "Phillip Wolff",
+    "Scott W. Woods",
+    "Martha Shenton",
+    "Barnaby Nelson",
+    "Zongyuan Ge"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.28286",
+   "pdf_url": "https://arxiv.org/pdf/2612.28286",
+   "html_url": "https://arxiv.org/html/2612.28286",
+   "code_url": "https://github.com/GuiCamargoX/dialog-deid",
+   "hf_url": "",
+   "comment": "5 pages. Published in Interspeech 2026",
+   "abstract": "Clinical risk interviews depend on who said what and on meaning-critical cues such as negation, modality/uncertainty, and time. We present DIALOG-DeID, a configurable pipeline for long-form clinical dialogue that integrates ASR, diarization, automatic role mapping (clinician vs. interviewee), and transcript de-identification within a unified segment representation. We propose an evaluation recipe beyond WER by combining (i) speaker-attributed WER (sWER) to capture misattribution, and (ii) Qualifier/Temporal Preservation (QTP-F1), an auditable lexical cue metric targeting negation, modality/uncertainty, and temporal anchors. On PSYCHS-Bench, the best aggregate WER was 13.3$\\pm$1.4 while role-attributed sWER remained 33.1$\\pm$6.7; semantic audit found cue drops in 20-24% of snippets and hard negation flips in 2-4%, motivating meaning-aware evaluation for privacy-constrained clinical ASR. Code: https://github.com/GuiCamargoX/dialog-deid.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 1.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.28286-dialog-deid-role-and-privacy-aware-transcription.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.28372",
+   "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.55,
+   "abs_url": "https://arxiv.org/abs/2612.28372"
+  },
+  {
+   "id": "2612.28517",
+   "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.35,
+   "abs_url": "https://arxiv.org/abs/2612.28517"
+  },
+  {
+   "id": "2612.29327",
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.348,
+   "abs_url": "https://arxiv.org/abs/2612.29327"
+  },
+  {
+   "id": "2612.27947",
+   "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.25,
+   "abs_url": "https://arxiv.org/abs/2612.27947"
+  },
+  {
+   "id": "2612.27729",
+   "title": "The Jacobian Energy Deficit in Generative Modeling",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2612.27729"
+  },
+  {
+   "id": "2612.29242",
+   "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 8.8,
+   "abs_url": "https://arxiv.org/abs/2612.29242"
+  },
+  {
+   "id": "2612.27757",
+   "title": "Generalizing Multi-Modal Learning with Causal Complete Cause Discovery",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.75,
+   "abs_url": "https://arxiv.org/abs/2612.27757"
+  },
+  {
+   "id": "2612.28143",
+   "title": "Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2612.28143"
+  }
+ ],
+ "digest_path": "digests/2026-12-21.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-21T10:01:17+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.23105",
+   "2612.28436",
+   "2612.28528",
+   "2612.28750",
+   "2612.28286"
+  ],
+  "at": "2026-12-21T10:01:17+08:00"
+ }
+}

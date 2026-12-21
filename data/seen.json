@@ -1080,6 +1080,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.23105": {
+   "date": "2026-12-21",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.28436": {
+   "date": "2026-12-21",
+   "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.28528": {
+   "date": "2026-12-21",
+   "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.28750": {
+   "date": "2026-12-21",
+   "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": ""
+  },
+  "2612.28286": {
+   "date": "2026-12-21",
+   "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "Interspeech 2026"
   }
  },
  "titles": {
@@ -1217,7 +1257,12 @@
   "rethinking exploration in online rl with diffusion based robot policies": "2612.17766",
   "intelligent but unanchored rethinking data and benchmarks for ai driven materials discovery": "2612.27911",
   "the non player character bank": "2612.28679",
-  "aasist4 a large scale study of speech deepfake detection across foundation models data and benchmarks": "2612.23279"
+  "aasist4 a large scale study of speech deepfake detection across foundation models data and benchmarks": "2612.23279",
+  "what should a planner tell an action model an empirical study of context conditioning in vision language action models": "2612.23105",
+  "rtlstrategist task adaptive and revisable workflow strategies for multi agent rtl generation": "2612.28436",
+  "a 2 jepa from continuation to consequences learning action dynamics in jepa world models": "2612.28528",
+  "when do pathwise policy gradients beat reinforce smoothing and support in world models and simulators": "2612.28750",
+  "dialog deid role and privacy aware transcription for clinical interviews beyond wer": "2612.28286"
  },
- "updated_at": "2026-12-20T09:53:26+08:00"
+ "updated_at": "2026-12-21T10:01:17+08:00"
 }
