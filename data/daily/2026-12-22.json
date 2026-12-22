@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-22",
+ "status": "final",
+ "created_at": "2026-12-22T11:53:04+08:00",
+ "updated_at": "2026-12-22T11:53:59+08:00",
+ "window": {
+  "start": "2026-12-18",
+  "end": "2026-12-22"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-18",
+   "end": "2026-12-22"
+  },
+  "arxiv": {
+   "requests": 3,
+   "entries": 1041,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1095,
+  "excluded_seen": 6,
+  "excluded_negative": 40,
+  "excluded_short": 0,
+  "pool": 1049
+ },
+ "topic_distribution": {
+  "大模型与推理": 378,
+  "多模态与视觉": 255,
+  "理论、评测与数据": 187,
+  "效率、系统与安全": 91,
+  "强化学习与智能体": 71,
+  "其他": 39,
+  "语音与音频": 28
+ },
+ "selected": [
+  {
+   "id": "2612.31994",
+   "title": "Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation",
+   "topic": "效率、系统与安全",
+   "venue": "ICLR 2027",
+   "score": 12.5,
+   "published": "2026-12-19",
+   "authors": [
+    "Duc-Anh Nguyen",
+    "Minh Phuc Truong",
+    "Truong Nguyen",
+    "Dinh Phung",
+    "Toan Tran"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.31994",
+   "pdf_url": "https://arxiv.org/pdf/2612.31994",
+   "html_url": "https://arxiv.org/html/2612.31994",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 37 pages, 15 figures, 23 tables",
+   "abstract": "State-based fine-tuning adapts pretrained models by injecting lightweight controls into model states, potentially reducing training memory. However, these controls generally cannot be merged into the pretrained weights and must be evaluated at every discretization step, limiting inference throughput and practical deployment. Existing approaches incur two avoidable overheads: (1) they employ fine-grained subblock-level discretization, which requires frequent control evaluation, and (2) they instantiate separate controls across layers, forcing multiple control features to share a single routing during communication, limiting adaptation flexibility. In this work, we introduce SURF (Similarity-Guided Unified Routing of Features), a unified state-based adaptation framework that integrates coarse-grained discretization with similarity-guided routing of shared control features. SURF composes consecutive residual subblocks into layer-wise transitions, reducing control evaluations without altering the pretrained transformations. It then groups layers with similar representations and applies sparse, token-dependent routing over a shared pool of rank-one control features, enabling feature reuse across depth while preserving input-specific adaptation. Experiments on 34 datasets and 10 pretrained models show that SURF substantially narrows the inference-efficiency gap with mergeable weight-based methods while matching or outperforming existing state-based approaches at comparable training cost. These results highlight discretization granularity and control sharing as two key design principles for efficient state-based adaptation.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.31994-rethinking-state-control-dynamics-for-unified.md"
+  },
+  {
+   "id": "2612.31614",
+   "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 10.75,
+   "published": "2026-12-18",
+   "authors": [
+    "Zhimei Chen",
+    "Mu Chen",
+    "Fakhri Karray"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.31614",
+   "pdf_url": "https://arxiv.org/pdf/2612.31614",
+   "html_url": "https://arxiv.org/html/2612.31614",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "NeurIPS 2026 AIMO Interpretability Challenge, Writeup Award Honorable Mention. 11 pages, 3 figures, 5 tables",
+   "abstract": "Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO Interpretability Challenge asks whether such fragility can be predicted for a given model and problem from a single pass over the problem. Top-leading solutions, including the organisers' baseline, read the hidden states of a model on the problem and train a probe, presuming that the probe captures how the evaluated model processes the problem. As our experiments reveal, a probe can solve the task without reading the model. Different models break on the same problems, so the label is largely a property of the problem, and most of what the probe learns comes from the problem itself, chiefly its length and related surface properties. This signal does not carry over to new problems, since the link between length and fragility depends on how each dataset was assembled and even reverses across the organisers' datasets. To solve this problem, we rethink the task: instead of building a more accurate probe, we ask what the label depends on, and present a problem-level audit that takes the problem, rather than the pair of a model and a problem, as the unit of analysis. The audit i) disentangles the label into a problem effect, a model effect and an accuracy floor, ii) tests the probe against surface features of the problem, such as its length and text, and iii) evaluates every predictor on unseen problems from the Codabench validation and three organiser datasets. It shows that the probe adds no reliable predictive value beyond simple problem features and scores at chance level on unseen problems, while the accuracy floor alone rules out a non-robust label for one in five to one in three labelled pairs. The audit also informs how robustness benchmarks should be labelled and white-box predictors validated; code, labels and features are released.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 4.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.31614-a-problem-level-view-of-perturbation-robustness.md"
+  },
+  {
+   "id": "2612.31557",
+   "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.95,
+   "published": "2026-12-18",
+   "authors": [
+    "Zhiyong Jin"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.31557",
+   "pdf_url": "https://arxiv.org/pdf/2612.31557",
+   "html_url": "https://arxiv.org/html/2612.31557",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use. Knowledge-preserving fine-tuning methods keep a single fine-tuning run from erasing pretrained knowledge by placing low-rank adapters in directions that pretraining-like data does not use. Safety-preserving methods keep fine-tuning from undoing alignment by steering updates away from directions that refusal behavior depends on. All three estimate a protected subspace from some reference data and then keep parameter-efficient updates out of it. This survey organizes these methods along five design axes: the data that defines what is protected, the space in which protection is expressed (activations, gradients, weights, or adapter parameters), how it is enforced (initialization, architecture, hard or soft projection, post-hoc correction), how the protected subspace evolves over time, and which parameters it covers. The unified view exposes a shared and under-reported cost. Every protected direction reduces plasticity, and because most methods only add directions, the cost grows with the length of the task sequence. We argue that evaluations should report the accuracy at which each task was learned alongside final accuracy and forgetting, separate data-free from data-storing methods, and include long task sequences. A case study with standard baselines on RoBERTa-base and 3, 4 and 15 tasks illustrates each point. We close with open problems: budgets for the protected subspace, the choice of reference data, task-agnostic inference, and guarantees beyond first order.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.31557-what-to-protect-and-how-a-unified-view-of.md"
+  },
+  {
+   "id": "2612.31631",
+   "title": "Understanding Learnable Structure in Robot Learning with Epiplexity",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.45,
+   "published": "2026-12-18",
+   "authors": [
+    "Noel Elias"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.31631",
+   "pdf_url": "https://arxiv.org/pdf/2612.31631",
+   "html_url": "https://arxiv.org/html/2612.31631",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "We often want to measure the amount of useful structural information a model can capture or extract from data. Current methods like Shannon information or Kolmogorov complexity assume that the observer or model looking at the data has infinite time and compute. Classical theory also suggests that information cannot be increased by deterministic algorithms, order does not matter, and a model cannot learn more structure or complexity than the source of the data itself. We study the recent paper \"From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence\", which introduces a new metric: epiplexity. Epiplexity measures the amount of useful structural information a limited observer or model can capture and use. In contrast, time-bounded entropy is the random noise in the data that cannot be captured. For example, if we have a pseudorandom number generator, there is no epiplexity and high entropy. Epiplexity can be measured as the area under the loss curve, where the final loss point is the data's entropy, i.e., its true irreducible noise. We are particularly interested in how this perspective relates to the fundamental hardness of learning, and in how computational constraints affect what can actually be learned from a dataset. We are also interested in how these ideas relate to learning from real-world robot data, which is noisy, expensive to collect, and highly structured. We therefore go through the paper's main theoretical ideas alongside related work on learning complexity and information theory, and then discuss their relevance to robot learning. Finally, we test one of these predictions on robot data: how finely to tokenize continuous robot actions. We find that epiplexity is low for both very coarse and very fine action bins and peaks in between, and that the peak moves to finer bins as the model gets bigger or trains for longer.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.31631-understanding-learnable-structure-in-robot.md"
+  },
+  {
+   "id": "2612.30171",
+   "title": "D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes",
+   "topic": "语音与音频",
+   "venue": "ICLR 2027",
+   "score": 6.75,
+   "published": "2026-12-18",
+   "authors": [
+    "Kaimin Mao",
+    "Haitian Zhang",
+    "Mohan Liu",
+    "Addison Lin Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.30171",
+   "pdf_url": "https://arxiv.org/pdf/2612.30171",
+   "html_url": "https://arxiv.org/html/2612.30171",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027",
+   "abstract": "Audio-Visual Navigation (AVN) empowers embodied agents to use target-specific acoustic cues to complement visual perception, enabling them to locate sound sources that are visually occluded or outside their immediate field of view. Previous AVN methods predominantly derive directional guidance by estimating the geometric source direction, the direct spatial vector from the agent to the target. However, this paradigm struggles in authentic indoor environments, where multi-source interference obscures target cues and reverberation causes the perceived acoustic Direction of Arrival (DOA) to diverge significantly from the direct source path. We propose D2AVN, a novel direction-decoupled framework that explicitly isolates target acoustic arrival evidence before translating it into actionable navigation guidance. D2AVN employs a target-conditioned DOA (TargetDOA) module that extracts target-specific arrival distributions directly from complex acoustic mixtures, utilizing paired target-only acoustic references that exclude competing sources while preserving environmental propagation. Our Depth-conditioned Reward-Aligned Egocentric Affordance Modeling (DREAM) module reshapes these arrival distributions into reward-aligned navigation direction preferences by incorporating local geometry and egomotion-aligned history. To facilitate robust policy learning in these complex spaces, we implement a training pipeline with effective online acoustic rendering and reinforcement learning. Extensive validation demonstrates that D2AVN achieves a 42.6% success rate with First-Order Ambisonics (FOA) and 26.4% with binaural audio. Notably, under matched binaural input, D2AVN outperforms the strongest evaluated baseline, MAGNet, by 54.4% in Success weighted by Path Length (SPL) and 98.3% in Success weighted by Number of Actions (SNA), demonstrating substantial gains in navigation efficiency.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 1.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.30171-d2avn-efficient-direction-decoupled-audio-visual.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.30546",
+   "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.30546"
+  },
+  {
+   "id": "2612.30490",
+   "title": "Testing the Platonic Representation Hypothesis with Life-Event Models",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.4,
+   "abs_url": "https://arxiv.org/abs/2612.30490"
+  },
+  {
+   "id": "2612.30332",
+   "title": "Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 9.25,
+   "abs_url": "https://arxiv.org/abs/2612.30332"
+  },
+  {
+   "id": "2612.31592",
+   "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.25,
+   "abs_url": "https://arxiv.org/abs/2612.31592"
+  },
+  {
+   "id": "2612.30536",
+   "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+   "topic": "理论、评测与数据",
+   "venue": "EMNLP 2025",
+   "score": 9.1,
+   "abs_url": "https://arxiv.org/abs/2612.30536"
+  },
+  {
+   "id": "2612.31934",
+   "title": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 9.05,
+   "abs_url": "https://arxiv.org/abs/2612.31934"
+  },
+  {
+   "id": "2612.30426",
+   "title": "The Illusion of Visual Erasure: An Empirical Security Analysis of Image, Document, and Container Redaction Failures, and a Formal Framework for Safe Redaction",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.0,
+   "abs_url": "https://arxiv.org/abs/2612.30426"
+  },
+  {
+   "id": "2612.31264",
+   "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 8.95,
+   "abs_url": "https://arxiv.org/abs/2612.31264"
+  }
+ ],
+ "digest_path": "digests/2026-12-22.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-22T11:53:59+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.31994",
+   "2612.31614",
+   "2612.31557",
+   "2612.31631",
+   "2612.30171"
+  ],
+  "at": "2026-12-22T11:53:59+08:00"
+ }
+}

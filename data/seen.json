@@ -1120,6 +1120,46 @@
     "语音与音频"
    ],
    "venue": "Interspeech 2026"
+  },
+  "2612.31994": {
+   "date": "2026-12-22",
+   "title": "Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.31614": {
+   "date": "2026-12-22",
+   "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.31557": {
+   "date": "2026-12-22",
+   "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": ""
+  },
+  "2612.31631": {
+   "date": "2026-12-22",
+   "title": "Understanding Learnable Structure in Robot Learning with Epiplexity",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.30171": {
+   "date": "2026-12-22",
+   "title": "D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICLR 2027"
   }
  },
  "titles": {
@@ -1262,7 +1302,12 @@
   "rtlstrategist task adaptive and revisable workflow strategies for multi agent rtl generation": "2612.28436",
   "a 2 jepa from continuation to consequences learning action dynamics in jepa world models": "2612.28528",
   "when do pathwise policy gradients beat reinforce smoothing and support in world models and simulators": "2612.28750",
-  "dialog deid role and privacy aware transcription for clinical interviews beyond wer": "2612.28286"
+  "dialog deid role and privacy aware transcription for clinical interviews beyond wer": "2612.28286",
+  "rethinking state control dynamics for unified and efficient transformer adaptation": "2612.31994",
+  "a problem level view of perturbation robustness prediction in reasoning models": "2612.31614",
+  "what to protect and how a unified view of subspace protection in parameter efficient adaptation of language models": "2612.31557",
+  "understanding learnable structure in robot learning with epiplexity": "2612.31631",
+  "d2avn efficient direction decoupled audio visual navigation in multi source and reverberant soundscapes": "2612.30171"
  },
- "updated_at": "2026-12-21T10:01:17+08:00"
+ "updated_at": "2026-12-22T11:53:59+08:00"
 }
