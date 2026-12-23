@@ -1160,6 +1160,46 @@
     "语音与音频"
    ],
    "venue": "ICLR 2027"
+  },
+  "2612.34382": {
+   "date": "2026-12-23",
+   "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.36355": {
+   "date": "2026-12-23",
+   "title": "KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.33806": {
+   "date": "2026-12-23",
+   "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.32906": {
+   "date": "2026-12-23",
+   "title": "PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2026"
+  },
+  "2612.36307": {
+   "date": "2026-12-23",
+   "title": "CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1307,7 +1347,12 @@
   "a problem level view of perturbation robustness prediction in reasoning models": "2612.31614",
   "what to protect and how a unified view of subspace protection in parameter efficient adaptation of language models": "2612.31557",
   "understanding learnable structure in robot learning with epiplexity": "2612.31631",
-  "d2avn efficient direction decoupled audio visual navigation in multi source and reverberant soundscapes": "2612.30171"
+  "d2avn efficient direction decoupled audio visual navigation in multi source and reverberant soundscapes": "2612.30171",
+  "the ruler and the judge benchmark conditional evaluation of llm as a judge": "2612.34382",
+  "ku gad rethinking semi supervised graph anomaly detection with known unlabeled discrimination": "2612.36355",
+  "back to the roots rethinking multilingual llms through foundational learner vocabulary": "2612.33806",
+  "peercot structured multi agent chain of thought collaboration for error localization in llm reasoning": "2612.32906",
+  "crows a multilingual speech corpus and a curation framework for adversarially incentivized crowdsourcing": "2612.36307"
  },
- "updated_at": "2026-12-22T11:53:59+08:00"
+ "updated_at": "2026-12-23T11:19:17+08:00"
 }

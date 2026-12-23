@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-23",
+ "status": "final",
+ "created_at": "2026-12-23T11:18:22+08:00",
+ "updated_at": "2026-12-23T11:19:17+08:00",
+ "window": {
+  "start": "2026-12-19",
+  "end": "2026-12-23"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-19",
+   "end": "2026-12-23"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1638,
+  "excluded_seen": 0,
+  "excluded_negative": 37,
+  "excluded_short": 0,
+  "pool": 1601
+ },
+ "topic_distribution": {
+  "大模型与推理": 626,
+  "多模态与视觉": 377,
+  "理论、评测与数据": 259,
+  "效率、系统与安全": 125,
+  "强化学习与智能体": 97,
+  "其他": 65,
+  "语音与音频": 52
+ },
+ "selected": [
+  {
+   "id": "2612.34382",
+   "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 14.75,
+   "published": "2026-12-21",
+   "authors": [
+    "Adrián Ghajari",
+    "Alejandro Benito-Santos",
+    "Víctor Fresno"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.34382",
+   "pdf_url": "https://arxiv.org/pdf/2612.34382",
+   "html_url": "https://arxiv.org/html/2612.34382",
+   "code_url": "https://github.com/adriangh-ai/TheRulerAndTheJudge",
+   "hf_url": "",
+   "comment": "46 pages. Accepted at NeurIPS 2026, Evaluations and Datasets Track. Code: https://github.com/adriangh-ai/TheRulerAndTheJudge",
+   "abstract": "LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with human averages while collapsing the rating scale, compressing meaningful margins, or confidently separating systems that humans do not distinguish. Furthermore, a correlation-based workflow always returns a leaderboard, even when the human benchmark cannot support one. We propose a benchmark-conditional measurement framework for LLM-judge validation. Stage 1 audits the human benchmark as a reference ruler using a many-facet ordered Rasch-style model, estimating rater/item fit, conditional precision, and supported pairwise resolution. Stage 2 calibrates each judge as a linked measurement instrument with judge-specific ordinal thresholds. Stage 3 evaluates out-of-sample system-level fidelity using normalized signed-margin fidelity, false-separation diagnostics, empirical transfer intervals, and distributional EMD. On SummEval, HiTZ-BASSE, and HANNA, the framework yields four outcomes: selection, warning, refusal, and abstention, depending on the ruler and judge pool. Calibrated predictions improve observable human-score distribution EMD in 111/135 judge--dimension cases, while the remaining failures are concentrated in the regions flagged by the ruler or judge-instrument audits. Together, these results instantiate benchmark-conditional LLM-judge validation as a protocol for deciding when judge-based claims are warranted, uncertain, or unsupported, addressing a central blind spot of correlation-based judge evaluation.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 8.05,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.34382-the-ruler-and-the-judge-benchmark-conditional.md"
+  },
+  {
+   "id": "2612.36355",
+   "title": "KU-GAD: Rethinking Semi-Supervised Graph Anomaly Detection with Known-Unlabeled Discrimination",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 14.1,
+   "published": "2026-12-22",
+   "authors": [
+    "Ziyao Lin",
+    "Gaichao Li",
+    "Jinsong Chen",
+    "Kun He"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.36355",
+   "pdf_url": "https://arxiv.org/pdf/2612.36355",
+   "html_url": "https://arxiv.org/html/2612.36355",
+   "code_url": "https://github.com/Sen-Yao/KU-GAD",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 19 pages, 3 figures. Project repository: https://github.com/Sen-Yao/KU-GAD",
+   "abstract": "Semi-supervised graph anomaly detection (GAD) typically has access to only a small set of verified normal nodes, while anomaly labels remain unavailable. Existing methods infer anomaly information indirectly through normality modeling or surrogate signals, leaving unclear whether the observed unlabeled population can provide direct supervision for anomaly ranking. In this work, we revisit this setting from a population perspective and show that, under a fixed representation and representative normal sampling, the optimal known-unlabeled discrimination score preserves the anomaly-to-normal likelihood-ratio ordering. Based on this insight, we propose KU-GAD, a theory-guided framework for estimating anomaly ranking scores from multi-scale graph representations. Since anomalies may arise from different structural contexts, KU-GAD constructs normal-calibrated multi-hop graph responses to capture anomaly evidence across propagation scales. A hop-sequence Transformer is then employed to adaptively aggregate these responses and produce anomaly scores optimized by the known-unlabeled objective. Extensive experiments on seven graph anomaly detection benchmarks demonstrate the effectiveness of KU-GAD, with further analyses validating the importance of graph context, calibration, and normal-reference quality.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.36355-ku-gad-rethinking-semi-supervised-graph-anomaly.md"
+  },
+  {
+   "id": "2612.33806",
+   "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 13.45,
+   "published": "2026-12-21",
+   "authors": [
+    "Mir Tafseer Nayeem",
+    "Davood Rafiei"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.33806",
+   "pdf_url": "https://arxiv.org/pdf/2612.33806",
+   "html_url": "https://arxiv.org/html/2612.33806",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "ICLR 2027",
+   "abstract": "Multilingual large language models increasingly serve users across languages, yet their tokenizers fragment the lexical core: the words learners encounter first and rely on most. We introduce a human-centered and pedagogically grounded perspective connecting LLM vocabulary to language learner vocabulary through LexCore, a 105-language foundational learner-vocabulary lexicon covering approximately 86.2% of the world's non-English-speaking population. Using LexCore, we study multilingual LLMs from diagnosis to intervention. Across 53 languages and 10 tokenizers, we show that tokenizers fragment most foundational learner vocabulary, with systematic disparities across resource levels, scripts, and language families. In bilingual retrieval, lexical grounding degrades as target words require more subword pieces, especially for lower-resource languages, motivating additive embedding composition. Building on these findings, we introduce LIFT, a learner-grounded, tokenizer-native vocabulary-injection method that selects fragmented learner words under a fairness-aware maximin budget and provides a worst-language relative-burden guarantee. LIFT improves fairness-sensitive tokenization, fragmentation, and adoption metrics on FLORES+ and FineWeb2. In a controlled Gemma-3 4B continued-pretraining study, sum-initialized LIFT-3K achieves the strongest observed quality--parity--efficiency tradeoff under a fixed 2B-token budget, while extending LIFT-5K to 3B tokens yields the highest downstream quality and parity scores across multilingual QA, bidirectional translation, and Information Parity. These results establish foundational learner vocabulary as both a compact diagnostic lens for multilingual tokenizer inequity and a practical basis for budget-controlled adaptation without retraining tokenizers or models from scratch.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.33806-back-to-the-roots-rethinking-multilingual-llms.md"
+  },
+  {
+   "id": "2612.32906",
+   "title": "PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2026",
+   "score": 13.1,
+   "published": "2026-12-20",
+   "authors": [
+    "Isha Chaturvedi",
+    "Rhys Llewellyn-Jones",
+    "Sage Rain Schaffer"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.32906",
+   "pdf_url": "https://arxiv.org/pdf/2612.32906",
+   "html_url": "https://arxiv.org/html/2612.32906",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Presented at the ICLR 2026 Workshop on Logical Reasoning of Large Language Models. OpenReview: https://openreview.net/forum?id=5CWHlk9rdn",
+   "abstract": "Large Language Model (LLM) agents exhibit emergent reasoning abilities through debate, critique, and self-reflection. However, most multi-agent systems only exchange final outputs between agents, which limits transparency and hinders the ability to diagnose and improve reasoning processes. PeerCoT introduces a structured and symmetric Chain-of-Thought (CoT) exchange protocol. In this system, peer agents transparently share reasoning traces, provide labeled critiques, and perform minimal-edit revisions before aggregation. This structure enables explicit measurement of process-level error-type identification, called Error Localization Success (ELS), within an agent's reasoning. We introduce and release AQUA-RAT-Corrupted and GSM8K-Corrupted, structured benchmarks synthetically designed to evaluate error localization and correction in multi-agent reasoning. PeerCoT achieves 64.1% accuracy in AQUA-RAT-Corrupted and 53.15% in GSM8K-Corrupted. PeerCoT maintains competitive accuracy and transparency compared to the baseline models while providing explicit error taxonomy, critique, and ELS. Beyond outcome-level performance, the structured critique protocol corrects 30.43% of initially incorrect solutions in merged outputs. By aligning cooperative critique with fine-grained reasoning supervision, PeerCoT introduces explicit error identification in collaborative reasoning.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.2,
+    "opinion": 6.1,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.32906-peercot-structured-multi-agent-chain-of-thought.md"
+  },
+  {
+   "id": "2612.36307",
+   "title": "CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 7.95,
+   "published": "2026-12-22",
+   "authors": [
+    "Yash Vyas"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.36307",
+   "pdf_url": "https://arxiv.org/pdf/2612.36307",
+   "html_url": "https://arxiv.org/html/2612.36307",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "7 pages, 2 figures, 4 tables, submitted to IEEE Spoken Language Technology (SLT), 2026",
+   "abstract": "CROWS (CRowdsourced Open World Speech) is a multilingual speech dataset encompassing 16 languages, accompanied by a curation framework designed to characterize how rewards-based prompt reading affects large-scale multilingual speech quality. The public release contains roughly 821k utterances (about 8k hours of audio) from approximately 46k distinct contributor profiles, curated from an initial pool of 5.47M utterances under contributor-granted usage rights. Rewards-driven crowdsourced data collection enables rapid acquisition of audio from long-tail speaker populations, diverse accents and dialects, varied recording devices, and broad prompt reading sets. However, it also introduces adversarial behaviors such as off-target content, inattentive readings, and high fidelity synthetic speech. We release an audit-friendly and curated dataset with empirical analyses showing how incentive structures have shaped the underlying data distribution. Our curation pipeline shows that language verification accounts for a loss of about 27% in usable yield before content alignment. We show that contributor-profile-level activity patterns predict human-perceived failures more effectively than utterance-level features alone. Each audio file in our dataset includes provenance metadata, preprocessing and quality scores, benchmark splits, and aggregate exclusion rates. We hope that, taken together, these resources position CROWS as a key benchmark for multilingual ASR, synthetic audio detection, provenance-aware learning, and for analyzing the impact of incentivized speech collection.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.36307-crows-a-multilingual-speech-corpus-and-a.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.33769",
+   "title": "HOP-CAT: Higher-Order Profile-Constrained Adaptive Testing for Efficient Multidomain LLM Evaluation",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 11.8,
+   "abs_url": "https://arxiv.org/abs/2612.33769"
+  },
+  {
+   "id": "2612.34791",
+   "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.8,
+   "abs_url": "https://arxiv.org/abs/2612.34791"
+  },
+  {
+   "id": "2612.34588",
+   "title": "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 11.45,
+   "abs_url": "https://arxiv.org/abs/2612.34588"
+  },
+  {
+   "id": "2612.35621",
+   "title": "W$^4$Mem: Relevance, Reliability, and Timing for Long-Horizon Video World Memory",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 11.45,
+   "abs_url": "https://arxiv.org/abs/2612.35621"
+  },
+  {
+   "id": "2612.36359",
+   "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 11.05,
+   "abs_url": "https://arxiv.org/abs/2612.36359"
+  },
+  {
+   "id": "2612.36183",
+   "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.36183"
+  },
+  {
+   "id": "2612.35415",
+   "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 10.9,
+   "abs_url": "https://arxiv.org/abs/2612.35415"
+  },
+  {
+   "id": "2612.36512",
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.36512"
+  }
+ ],
+ "digest_path": "digests/2026-12-23.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-23T11:19:17+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.34382",
+   "2612.36355",
+   "2612.33806",
+   "2612.32906",
+   "2612.36307"
+  ],
+  "at": "2026-12-23T11:19:17+08:00"
+ }
+}
