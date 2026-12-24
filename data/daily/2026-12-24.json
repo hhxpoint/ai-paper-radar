@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-24",
+ "status": "final",
+ "created_at": "2026-12-24T11:13:31+08:00",
+ "updated_at": "2026-12-24T11:14:25+08:00",
+ "window": {
+  "start": "2026-12-20",
+  "end": "2026-12-24"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-20",
+   "end": "2026-12-24"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1620,
+  "excluded_seen": 3,
+  "excluded_negative": 38,
+  "excluded_short": 0,
+  "pool": 1579
+ },
+ "topic_distribution": {
+  "大模型与推理": 631,
+  "多模态与视觉": 348,
+  "理论、评测与数据": 265,
+  "效率、系统与安全": 130,
+  "强化学习与智能体": 93,
+  "语音与音频": 58,
+  "其他": 54
+ },
+ "selected": [
+  {
+   "id": "2612.37547",
+   "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 13.35,
+   "published": "2026-12-22",
+   "authors": [
+    "Dao Sy Duy Minh",
+    "Tran Chi Nguyen",
+    "Trung-Kiet Huynh",
+    "Phu-Hoa Pham",
+    "Phu Quy Nguyen Lam",
+    "Long Tran-Thanh"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.37547",
+   "pdf_url": "https://arxiv.org/pdf/2612.37547",
+   "html_url": "https://arxiv.org/html/2612.37547",
+   "code_url": "https://github.com/technoob05/WBPrior",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 39 pages. Code: https://github.com/technoob05/WBPrior",
+   "abstract": "Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality alter the pixels but not the identity of the target. Such changes wash out texture and colour, while the layout of recurring local parts often survives. Part-based methods already find these parts, but they usually summarise each part with a single mean vector, the slot mean. We argue that this is insufficient: after this averaging step only the part mean is retained, which is not enough for accurate retrieval. To address this issue, we propose WBPrior, a lightweight plug-and-play part representation that brings a layout prior into retrieval. Each patch predicts a mean vector and a positive variance, which together define a diagonal Gaussian; the square root of the variance is a learned scale vector. Each part then becomes the 2-Wasserstein barycenter of the Gaussians assigned to it: the single Gaussian closest on average to all of them in optimal-transport distance. For diagonal Gaussians this barycenter has an exact closed form, so every part carries a mean vector and a learned scale vector with negligible additional aggregation cost. In a controlled study that changes only this step, the slot mean breaks down on corrupted images and performs worse than the global image descriptor used alone. The barycenter repairs this failure, and it helps most where appearance is most degraded. The same head makes each of seven published cross-view retrievers more robust. It is also competitive with specialised systems on drone geo-localisation, sketch retrieval and aerial-ground person re-identification. Robust retrieval depends not only on how parts are found, but also on how each part is represented.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.37547-wasserstein-barycenter-parts-for-robust-visual.md"
+  },
+  {
+   "id": "2612.37178",
+   "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
+   "topic": "效率、系统与安全",
+   "venue": "ICLR 2027",
+   "score": 13.0,
+   "published": "2026-12-22",
+   "authors": [
+    "Efstratios Zaradoukas",
+    "Yuxiao Li",
+    "Davide Gabrielli",
+    "Gjergji Kasneci"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.37178",
+   "pdf_url": "https://arxiv.org/pdf/2612.37178",
+   "html_url": "https://arxiv.org/html/2612.37178",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to ICLR 2027",
+   "abstract": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leaving the rest of the distribution untouched. Existing unlearning methods, however, typically rely on off-policy objectives that push the model toward an idealized unlearning target, leading to utility collapse. Since KL divergence is itself the $α\\to 1$ limit of the Rényi divergence family and minimizing any positive-order Rényi divergence only attracts a model toward a target distribution, we introduce MARU (Mode-Avoiding Rényi Unlearning), a method that uses the negative-order Rényi divergence as a natural mode-avoiding objective for unlearning. Unlike most existing methods, which regularize against a retain set, MARU is defined on the forget set alone and requires no retain data. Extensive experiments on the TOFU benchmark show that MARU leads in forgetting on the hardest forget split (10\\%) at 1B scale, while delivering substantially better resistance to membership inference attacks than comparable distillation-based methods, though these gains transfer less cleanly on MUSE. These results suggest that reframing unlearning through divergence geometry, rather than heuristic gradient objectives, offers a principled and effective path toward safe, controllable and utility-preserving unlearning in LLMs.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.37178-mode-avoiding-unlearning-via-negative-order-r.md"
+  },
+  {
+   "id": "2612.38192",
+   "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+   "topic": "多模态与视觉",
+   "venue": "NeurIPS 2026",
+   "score": 12.45,
+   "published": "2026-12-23",
+   "authors": [
+    "Yuanmin Tang",
+    "Lin Li",
+    "Yang Du",
+    "Yuan Gao",
+    "Massimiliano Mancini",
+    "Jun Song",
+    "Gaopeng Gou",
+    "Gang Xiong",
+    "Meikang Qiu",
+    "Cheng Yu",
+    "Bo Zheng"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.38192",
+   "pdf_url": "https://arxiv.org/pdf/2612.38192",
+   "html_url": "https://arxiv.org/html/2612.38192",
+   "code_url": "https://github.com/Pter61/skillcir",
+   "hf_url": "",
+   "comment": "Accepted to NeurIPS 2026. OpenReview: https://openreview.net/forum?id=mabFRBx8a2",
+   "abstract": "Composed Image Retrieval (CIR) aims to retrieve a target image given a reference image and a textual modification. Existing training-free methods prompt a frozen multimodal large language model (MLLM) to infer the edit intent and rewrite the composed query into a target caption or an edited image. However, collapsing heterogeneous edit constraints into a global retrieval representation leaves limited means to execute each constraint during ranking. We argue that the bottleneck of training-free CIR lies not only in intent understanding, but also in intent execution. To address this intent execution gap, we propose SkillCIR, a training-free framework that routes each inferred constraint to a specialized retrieval skill. Specifically, the frozen MLLM predicts a structured constraint plan that activates a query-specific subset of typed skills; each skill scores gallery candidates along one evidence channel, and the resulting scores are combined with explicit signs and checked by local verification. Across three benchmarks and three CLIP backbones, SkillCIR improves the primary metrics by 2.8 to 7.9 points over the prior training-free state of the art, without any parameter updates. Code is available at https://github.com/Pter61/skillcir.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 6.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.38192-skillcir-intent-guided-skill-composition-for.md"
+  },
+  {
+   "id": "2612.36720",
+   "title": "Rethinking Directional Constraints in Continual Learning through Spectral Capacity",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 12.4,
+   "published": "2026-12-21",
+   "authors": [
+    "Longhua Li",
+    "Jiaze Xu",
+    "Junhao Lv",
+    "Wenxuan Zhu",
+    "Lei Qi",
+    "Xin Geng"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.36720",
+   "pdf_url": "https://arxiv.org/pdf/2612.36720",
+   "html_url": "https://arxiv.org/html/2612.36720",
+   "code_url": "https://github.com/kiddo127/SPAR",
+   "hf_url": "",
+   "comment": "Accepted by ICLR 2027",
+   "abstract": "Subspace-based continual learning methods constrain update directions in seemingly contradictory ways: some isolate task updates in orthogonal subspaces to reduce interference, whereas others encourage subspace sharing to promote transfer. Despite these opposing designs, both families exhibit similar update-spectrum patterns that differ markedly from unconstrained fine-tuning. To isolate this spectral effect, we replace each method's directional constraint with a training-time constraint that matches the spectrum recorded from its updates while leaving update directions unconstrained. This spectrum-only intervention matches or even surpasses the original direction-constrained methods. We further find that precise matching of the full spectrum is unnecessary: controlling only update spectral capacity, measured by spectral energy and effective rank, through simple schedules of training factors such as LoRA rank already substantially improves continual learning. Building on this insight, we propose SPAR (Spectral Probing for Adaptive Rank), which uses a few probing updates to estimate each task's demand for update spectral capacity and allocates its LoRA rank accordingly. Across diverse benchmarks, this simple scheduler achieves competitive or superior performance without elaborate directional constraints or auxiliary mechanisms. The code is available at https://github.com/kiddo127/SPAR.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.36720-rethinking-directional-constraints-in-continual.md"
+  },
+  {
+   "id": "2612.36905",
+   "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+   "topic": "语音与音频",
+   "venue": "ICLR 2027",
+   "score": 9.2,
+   "published": "2026-12-22",
+   "authors": [
+    "Joonki Min",
+    "Hyungwook Choi",
+    "Jinbae Im",
+    "Joonseok Lee"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.36905",
+   "pdf_url": "https://arxiv.org/pdf/2612.36905",
+   "html_url": "https://arxiv.org/html/2612.36905",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to ICLR 2027",
+   "abstract": "Any-to-any models are expected to follow user instructions and respond in multiple modalities. In this setting, instruction following is not limited to satisfying content or format constraints, but also requires understanding how the instruction is conveyed. To extensively assess this capability of any-to-any systems, we introduce a novel benchmark, OMNI-INSTRUCT, which evaluates instruction following in any-to-any models with various context, instruction and output modalities across text, image, and audio. Using our proposed framework, we extensively evaluate recent any-to-any models, decoupling the output-modality routing from instruction compliance. From our study, we discover that 1) routing failure is the dominant factor for most apparent performance drops, 2) even when correctly routed, models show distinct compliance failure patterns, and 3) models remain vulnerable to omnimodal instructions, struggling to understand and follow requests conveyed through images or speech.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 2.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.36905-evaluating-any-to-any-instruction-following-with.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.34791",
+   "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.3,
+   "abs_url": "https://arxiv.org/abs/2612.34791"
+  },
+  {
+   "id": "2612.36359",
+   "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 11.05,
+   "abs_url": "https://arxiv.org/abs/2612.36359"
+  },
+  {
+   "id": "2612.34588",
+   "title": "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.34588"
+  },
+  {
+   "id": "2612.35621",
+   "title": "W$^4$Mem: Relevance, Reliability, and Timing for Long-Horizon Video World Memory",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.35621"
+  },
+  {
+   "id": "2612.36183",
+   "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.95,
+   "abs_url": "https://arxiv.org/abs/2612.36183"
+  },
+  {
+   "id": "2612.31265",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.65,
+   "abs_url": "https://arxiv.org/abs/2612.31265"
+  },
+  {
+   "id": "2612.35415",
+   "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 10.4,
+   "abs_url": "https://arxiv.org/abs/2612.35415"
+  },
+  {
+   "id": "2612.36512",
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.36512"
+  }
+ ],
+ "digest_path": "digests/2026-12-24.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-24T11:14:25+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.37547",
+   "2612.37178",
+   "2612.38192",
+   "2612.36720",
+   "2612.36905"
+  ],
+  "at": "2026-12-24T11:14:25+08:00"
+ }
+}

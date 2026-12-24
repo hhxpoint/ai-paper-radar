@@ -1200,6 +1200,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.37547": {
+   "date": "2026-12-24",
+   "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.37178": {
+   "date": "2026-12-24",
+   "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.38192": {
+   "date": "2026-12-24",
+   "title": "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.36720": {
+   "date": "2026-12-24",
+   "title": "Rethinking Directional Constraints in Continual Learning through Spectral Capacity",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.36905": {
+   "date": "2026-12-24",
+   "title": "Evaluating Any-to-Any Instruction Following with Omni-modal Instruction",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICLR 2027"
   }
  },
  "titles": {
@@ -1352,7 +1392,12 @@
   "ku gad rethinking semi supervised graph anomaly detection with known unlabeled discrimination": "2612.36355",
   "back to the roots rethinking multilingual llms through foundational learner vocabulary": "2612.33806",
   "peercot structured multi agent chain of thought collaboration for error localization in llm reasoning": "2612.32906",
-  "crows a multilingual speech corpus and a curation framework for adversarially incentivized crowdsourcing": "2612.36307"
+  "crows a multilingual speech corpus and a curation framework for adversarially incentivized crowdsourcing": "2612.36307",
+  "wasserstein barycenter parts for robust visual retrieval": "2612.37547",
+  "mode avoiding unlearning via negative order r nyi divergence": "2612.37178",
+  "skillcir intent guided skill composition for training free composed image retrieval": "2612.38192",
+  "rethinking directional constraints in continual learning through spectral capacity": "2612.36720",
+  "evaluating any to any instruction following with omni modal instruction": "2612.36905"
  },
- "updated_at": "2026-12-23T11:19:17+08:00"
+ "updated_at": "2026-12-24T11:14:25+08:00"
 }
