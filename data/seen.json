@@ -1240,6 +1240,46 @@
     "语音与音频"
    ],
    "venue": "ICLR 2027"
+  },
+  "2612.31265": {
+   "date": "2026-12-25",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.38306": {
+   "date": "2026-12-25",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.35523": {
+   "date": "2026-12-25",
+   "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.40265": {
+   "date": "2026-12-25",
+   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.38500": {
+   "date": "2026-12-25",
+   "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1397,7 +1437,12 @@
   "mode avoiding unlearning via negative order r nyi divergence": "2612.37178",
   "skillcir intent guided skill composition for training free composed image retrieval": "2612.38192",
   "rethinking directional constraints in continual learning through spectral capacity": "2612.36720",
-  "evaluating any to any instruction following with omni modal instruction": "2612.36905"
+  "evaluating any to any instruction following with omni modal instruction": "2612.36905",
+  "decentralized agent swarms how do agents communicate and coordinate": "2612.31265",
+  "worldrua zero shot robot use agents with a built in world model": "2612.38306",
+  "states before pixels large scale text to video generation in representation space": "2612.35523",
+  "generalized relativistic bregman nesterov dynamics for optimization and quantum implementation": "2612.40265",
+  "imagining text only training for streaming omni modal interaction": "2612.38500"
  },
- "updated_at": "2026-12-24T11:14:25+08:00"
+ "updated_at": "2026-12-25T11:04:31+08:00"
 }

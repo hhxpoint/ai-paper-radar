@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-25",
+ "status": "final",
+ "created_at": "2026-12-25T11:03:42+08:00",
+ "updated_at": "2026-12-25T11:04:31+08:00",
+ "window": {
+  "start": "2026-12-21",
+  "end": "2026-12-25"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-21",
+   "end": "2026-12-25"
+  },
+  "arxiv": {
+   "requests": 1,
+   "entries": 100,
+   "errors": [
+    "GET https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.CV+OR+cat%3Acs.RO+OR+cat%3Acs.MA+OR+cat%3Acs.NE+OR+cat%3Aeess.AS+OR+cat%3Acs.SD%29+AND+submittedDate%3A%5B202612210000+TO+202612252359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrde"
+   ]
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 200,
+  "excluded_seen": 0,
+  "excluded_negative": 32,
+  "excluded_short": 0,
+  "pool": 168
+ },
+ "topic_distribution": {
+  "大模型与推理": 66,
+  "理论、评测与数据": 33,
+  "多模态与视觉": 25,
+  "效率、系统与安全": 24,
+  "强化学习与智能体": 12,
+  "其他": 5,
+  "语音与音频": 3
+ },
+ "selected": [
+  {
+   "id": "2612.31265",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.65,
+   "published": "2026-12-18",
+   "authors": [
+    "Haizhou Shi",
+    "Srijan Bansal",
+    "Zeyu Liu",
+    "Shrey Pandit",
+    "Yiran Zhao",
+    "Yang Li",
+    "Jiayu Wang",
+    "Shafiq Joty",
+    "Semih Yavuz"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.31265",
+   "pdf_url": "https://arxiv.org/pdf/2612.31265",
+   "html_url": "https://arxiv.org/html/2612.31265",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.31265",
+   "comment": "",
+   "abstract": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. We find that increased parallel activity does not necessarily translate into cumulative progress. Agents concurrently verify peers' work in fewer than 9% of tasks and produce competing file versions in up to 77%, yet build on the winning version in at most 21% of cases. Swarm gains depend on task headroom beyond a single worker: eight workers improve Qwen3.8-27B by 32% on NL2RepoBench, compared with 19% for GLM-5.3-Flash, suggesting stronger workers leave less for peers. Transferring communication guidance from stronger models improves a weaker swarm's reward by about 27 pp, but offers limited and inconsistent benefits for stronger swarms. Surprisingly, swarm organization often matters more than communication richness: restricting frontier swarms to pull-request communication reduces average scores by less than 3%, whereas sharing a workspace can improve scores by up to 2x. Moreover, explicit ownership and stopping rules reduce token consumption by >33% while preserving performance. Together, these findings suggest that effective swarm scaling requires not merely more agents or richer communication, but organizational mechanisms that turn parallel effort into lasting, cumulative contributions.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 6.1,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.31265-decentralized-agent-swarms-how-do-agents.md"
+  },
+  {
+   "id": "2612.38306",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.45,
+   "published": "2026-12-23",
+   "authors": [
+    "Guangyang Wu",
+    "Zhibin Qin",
+    "Wenting Luan",
+    "Xiufeng Song",
+    "Wenzhen Li",
+    "Xinchao Wang",
+    "Yongbin Zheng",
+    "Xiaohong Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.38306",
+   "pdf_url": "https://arxiv.org/pdf/2612.38306",
+   "html_url": "https://arxiv.org/html/2612.38306",
+   "code_url": "https://github.com/WURO-AI/WorldRUA",
+   "hf_url": "https://huggingface.co/papers/2612.38306",
+   "comment": "",
+   "abstract": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 5.0,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.38306-worldrua-zero-shot-robot-use-agents-with-a-built.md"
+  },
+  {
+   "id": "2612.35523",
+   "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 7.6,
+   "published": "2026-12-21",
+   "authors": [
+    "Tianxing Wu",
+    "Yuanzheng Ci",
+    "Kaixin Ding",
+    "Xin Tao",
+    "Pengfei Wan",
+    "Ziwei Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.35523",
+   "pdf_url": "https://arxiv.org/pdf/2612.35523",
+   "html_url": "https://arxiv.org/html/2612.35523",
+   "code_url": "https://github.com/KlingAIResearch/WorldFlow",
+   "hf_url": "https://huggingface.co/papers/2612.35523",
+   "comment": "",
+   "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with v-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.2,
+    "opinion": 1.7,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.35523-states-before-pixels-large-scale-text-to-video.md"
+  },
+  {
+   "id": "2612.40265",
+   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 7.3,
+   "published": "2026-12-24",
+   "authors": [
+    "Jason Lee Dever",
+    "François Fillion-Gourdeau",
+    "Emmanuel Lorin",
+    "Steve Maclean",
+    "Xu Yang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40265",
+   "pdf_url": "https://arxiv.org/pdf/2612.40265",
+   "html_url": "https://arxiv.org/html/2612.40265",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal scalings. We then propose an extension based on the $n$-dimensional time-dependent Dirac equation whose positive-energy semiclassical branch reproduces the relativistic Bregman flow, with Nesterov dynamics as a particular case. By analyzing the semiclassical and nonrelativistic limits of the negative-energy branch, we argue that relativistic quantum effects introduce Klein tunneling, an additional mechanism for exploring nonconvex objective landscapes, and enable the identification of both minima and maxima. The resulting quantum evolution is unitary, allowing for efficient quantum implementations based on the quantum lattice Boltzmann or Fourier spectral methods. We analyze the computational complexity of these approaches and present preliminary numerical experiments illustrating the proposed framework.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40265-generalized-relativistic-bregman-nesterov.md"
+  },
+  {
+   "id": "2612.38500",
+   "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 5.45,
+   "published": "2026-12-23",
+   "authors": [
+    "Haolin He",
+    "Zheqi Dai",
+    "Yuan Feng",
+    "Kexin Huang",
+    "Yudi Shi",
+    "Qi Chen",
+    "Dongchao Yang",
+    "Ziyue Jiang",
+    "Qize Yang",
+    "Hangrui Hu",
+    "Yunfei Chu",
+    "Qiuqiang Kong"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.38500",
+   "pdf_url": "https://arxiv.org/pdf/2612.38500",
+   "html_url": "https://arxiv.org/html/2612.38500",
+   "code_url": "https://github.com/HarlandZZC/Imagining",
+   "hf_url": "https://huggingface.co/papers/2612.38500",
+   "comment": "",
+   "abstract": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 0.5,
+    "hf": 2.5,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.38500-imagining-text-only-training-for-streaming-omni.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.39625",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.55,
+   "abs_url": "https://arxiv.org/abs/2612.39625"
+  },
+  {
+   "id": "2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.8,
+   "abs_url": "https://arxiv.org/abs/2612.39766"
+  },
+  {
+   "id": "2612.35410",
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.35,
+   "abs_url": "https://arxiv.org/abs/2612.35410"
+  },
+  {
+   "id": "2612.38570",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.287,
+   "abs_url": "https://arxiv.org/abs/2612.38570"
+  },
+  {
+   "id": "2612.31345",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2612.31345"
+  },
+  {
+   "id": "2612.40017",
+   "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.55,
+   "abs_url": "https://arxiv.org/abs/2612.40017"
+  },
+  {
+   "id": "2612.35593",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.4,
+   "abs_url": "https://arxiv.org/abs/2612.35593"
+  },
+  {
+   "id": "2612.34004",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 7.3,
+   "abs_url": "https://arxiv.org/abs/2612.34004"
+  }
+ ],
+ "digest_path": "digests/2026-12-25.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-25T11:04:31+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.31265",
+   "2612.38306",
+   "2612.35523",
+   "2612.40265",
+   "2612.38500"
+  ],
+  "at": "2026-12-25T11:04:31+08:00"
+ }
+}
