@@ -1280,6 +1280,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.41283": {
+   "date": "2026-12-26",
+   "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.38570": {
+   "date": "2026-12-26",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.40776": {
+   "date": "2026-12-26",
+   "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.41084": {
+   "date": "2026-12-26",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.37347": {
+   "date": "2026-12-26",
+   "title": "Cross-corpus prediction collapse in speech emotion recognition: a class-average shift, and what it implies for normalisation",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "Interspeech 2027"
   }
  },
  "titles": {
@@ -1442,7 +1482,12 @@
   "worldrua zero shot robot use agents with a built in world model": "2612.38306",
   "states before pixels large scale text to video generation in representation space": "2612.35523",
   "generalized relativistic bregman nesterov dynamics for optimization and quantum implementation": "2612.40265",
-  "imagining text only training for streaming omni modal interaction": "2612.38500"
+  "imagining text only training for streaming omni modal interaction": "2612.38500",
+  "hylin modality aware hybrid attention for efficient long context vision language models": "2612.41283",
+  "memory as program should agents run their experience instead of rereading it": "2612.38570",
+  "the ontology bound measuring what evaluations of enterprise llm agents can detect": "2612.40776",
+  "world2code rethinking the role of video diffusion in code world models": "2612.41084",
+  "cross corpus prediction collapse in speech emotion recognition a class average shift and what it implies for normalisation": "2612.37347"
  },
- "updated_at": "2026-12-25T11:04:31+08:00"
+ "updated_at": "2026-12-26T10:58:02+08:00"
 }

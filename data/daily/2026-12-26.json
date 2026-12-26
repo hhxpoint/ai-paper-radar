@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-26",
+ "status": "final",
+ "created_at": "2026-12-26T10:57:07+08:00",
+ "updated_at": "2026-12-26T10:58:02+08:00",
+ "window": {
+  "start": "2026-12-22",
+  "end": "2026-12-26"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-22",
+   "end": "2026-12-26"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1614,
+  "excluded_seen": 6,
+  "excluded_negative": 43,
+  "excluded_short": 1,
+  "pool": 1564
+ },
+ "topic_distribution": {
+  "大模型与推理": 625,
+  "多模态与视觉": 318,
+  "理论、评测与数据": 268,
+  "效率、系统与安全": 133,
+  "强化学习与智能体": 91,
+  "其他": 68,
+  "语音与音频": 61
+ },
+ "selected": [
+  {
+   "id": "2612.41283",
+   "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 12.8,
+   "published": "2026-12-24",
+   "authors": [
+    "Xuerui Qiu",
+    "FangZhi Zhong",
+    "Shaowei Gu",
+    "Jianing Liu",
+    "JiaKui Hu",
+    "Jiabo Tong",
+    "Anjie Hu",
+    "Yitong Duan",
+    "Bo XU",
+    "Guoqi Li"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41283",
+   "pdf_url": "https://arxiv.org/pdf/2612.41283",
+   "html_url": "https://arxiv.org/html/2612.41283",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 28 pages, 9 figures",
+   "abstract": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue that efficient attention must combine global context compression with exact token-level retrieval. Our analysis reveals substantial heterogeneity across modalities, heads, and depth: visual rows are often diffuse and compressible, whereas text rows motivate exact token-level retrieval, and heterogeneous cross-modal mass makes universal replacement unsafe. We therefore propose HyLin, a Hybrid Linear architecture centered on a modality-routed hybrid attention module, HLWA. In replaceable VLM layers, HLWA routes visual queries through a constant-state global Linear Attention stream and applies causal softmax attention over the full text prefix, and then restores multimodal row order. Theory-guided calibration and downstream sensitivity identify high-risk layers, with 25% retained as full attention. A four-stage curriculum performs operator alignment, layer selection, vision-language distillation, and supervised fine-tuning. For video DiTs, we instantiate the principle of combining global compression with exact retrieval with a distinct bidirectional operator. HyLin-7B closely tracks its full-attention teacher on numerous benchmarks while delivering $2.1\\times$ prefill and $3.6\\times$ decode speedup together with $3.4\\times$ memory reduction at 64K tokens; the video-DiT variant accelerates HunyuanVideo-13B by $1.94\\times$ with competitive VBench quality.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.5,
+    "opinion": 6.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41283-hylin-modality-aware-hybrid-attention-for.md"
+  },
+  {
+   "id": "2612.38570",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 11.787,
+   "published": "2026-12-23",
+   "authors": [
+    "Tianyi Tang",
+    "Yuyang Li",
+    "Jie-Jing Shao",
+    "Haiyan Yin"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.38570",
+   "pdf_url": "https://arxiv.org/pdf/2612.38570",
+   "html_url": "https://arxiv.org/html/2612.38570",
+   "code_url": "https://github.com/MemoryAsProgram/MemAP-code",
+   "hf_url": "https://huggingface.co/papers/2612.38570",
+   "comment": "Published as a conference paper at ICLR 2027",
+   "abstract": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 2.4,
+    "hf": 2.437,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.38570-memory-as-program-should-agents-run-their.md"
+  },
+  {
+   "id": "2612.40776",
+   "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 11.1,
+   "published": "2026-12-22",
+   "authors": [
+    "Rinaldo Festa",
+    "Giovanni Cugliari"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40776",
+   "pdf_url": "https://arxiv.org/pdf/2612.40776",
+   "html_url": "https://arxiv.org/html/2612.40776",
+   "code_url": "https://github.com/rinaldofesta/evalogy",
+   "hf_url": "",
+   "comment": "16 pages, 8 figures, 8 tables. Submitted to IEEE Transactions on Software Engineering. Code and data: https://github.com/rinaldofesta/evalogy",
+   "abstract": "Benchmarks for language-model agents on enterprise data are hand-written, saturate quickly, and do not state which errors they can detect. We argue that this capability is fixed by the ontology an evaluation is built from, and formulate the ontology bound: an evaluation detects only the agent errors its ontology can describe. Evalogy, an open instrument, derives test suites by fixed rules from a typed ontology of structure, behaviour and governance, generates a synthetic organisation with field-level lineage, and grades agents deterministically, with a cause for every failure. Because the suite of a reduced, outdated or agent-built ontology is a restriction of the reference suite, lost detections are measured on one stored run against random-removal controls, as in mutation analysis. On a hand-written predecessor suite, 8 of 17 model arms reach 100% strict pass^3 and no pair among the top nine differs significantly. On a 299-probe derived suite, seven fixed strategies fail only in the families governed by the elements they ignore, and 23 of 36 class ablations lose significantly more detections than chance, each one removing probes governed by a rule the strategy ignores. In a preregistered panel of five models, giving the ontology to the agent produced no relevant benefit; an exploratory re-scoring after a scorer defect suggests gains of 11 to 16 points for three models.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 8.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40776-the-ontology-bound-measuring-what-evaluations-of.md"
+  },
+  {
+   "id": "2612.41084",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.489,
+   "published": "2026-12-24",
+   "authors": [
+    "Xuechen Wang",
+    "Yangguang Zhang",
+    "Yanming Yang",
+    "Bingshan Hu",
+    "Wenguan Wang",
+    "Weiwei Xu",
+    "Chi Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41084",
+   "pdf_url": "https://arxiv.org/pdf/2612.41084",
+   "html_url": "https://arxiv.org/html/2612.41084",
+   "code_url": "",
+   "hf_url": "https://huggingface.co/papers/2612.41084",
+   "comment": "15 pages, 7 figures. Project page: https://kevinwang363.github.io/World2Code/",
+   "abstract": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.0,
+    "opinion": 6.2,
+    "hf": 0.989,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41084-world2code-rethinking-the-role-of-video.md"
+  },
+  {
+   "id": "2612.37347",
+   "title": "Cross-corpus prediction collapse in speech emotion recognition: a class-average shift, and what it implies for normalisation",
+   "topic": "语音与音频",
+   "venue": "Interspeech 2027",
+   "score": 8.45,
+   "published": "2026-12-22",
+   "authors": [
+    "Jie Dong",
+    "Mahdi Zareei"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.37347",
+   "pdf_url": "https://arxiv.org/pdf/2612.37347",
+   "html_url": "https://arxiv.org/html/2612.37347",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "6 pages, 1 figure, 3 tables. Planned for submission to INTERSPEECH 2027",
+   "abstract": "Cross-corpus transfer is central to speech emotion recognition: models trained on a few corpora must handle speech from other recording conditions, speakers and languages. A common failure is that models assign most utterances to one class; we call this collapse. Two accounts exist: either the class priors changed, which label-shift correction addresses, or the feature statistics shifted, which normalisation addresses. We split the target-source feature-mean difference exactly into a class-proportion part and a class-average shift. On 306 source-target pairs from 18 corpora in 8 languages and 22 model configurations, collapse is carried by the class-average shift, not by the class proportions. Correcting the priors does not remove it, while subtracting the mean of unlabelled utterances raises UAR in every configuration and nearly removes collapse with linear heads (+0.054 to +0.097 UAR). Added to source data, the mean shift alone recreates most collapses with linear heads.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 2.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.37347-cross-corpus-prediction-collapse-in-speech.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.39056",
+   "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.0,
+   "abs_url": "https://arxiv.org/abs/2612.39056"
+  },
+  {
+   "id": "2612.39266",
+   "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.85,
+   "abs_url": "https://arxiv.org/abs/2612.39266"
+  },
+  {
+   "id": "2612.41229",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.798,
+   "abs_url": "https://arxiv.org/abs/2612.41229"
+  },
+  {
+   "id": "2612.37647",
+   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.5,
+   "abs_url": "https://arxiv.org/abs/2612.37647"
+  },
+  {
+   "id": "2612.38895",
+   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.38895"
+  },
+  {
+   "id": "2612.37570",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.4,
+   "abs_url": "https://arxiv.org/abs/2612.37570"
+  },
+  {
+   "id": "2612.41036",
+   "title": "Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 9.4,
+   "abs_url": "https://arxiv.org/abs/2612.41036"
+  },
+  {
+   "id": "2612.40137",
+   "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.25,
+   "abs_url": "https://arxiv.org/abs/2612.40137"
+  }
+ ],
+ "digest_path": "digests/2026-12-26.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-26T10:58:02+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.41283",
+   "2612.38570",
+   "2612.40776",
+   "2612.41084",
+   "2612.37347"
+  ],
+  "at": "2026-12-26T10:58:01+08:00"
+ }
+}
