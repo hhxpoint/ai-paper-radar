@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-27",
+ "status": "final",
+ "created_at": "2026-12-27T10:32:09+08:00",
+ "updated_at": "2026-12-27T10:33:04+08:00",
+ "window": {
+  "start": "2026-12-23",
+  "end": "2026-12-27"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-23",
+   "end": "2026-12-27"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1184,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1209,
+  "excluded_seen": 6,
+  "excluded_negative": 43,
+  "excluded_short": 1,
+  "pool": 1159
+ },
+ "topic_distribution": {
+  "大模型与推理": 451,
+  "多模态与视觉": 229,
+  "理论、评测与数据": 210,
+  "效率、系统与安全": 102,
+  "强化学习与智能体": 74,
+  "其他": 50,
+  "语音与音频": 43
+ },
+ "selected": [
+  {
+   "id": "2612.39056",
+   "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 10.0,
+   "published": "2026-12-23",
+   "authors": [
+    "Alec Harris",
+    "Leo Richter",
+    "Elliott Thornley"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.39056",
+   "pdf_url": "https://arxiv.org/pdf/2612.39056",
+   "html_url": "https://arxiv.org/html/2612.39056",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "33 pages, 8 figures. Third Workshop on Agents in the Wild: Safety, Security, and Beyond (NeurIPS 2026)",
+   "abstract": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 4.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.39056-shutdownable-agents-through-length-neutral.md"
+  },
+  {
+   "id": "2612.39266",
+   "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+   "topic": "效率、系统与安全",
+   "venue": "",
+   "score": 9.85,
+   "published": "2026-12-23",
+   "authors": [
+    "Aman Mussa",
+    "Yuan Gao",
+    "Jiawen Wu",
+    "Pengfei Zhang",
+    "Bo Xin",
+    "Madina Mansurova",
+    "Yanwei Fu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.39266",
+   "pdf_url": "https://arxiv.org/pdf/2612.39266",
+   "html_url": "https://arxiv.org/html/2612.39266",
+   "code_url": "https://github.com/aman-mussa/EditPace",
+   "hf_url": "",
+   "comment": "90 pages, 18 figures, 40 tables. Code and results: https://github.com/aman-mussa/EditPace",
+   "abstract": "Editing a photo from a written instruction with Qwen-Image-Edit-2511 takes about 80s on one A800 GPU. Four families of training-free methods reduce this computation: fewer steps, caching, fewer guidance branches and fewer tokens. A speedup over the full sampler alone, however, does not show whether a method improves on simply taking fewer steps at the same latency. We compare these methods with the original sampler at fewer steps and similar measured latency on Qwen-Image-Edit-2511 and FLUX.2-klein-base-9B. We repeat a subset of the comparisons on Qwen-Image-2.1 and FLUX 3 Image Klein. On the two main models, retaining about a quarter of the steps gives a roughly 4x speedup. The overall score of the automatic judge EditScore still meets the prespecified equivalence criterion, despite warnings on secondary quality measures. For most individual settings, the paired interval for the overall score difference from the latency-matched control includes zero. On Qwen-Image-Edit-2511, several methods improve peak signal-to-noise ratio by up to 6.3dB over their controls when measured against the full-step output. On FLUX.2-klein-base-9B, this advantage shrinks or reverses. Combining all four families with compilation and INT8 quantization on one A800 accelerates Qwen-Image-Edit-2511 by 9.6x relative to the uncompiled full-step model. Relative to the full-step model with the same compilation and quantization, the speedup is about 6.3x. The stack meets the equivalence criterion without warnings on both sampling seeds. Step reduction in this execution setting already draws warnings at about 5x. No step-reduction run matches the stack's latency. Both EditScore and a pairwise preference judge miss visible failures on individual edits. Distillation replaces the weights and is faster, but returns different images. We release the toolkit and all per-image results at https://github.com/aman-mussa/EditPace",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.39266-rethinking-inference-acceleration-for.md"
+  },
+  {
+   "id": "2612.41229",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.498,
+   "published": "2026-12-24",
+   "authors": [
+    "Jie Ying"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41229",
+   "pdf_url": "https://arxiv.org/pdf/2612.41229",
+   "html_url": "https://arxiv.org/html/2612.41229",
+   "code_url": "https://github.com/12869741/AIRBench",
+   "hf_url": "https://huggingface.co/papers/2612.41229",
+   "comment": "Accepted at AAAI 2027",
+   "abstract": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 2.35,
+    "hf": 1.448,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41229-do-llm-reviewers-favor-llm-rewritten-papers.md"
+  },
+  {
+   "id": "2612.41036",
+   "title": "Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.9,
+   "published": "2026-12-24",
+   "authors": [
+    "Florian Sammüller"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41036",
+   "pdf_url": "https://arxiv.org/pdf/2612.41036",
+   "html_url": "https://arxiv.org/html/2612.41036",
+   "code_url": "https://github.com/sfalmo/autoDiFT",
+   "hf_url": "",
+   "comment": "15 pages, 4 figures, Programming tutorial available at https://github.com/sfalmo/autoDiFT",
+   "abstract": "We give a unified account of automatic differentiation techniques in the context of classical density functional theory and show how its variational structure ties in naturally with modern differentiable programming paradigms. Aside from the machine learning of neural density functionals, we argue in favor of utilizing automatic differentiation as a generic framework for the efficient and accurate evaluation of functional and parametric derivatives relevant in a range of common numerical workflows. Using both neural and analytical density functionals, automatic differentiation yields immediate access to direct correlation functions for investigating structural properties in spatially homogeneous and inhomogeneous systems, with reverse-mode differentiation constituting a general approach for free-energy-based functionals. Forward-mode automatic differentiation facilitates bespoke treatment of fundamental measure theory, and it is a natural choice for evaluating directional functional (Gateaux) derivatives, which encapsulate the structure of Ornstein-Zernike equations as well as specific sum rules arising from statistical mechanical gauge invariance. Higher-order direct correlation functionals are accessible via nested automatic differentiation. The Euler-Lagrange equation constitutes a fixed-point condition for the equilibrium density profile, which is amenable to implicit differentiation approaches that provide immediate access to total correlation functions and local fluctuation profiles. We lay out theoretical background, concrete tools, and practical guidelines for implementations. Pertinent techniques are demonstrated in a supplemental programming tutorial.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41036-automatic-differentiation-in-classical-density.md"
+  },
+  {
+   "id": "2612.38649",
+   "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+   "topic": "语音与音频",
+   "venue": "ICLR 2027",
+   "score": 7.7,
+   "published": "2026-12-23",
+   "authors": [
+    "Yuezhang Peng",
+    "Hao-Xiang Xu",
+    "Yuxin Liu",
+    "Yunchong Xiao",
+    "Jiajun He",
+    "Wupeng Wang",
+    "Peixin Chen",
+    "Zhifu Gao",
+    "Xie Chen",
+    "Xiangang Li"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.38649",
+   "pdf_url": "https://arxiv.org/pdf/2612.38649",
+   "html_url": "https://arxiv.org/html/2612.38649",
+   "code_url": "https://github.com/QwenAudio/FunResearch/tree/main/Search-ASR",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 33 pages, including appendices. Code: https://github.com/QwenAudio/FunResearch/tree/main/Search-ASR . Model: https://huggingface.co/Gatsby1984/Search-ASR",
+   "abstract": "Large language models have advanced automatic speech recognition (ASR), improving multilingual and dialectal recognition and contextual understanding. However, despite accurately transcribing most of an utterance, ASR systems still struggle with emerging and long-tail entities owing to static parametric knowledge and limited coverage of prebuilt hotword retrieval resources. This paper introduces Search-Augmented Agentic ASR (Search-ASR), which trains speech agents to autonomously query Web search engines using acoustic cues and utterance context, retrieve candidate names and semantic information, and combine this evidence with the audio to produce transcriptions. We further develop a multi-stage post-training framework and a multi-agent data synthesis system that establish search capabilities through supervised finetuning and reinforcement learning while reducing redundant searches and unnecessary rewriting. Experiments on English and Chinese entity-focused ASR benchmarks show that Search-ASR outperforms all evaluated open-source baselines and remains competitive with evaluated closed-source systems. Compared with its initialization model, Qwen3-Omni, Search-ASR reduces English word error rate and Chinese character error rate by 53.1% and 25.5%, while improving entity recall in both languages.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.0,
+    "opinion": 0.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.38649-search-asr-training-speech-agents-to-search-for.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.38895",
+   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.38895"
+  },
+  {
+   "id": "2612.38896",
+   "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.108,
+   "abs_url": "https://arxiv.org/abs/2612.38896"
+  },
+  {
+   "id": "2612.39625",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.05,
+   "abs_url": "https://arxiv.org/abs/2612.39625"
+  },
+  {
+   "id": "2612.38617",
+   "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 8.85,
+   "abs_url": "https://arxiv.org/abs/2612.38617"
+  },
+  {
+   "id": "2612.40137",
+   "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.75,
+   "abs_url": "https://arxiv.org/abs/2612.40137"
+  },
+  {
+   "id": "2612.38076",
+   "title": "ParalleLM: Parallel Training Does Not Guarantee Parallel Learning Across Languages",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2612.38076"
+  },
+  {
+   "id": "2612.38888",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2612.38888"
+  },
+  {
+   "id": "2612.40619",
+   "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 8.7,
+   "abs_url": "https://arxiv.org/abs/2612.40619"
+  }
+ ],
+ "digest_path": "digests/2026-12-27.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-27T10:33:04+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.39056",
+   "2612.39266",
+   "2612.41229",
+   "2612.41036",
+   "2612.38649"
+  ],
+  "at": "2026-12-27T10:33:04+08:00"
+ }
+}

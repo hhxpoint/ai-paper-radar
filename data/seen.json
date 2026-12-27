@@ -1320,6 +1320,46 @@
     "语音与音频"
    ],
    "venue": "Interspeech 2027"
+  },
+  "2612.39056": {
+   "date": "2026-12-27",
+   "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.39266": {
+   "date": "2026-12-27",
+   "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": ""
+  },
+  "2612.41229": {
+   "date": "2026-12-27",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.41036": {
+   "date": "2026-12-27",
+   "title": "Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.38649": {
+   "date": "2026-12-27",
+   "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICLR 2027"
   }
  },
  "titles": {
@@ -1487,7 +1527,12 @@
   "memory as program should agents run their experience instead of rereading it": "2612.38570",
   "the ontology bound measuring what evaluations of enterprise llm agents can detect": "2612.40776",
   "world2code rethinking the role of video diffusion in code world models": "2612.41084",
-  "cross corpus prediction collapse in speech emotion recognition a class average shift and what it implies for normalisation": "2612.37347"
+  "cross corpus prediction collapse in speech emotion recognition a class average shift and what it implies for normalisation": "2612.37347",
+  "shutdownable agents through length neutral policy optimization": "2612.39056",
+  "rethinking inference acceleration for instruction based image editing disentangling quality fidelity and computational cost": "2612.39266",
+  "do llm reviewers favor llm rewritten papers evidence from neutral and acceptance maximizing rewrites": "2612.41229",
+  "automatic differentiation in classical density functional theory techniques tools and tricks of the trade": "2612.41036",
+  "search asr training speech agents to search for entity aware speech recognition": "2612.38649"
  },
- "updated_at": "2026-12-26T10:58:02+08:00"
+ "updated_at": "2026-12-27T10:33:04+08:00"
 }
