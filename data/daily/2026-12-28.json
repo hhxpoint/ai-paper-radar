@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-28",
+ "status": "final",
+ "created_at": "2026-12-28T10:49:44+08:00",
+ "updated_at": "2026-12-28T10:50:36+08:00",
+ "window": {
+  "start": "2026-12-24",
+  "end": "2026-12-28"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-24",
+   "end": "2026-12-28"
+  },
+  "arxiv": {
+   "requests": 2,
+   "entries": 556,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 613,
+  "excluded_seen": 7,
+  "excluded_negative": 40,
+  "excluded_short": 1,
+  "pool": 565
+ },
+ "topic_distribution": {
+  "大模型与推理": 207,
+  "多模态与视觉": 126,
+  "理论、评测与数据": 85,
+  "效率、系统与安全": 59,
+  "强化学习与智能体": 37,
+  "其他": 29,
+  "语音与音频": 22
+ },
+ "selected": [
+  {
+   "id": "2612.39625",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.05,
+   "published": "2026-12-23",
+   "authors": [
+    "Venus Team",
+    "Weizhi Chen",
+    "Sunhao Dai",
+    "Yong Deng",
+    "Jigang Ding",
+    "Changlong Gao",
+    "Xuanang Gao",
+    "Zhangxuan Gu",
+    "Yuan Guo",
+    "Weitong Huang",
+    "Jianrong Jiang",
+    "Runze Li"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.39625",
+   "pdf_url": "https://arxiv.org/pdf/2612.39625",
+   "html_url": "https://arxiv.org/html/2612.39625",
+   "code_url": "https://github.com/inclusionAI/Agent-Venus",
+   "hf_url": "https://huggingface.co/papers/2612.39625",
+   "comment": "",
+   "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.75,
+    "opinion": 3.6,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.39625-agent-venus-advancing-the-capability-safety.md"
+  },
+  {
+   "id": "2612.40137",
+   "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.75,
+   "published": "2026-12-24",
+   "authors": [
+    "Xiajie Zhang",
+    "Safinah Ali",
+    "Dena Phillips Henry",
+    "Robin Morris",
+    "Cynthia Breazeal",
+    "Hae Won Park"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40137",
+   "pdf_url": "https://arxiv.org/pdf/2612.40137",
+   "html_url": "https://arxiv.org/html/2612.40137",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Children are increasingly exposed to conversational agents (CAs) in their everyday lives, from smart toys and voice assistants to social robots. These agents are often powered by AI models designed to support general-purpose conversational capabilities, such as responsiveness and rapid turn-taking, without explicit consideration of children's communicative and developmental needs. Although these models may improve the fluency of multi-turn conversations in child-agent interaction (CAI), conversational fluency alone does not guarantee a developmentally supportive conversational experience. Furthermore, evaluations centered on children's individual conversational behaviors (e.g., turn-taking count, accuracy) or the quality of agent-generated responses (e.g., appropriateness) may overlook the interactional dynamics through which such experiences emerge. To address this gap, we draw on Gibson's sociolinguistic theory of Conversational Agency to conceptualize children's exercise of agency through the constraints that emerge in CAI. We operationalize this conceptual model through observable conversational behaviors and conduct a comprehensive conversational analysis of a corpus of multi-turn child-robot conversations collected in an in-situ, longitudinal study. Our analysis reveals how agent behaviors may shape children's conversational participation roles, introduce friction in meaningful turn-taking, and render children's conversational contributions vulnerable to insufficient uptake. Drawing on these analytical insights, we propose design guidelines for developing agency-supportive conversational agents. Together, this work contributes a contextualized conceptual and analytical framework for examining children's conversational agency in CAI and advocates for conversational agency as a core design consideration in supporting children's communicative needs.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 7.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40137-rethinking-conversational-child-agent.md"
+  },
+  {
+   "id": "2612.40846",
+   "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.25,
+   "published": "2026-12-24",
+   "authors": [
+    "Nick Lechtenboerger",
+    "Peter Hirsch",
+    "Lisa Mais",
+    "Dagmar Kainmueller"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40846",
+   "pdf_url": "https://arxiv.org/pdf/2612.40846",
+   "html_url": "https://arxiv.org/html/2612.40846",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Self-supervised learning (SSL) models have demonstrated strong generalization capabilities, yet pre-training in specific target domains still yields considerable in-domain gains. To this end, current data curation practices often aim to cover as many concepts as possible and to balance them. In this work, we show that, once the coarse regions of a domain are covered, training on fewer concepts with more distinct samples per concept improves both downstream performance and generalization. We conduct controlled experiments on dataset composition using iNaturalist 2024 and ImageNet-21K-P, leveraging their hierarchical class labels to estimate concept proximity. Across four SSL architectures (DINOv3, VISReg, iBOT, and MAE), we consistently observe improvements when allocating more samples to fewer concepts at a fixed image budget, in-domain, on concepts left out of the training data, and on nearby natural image datasets, while on far out-of-domain data such as medical or satellite images both setups generalize equally. Which concepts are included still matters: performance on unseen concepts depends on their proximity to related concepts represented in the training data. Yet, if nearby regions of the concept space are sufficiently covered, depth beats breadth. Moreover, despite the theoretically motivated preference for balanced data distributions under a hidden uniform cluster prior, we find that long-tailed distributions in themselves are often not detrimental in practice when compared with balanced counterparts of equivalent size and class coverage. In some settings, they can even improve overall performance, as features learned from frequent classes may be sufficiently rich for rare classes to \"ride shotgun.\" Thus, when curating datasets for SSL, one should first cover the target domain coarsely, then go deep on a sparse set of concepts.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40846-depth-beats-breadth-rethinking-data-curation-for.md"
+  },
+  {
+   "id": "2612.40649",
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "topic": "效率、系统与安全",
+   "venue": "AAAI 2027",
+   "score": 8.2,
+   "published": "2026-12-24",
+   "authors": [
+    "Ziyang Dou",
+    "Ao Liu",
+    "Linjing Li",
+    "Haoran Ou",
+    "Beibei Li"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40649",
+   "pdf_url": "https://arxiv.org/pdf/2612.40649",
+   "html_url": "https://arxiv.org/html/2612.40649",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027 (Main Technical Track)",
+   "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 2.2,
+    "opinion": 1.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40649-qsprompt-quotient-spectral-soft-prompt-for.md"
+  },
+  {
+   "id": "2612.40940",
+   "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 7.25,
+   "published": "2026-12-24",
+   "authors": [
+    "Aishik Saha"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.40940",
+   "pdf_url": "https://arxiv.org/pdf/2612.40940",
+   "html_url": "https://arxiv.org/html/2612.40940",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.25,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.40940-you-can-t-be-unbiased-on-a-moving-train-the.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.40753",
+   "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 8.5,
+   "abs_url": "https://arxiv.org/abs/2612.40753"
+  },
+  {
+   "id": "2612.41457",
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.5,
+   "abs_url": "https://arxiv.org/abs/2612.41457"
+  },
+  {
+   "id": "2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.3,
+   "abs_url": "https://arxiv.org/abs/2612.39766"
+  },
+  {
+   "id": "2612.37946",
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.001,
+   "abs_url": "https://arxiv.org/abs/2612.37946"
+  },
+  {
+   "id": "2612.41428",
+   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 7.95,
+   "abs_url": "https://arxiv.org/abs/2612.41428"
+  },
+  {
+   "id": "2612.40379",
+   "title": "Do What You Say: Towards Verifiable Reasoning for Scientific Editing",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 7.65,
+   "abs_url": "https://arxiv.org/abs/2612.40379"
+  },
+  {
+   "id": "2612.41291",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2612.41291"
+  },
+  {
+   "id": "2612.40741",
+   "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.5,
+   "abs_url": "https://arxiv.org/abs/2612.40741"
+  }
+ ],
+ "digest_path": "digests/2026-12-28.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-28T10:50:36+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.39625",
+   "2612.40137",
+   "2612.40846",
+   "2612.40649",
+   "2612.40940"
+  ],
+  "at": "2026-12-28T10:50:36+08:00"
+ }
+}

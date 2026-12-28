@@ -1360,6 +1360,46 @@
     "语音与音频"
    ],
    "venue": "ICLR 2027"
+  },
+  "2612.39625": {
+   "date": "2026-12-28",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.40137": {
+   "date": "2026-12-28",
+   "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.40846": {
+   "date": "2026-12-28",
+   "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": ""
+  },
+  "2612.40649": {
+   "date": "2026-12-28",
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.40940": {
+   "date": "2026-12-28",
+   "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1532,7 +1572,12 @@
   "rethinking inference acceleration for instruction based image editing disentangling quality fidelity and computational cost": "2612.39266",
   "do llm reviewers favor llm rewritten papers evidence from neutral and acceptance maximizing rewrites": "2612.41229",
   "automatic differentiation in classical density functional theory techniques tools and tricks of the trade": "2612.41036",
-  "search asr training speech agents to search for entity aware speech recognition": "2612.38649"
+  "search asr training speech agents to search for entity aware speech recognition": "2612.38649",
+  "agent venus advancing the capability safety frontier in efficient agentic intelligence": "2612.39625",
+  "rethinking conversational child agent interaction through the lens of conversational agency": "2612.40137",
+  "depth beats breadth rethinking data curation for ssl": "2612.40846",
+  "qsprompt quotient spectral soft prompt for jailbreak defense in vision language models": "2612.40649",
+  "you can t be unbiased on a moving train the framing of consensus in truth validation frameworks on online platforms": "2612.40940"
  },
- "updated_at": "2026-12-27T10:33:04+08:00"
+ "updated_at": "2026-12-28T10:50:36+08:00"
 }
