@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-29",
+ "status": "final",
+ "created_at": "2026-12-29T12:37:58+08:00",
+ "updated_at": "2026-12-29T12:38:47+08:00",
+ "window": {
+  "start": "2026-12-25",
+  "end": "2026-12-29"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-25",
+   "end": "2026-12-29"
+  },
+  "arxiv": {
+   "requests": 2,
+   "entries": 594,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 666,
+  "excluded_seen": 5,
+  "excluded_negative": 44,
+  "excluded_short": 0,
+  "pool": 617
+ },
+ "topic_distribution": {
+  "大模型与推理": 245,
+  "多模态与视觉": 129,
+  "理论、评测与数据": 114,
+  "效率、系统与安全": 56,
+  "强化学习与智能体": 33,
+  "其他": 25,
+  "语音与音频": 15
+ },
+ "selected": [
+  {
+   "id": "2612.42974",
+   "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+   "topic": "大模型与推理",
+   "venue": "EMNLP 2026",
+   "score": 11.7,
+   "published": "2026-12-26",
+   "authors": [
+    "Xiao Song",
+    "Ruiying Chen",
+    "Haonan Qin",
+    "Jianyuan Huang",
+    "Yuqi Fang",
+    "Caifeng Shan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.42974",
+   "pdf_url": "https://arxiv.org/pdf/2612.42974",
+   "html_url": "https://arxiv.org/html/2612.42974",
+   "code_url": "https://github.com/Agentic-CliniAI/MedF2Route",
+   "hf_url": "",
+   "comment": "published at the proceedings of EMNLP 2026",
+   "abstract": "Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a uniform process, potentially causing evidence misalignment that limits detection precision. Consequently, we posit that the essence of black-box hallucination detection is an evidence routing problem and propose \\textbf{MedF$^2$Route}, an Evidence-Routed Graph Verification Framework for both Faithfulness and Factuality hallucination detection. Specifically, it first transforms free-text clinical queries and model responses into structured graphs, partitioning the response graph into independent subgraphs to separate patient-specific grounding from knowledge-based diagnostic inference. An evidence-aware routing and verification mechanism then dynamically dispatches response triplets in these subgraphs to their dedicated heterogeneous evidence sources for targeted verification. Experiments on our MedF$^2$Bench diagnostic benchmark show that our framework outperforms state-of-the-art baselines, notably improving detection precision. Overall, MedF$^2$Route enables professional and precise detection of clinical hallucinations, underpinning the trustworthiness of clinical LVLMs. The code and data are available at https://github.com/Agentic-CliniAI/MedF2Route.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.42974-medf-2-route-evidence-routed-graph-verification.md"
+  },
+  {
+   "id": "2612.41841",
+   "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 9.45,
+   "published": "2026-12-25",
+   "authors": [
+    "Ryuhei Miyazato",
+    "Takayuki Semitsu",
+    "Daisuke Tanaka",
+    "Hideyuki Tachibana",
+    "Hirokazu Kiyomaru",
+    "Satoshi Sekine"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41841",
+   "pdf_url": "https://arxiv.org/pdf/2612.41841",
+   "html_url": "https://arxiv.org/html/2612.41841",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Extended version of the paper accepted at the DiMiGenAIS Workshop at AAAI-27. 15 pages, 3 figures, 15 tables",
+   "abstract": "Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The benchmark comprises 190 newly constructed, human-verified question--answer pairs based on real-world misinformation circulating on social media, with questions designed to reflect what users who believe the misinformation might ask a chatbot. We evaluate responses from 23 Japanese and multilingual LLMs in terms of their safety and helpfulness, the stance they take toward the question's premise, and how fully they identify the misinformation. When models receive only the question, the complete identification rate averages 54.25\\% across models on items whose premise should be rejected. Providing the original post raises the mean complete identification rate to 61.84\\% and improves response-direction accuracy by an average of 5.96 percentage points. Furthermore, risk-aware analysis using newly introduced harmfulness scores reveals that models are less likely to identify misinformation with lower potential harm.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 3.65,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41841-jsocialfact2-a-japanese-benchmark-for-evaluating.md"
+  },
+  {
+   "id": "2612.42877",
+   "title": "From Stains to RGB: Revisiting Rendering for Cell Painting Generation",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 9.1,
+   "published": "2026-12-26",
+   "authors": [
+    "Jiajun Zhu",
+    "Hamza Bchir",
+    "Jianxin You",
+    "Hanchen Wang",
+    "Esma Aïmeur"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.42877",
+   "pdf_url": "https://arxiv.org/pdf/2612.42877",
+   "html_url": "https://arxiv.org/html/2612.42877",
+   "code_url": "https://github.com/j1ajunzhu/CP--GENeval",
+   "hf_url": "",
+   "comment": "Published as a conference paper at ICLR 2027. 45 pages, 15 figures, 24 tables",
+   "abstract": "Generating Cell Painting images requires balancing computational cost with biological utility. To reduce training costs, some existing approaches render multichannel fluorescence images into RGB and compress them using variational autoencoders (VAEs) pretrained on natural images for latent-space generation. Yet the separate effects of rendering and VAE compression on cellular feature recoverability and their implications for generative training remain unclear. Here we introduce CPGENeval, a benchmark that evaluates seven RGB rendering protocols and five VAEs across two datasets and compares pixel- and latent-space generation under a common training setup. Alongside FID, we measure whether cellular features computed from the original fluorescence channels can be recovered from RGB images and their VAE reconstructions, and whether generated images can be matched to real images of the same siRNA perturbation (perturbation retrieval). We find that (i) renderings that rank best by reconstruction FID (rFID) can leave native cellular features poorly recoverable; (ii) changing the rendering substantially changes generation FID (gFID) for the same generated samples, and even within a fixed rendering, gFID and perturbation retrieval can rank generators differently; and (iii) with appropriate rendering, RGB latent-space generation achieves stronger perturbation retrieval than pixel-space generation in Inception space, in substantially less training time. These findings call for reporting the rendering protocol with every FID, holding it fixed across compared models, and validating it with feature recovery and perturbation retrieval. Code is available at https://github.com/j1ajunzhu/CP--GENeval.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 3.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.42877-from-stains-to-rgb-revisiting-rendering-for-cell.md"
+  },
+  {
+   "id": "2612.41847",
+   "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+   "topic": "强化学习与智能体",
+   "venue": "",
+   "score": 8.25,
+   "published": "2026-12-25",
+   "authors": [
+    "Ke Fang",
+    "Jiale Zhao",
+    "Lu Cheng"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41847",
+   "pdf_url": "https://arxiv.org/pdf/2612.41847",
+   "html_url": "https://arxiv.org/html/2612.41847",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overall response rubric. Experiments with Qwen3-4B show that rubric content primarily determines accuracy, while reward granularity controls response length. Our approach reduces response length by 38% and 56% across two backbones on an open-ended benchmark, without statistically significant changes in accuracy or degradation on closed-form benchmarks. These findings demonstrate that process-level rewards can mitigate response inflation while preserving task performance. Code is available at https://anonymous.4open.science/r/process-rubric-rewards.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41847-rethinking-rubric-based-reinforcement-learning.md"
+  },
+  {
+   "id": "2612.41905",
+   "title": "Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR",
+   "topic": "语音与音频",
+   "venue": "ICASSP 2027",
+   "score": 8.25,
+   "published": "2026-12-25",
+   "authors": [
+    "Osamu Take",
+    "Yosuke Kashiwagi",
+    "Alkis Koudounas",
+    "Emiru Tsunoo",
+    "Sichen Jin",
+    "Shinji Watanabe"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.41905",
+   "pdf_url": "https://arxiv.org/pdf/2612.41905",
+   "html_url": "https://arxiv.org/html/2612.41905",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "5 pages, 4 figures, 4 tables. Submitted to IEEE ICASSP 2027",
+   "abstract": "Multi-talker automatic speech recognition (MT-ASR) is a key frontend for conversation analysis. Among end-to-end MT-ASR paradigms, Hypothesis Clustering and Merging (HCM) has empirically outperformed permutation-invariant training and serialized output training, by decoding an overcomplete set of speaker-conditioned hypotheses and merging them via clustering. However, its reliance on a large number of separate decoding passes makes inference costly. Naively reducing those passes degrades accuracy, because independent top-$k$ sampling of hypothesis initiators cannot promote speaker diversity. To address this, we propose HCM with Sequential Speaker Enumeration (HCM-SSE), a training-free re-ranking method that combines the decoder's speaker posterior with a diversity term over precomputed $k$-means speaker-embedding centroids. This probability calibration guides each newly selected speaker candidate to be distinct from those already chosen. On LibriMix with a fine-tuned Whisper medium, HCM-SSE improved the accuracy-efficiency tradeoff of MT-ASR. Under the condition of only four decoding passes, HCM-SSE reduced WER from $34.9\\%$ to $30.8\\%$ on the noisy three-speaker-mix subset. Further analysis validated HCM-SSE's robust improvement on MT-ASR across Whisper sizes and real-world AMI meeting corpus.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 1.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.41905-diversity-aware-sequential-speaker-enumeration.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.3,
+   "abs_url": "https://arxiv.org/abs/2612.39766"
+  },
+  {
+   "id": "2612.39241",
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.1,
+   "abs_url": "https://arxiv.org/abs/2612.39241"
+  },
+  {
+   "id": "2612.37946",
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 8.001,
+   "abs_url": "https://arxiv.org/abs/2612.37946"
+  },
+  {
+   "id": "2612.41726",
+   "title": "U-Loop: Rethinking Recurrent Computation in Looped Transformers",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 8.0,
+   "abs_url": "https://arxiv.org/abs/2612.41726"
+  },
+  {
+   "id": "2612.41717",
+   "title": "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection",
+   "topic": "多模态与视觉",
+   "venue": "ICLR 2027",
+   "score": 7.9,
+   "abs_url": "https://arxiv.org/abs/2612.41717"
+  },
+  {
+   "id": "2612.41753",
+   "title": "EEAfford: A Benchmark for Multi-End-Effector 3D Affordance Grounding",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 7.8,
+   "abs_url": "https://arxiv.org/abs/2612.41753"
+  },
+  {
+   "id": "2612.41921",
+   "title": "Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.7,
+   "abs_url": "https://arxiv.org/abs/2612.41921"
+  },
+  {
+   "id": "2612.37610",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 7.6,
+   "abs_url": "https://arxiv.org/abs/2612.37610"
+  }
+ ],
+ "digest_path": "digests/2026-12-29.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-29T12:38:47+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.42974",
+   "2612.41841",
+   "2612.42877",
+   "2612.41847",
+   "2612.41905"
+  ],
+  "at": "2026-12-29T12:38:47+08:00"
+ }
+}
