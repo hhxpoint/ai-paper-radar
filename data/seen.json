@@ -1440,6 +1440,46 @@
     "语音与音频"
    ],
    "venue": "ICASSP 2027"
+  },
+  "2612.45764": {
+   "date": "2026-12-30",
+   "title": "Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.45950": {
+   "date": "2026-12-30",
+   "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.43245": {
+   "date": "2026-12-30",
+   "title": "Rethinking Forward Noising: Calibrating Perturbation Directions for Training-Free Diffusion-Based Dataset Distillation",
+   "topics": [
+    "效率、系统与安全"
+   ],
+   "venue": "AAAI 2027"
+  },
+  "2612.45743": {
+   "date": "2026-12-30",
+   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.43705": {
+   "date": "2026-12-30",
+   "title": "CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": "ICLR 2027"
   }
  },
  "titles": {
@@ -1622,7 +1662,12 @@
   "jsocialfact2 a japanese benchmark for evaluating llm responses to misinformation using real world social media": "2612.41841",
   "from stains to rgb revisiting rendering for cell painting generation": "2612.42877",
   "rethinking rubric based reinforcement learning through process supervision": "2612.41847",
-  "diversity aware sequential speaker enumeration for efficient hypothesis clustering and merging in multi talker asr": "2612.41905"
+  "diversity aware sequential speaker enumeration for efficient hypothesis clustering and merging in multi talker asr": "2612.41905",
+  "rethinking progress in attribute missing graph clustering a benchmark and a simple scalable framework": "2612.45764",
+  "from in distribution to out of distribution rethinking inference and rope in world action models": "2612.45950",
+  "rethinking forward noising calibrating perturbation directions for training free diffusion based dataset distillation": "2612.43245",
+  "keronet rethinking cross attention for physics informed operator learning": "2612.45743",
+  "coresep input composition for unifying speech separation and target speaker extraction with a pretrained speech foundation model": "2612.43705"
  },
- "updated_at": "2026-12-29T12:38:47+08:00"
+ "updated_at": "2026-12-30T11:30:31+08:00"
 }

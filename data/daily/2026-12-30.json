@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-30",
+ "status": "final",
+ "created_at": "2026-12-30T11:29:36+08:00",
+ "updated_at": "2026-12-30T11:30:31+08:00",
+ "window": {
+  "start": "2026-12-26",
+  "end": "2026-12-30"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-26",
+   "end": "2026-12-30"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1409,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1447,
+  "excluded_seen": 4,
+  "excluded_negative": 35,
+  "excluded_short": 1,
+  "pool": 1407
+ },
+ "topic_distribution": {
+  "大模型与推理": 589,
+  "多模态与视觉": 302,
+  "理论、评测与数据": 214,
+  "效率、系统与安全": 121,
+  "强化学习与智能体": 75,
+  "其他": 61,
+  "语音与音频": 45
+ },
+ "selected": [
+  {
+   "id": "2612.45764",
+   "title": "Rethinking Progress in Attribute-Missing Graph Clustering: A Benchmark and a Simple Scalable Framework",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 14.75,
+   "published": "2026-12-29",
+   "authors": [
+    "Hengjie Xie",
+    "Hui Liu",
+    "Qiang Chen",
+    "Zijian Zheng",
+    "SiYuan Ma",
+    "Zengyang Li",
+    "Zhigang Zeng",
+    "Yi Chen",
+    "Xiu Su"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.45764",
+   "pdf_url": "https://arxiv.org/pdf/2612.45764",
+   "html_url": "https://arxiv.org/html/2612.45764",
+   "code_url": "https://github.com/Nihe404/VISTA",
+   "hf_url": "",
+   "comment": "Accepted at ICLR 2027. 40 pages. Code available at https://github.com/Nihe404/VISTA",
+   "abstract": "Graph clustering aims to uncover latent communities by jointly exploiting graph structure and node attributes in an unsupervised manner. In real-world applications, however, some nodes may have completely missing attributes due to privacy constraints, data acquisition failures, and cold-start nodes. Missing semantic information makes learning discriminative representations for clustering more challenging. Despite substantial recent efforts on attribute-missing graph clustering, it remains unclear how much genuine progress has been made and how much model complexity is actually needed. Current evaluations are often too narrow to establish generality, while increasingly elaborate pipelines obscure which mechanisms are actually necessary for effective clustering. To systematically revisit these questions, we establish a comprehensive and reproducible benchmark covering 22 graph datasets and 32 baselines from four method families across diverse graph scales. The benchmark reveals that specialized attribute-missing methods can even underperform conventional graph clustering methods. Moreover, we propose VISTA, a lightweight and scalable framework. By performing bounded sparse topology propagation, VISTA recovers missing semantics from locally observed attributes without a learnable imputer. By adopting topology-conditioned cross-view prototype learning, it learns clustering-oriented representations without graph reconstruction or dense node-pair modeling. Extensive experiments demonstrate that VISTA achieves competitive clustering performance, remains robust under high attribute-missing rates, and scales efficiently to large graphs.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 8.05,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.45764-rethinking-progress-in-attribute-missing-graph.md"
+  },
+  {
+   "id": "2612.45950",
+   "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+   "topic": "多模态与视觉",
+   "venue": "AAAI 2027",
+   "score": 13.7,
+   "published": "2026-12-29",
+   "authors": [
+    "Jiahao Li",
+    "Tinghe Ding",
+    "He Wang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.45950",
+   "pdf_url": "https://arxiv.org/pdf/2612.45950",
+   "html_url": "https://arxiv.org/html/2612.45950",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027. 9 pages, 3 figures, 4 tables",
+   "abstract": "World-action models couple visual prediction and action generation through mixed video-action attention. We study two design choices governing this interaction: visual-token visibility and action-side positional encoding. Comparing the action-only, joint denoising (Joint), and inverse dynamics (IDM) training-inference conditioning paradigms, we find that access to noisy or denoised future tokens improves OOD robustness over observation-only conditioning. Matched masking and Gaussian future-value corruption further cause all evaluated future-aware variants to collapse when future-token access is blocked or replaced by noise, while removing direct observation access largely preserves performance. Together, these results establish functional dependence on predicted futures and their learned value representations under distribution shift. Beyond which visual tokens are visible, this reliance on spatiotemporal context makes positional alignment between action queries and the 3D video grid critical. Yet heterogeneous 1D action and 3D video RoPE does not guarantee cross-modal relative-position equivariance, motivating 3D Action RoPE in a shared rotary basis. By reshaping spatial attention over visual tokens, properly aligned 3D Action RoPE outperforms 1D RoPE in both Joint and IDM, achieving success rates of up to 99.0% on LIBERO, 70.6% on LIBERO-Plus, and 92.3% on RoboTwin 2.0.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 7.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.45950-from-in-distribution-to-out-of-distribution.md"
+  },
+  {
+   "id": "2612.43245",
+   "title": "Rethinking Forward Noising: Calibrating Perturbation Directions for Training-Free Diffusion-Based Dataset Distillation",
+   "topic": "效率、系统与安全",
+   "venue": "AAAI 2027",
+   "score": 12.5,
+   "published": "2026-12-27",
+   "authors": [
+    "Yan Zhang",
+    "Muquan Li",
+    "Jingxian Zhang",
+    "Yizhuo Ma",
+    "Dongyang Zhang",
+    "Shiwei Zhang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.43245",
+   "pdf_url": "https://arxiv.org/pdf/2612.43245",
+   "html_url": "https://arxiv.org/html/2612.43245",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted to AAAI 2027",
+   "abstract": "Training-free diffusion-based dataset distillation reuses pretrained diffusion priors, which enables the efficient synthesis of compact datasets and avoids costly dataset-specific generator adaptation. However, existing methods mainly refine initialization or reverse-denoising guidance while overlooking the forward noising process. In this paper, we propose FoNC, a lightweight Forward Noising Calibration framework that explicitly calibrates perturbation directions during forward noising. We first introduce latent-centroid anchoring (LCA), which selects cluster-centered real latents as reliable and representative clean anchors. Targeted perturbation alignment (TPA) then injects a conservative class-consistent direction into Gaussian noise while preserving its original scale. Finally, we use preview-guided block filtering (PBF) to retain reliable calibrated candidates and revert unsafe ones to isotropic noising under anchor-reliability and class-block-diversity constraints. Across ImageNette, ImageWoof, and ImageNet-100, integrating FoNC into three representative reverse-denoising baselines yields average Top-1 accuracy gains of 2.4, 1.8, and 1.7 percentage points, respectively, achieving state-of-the-art performance among training-free diffusion methods. To our knowledge, FoNC is the first diffusion-based dataset distillation method to explicitly calibrate the forward noising process.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.43245-rethinking-forward-noising-calibrating.md"
+  },
+  {
+   "id": "2612.45743",
+   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
+   "topic": "理论、评测与数据",
+   "venue": "NeurIPS 2026",
+   "score": 12.15,
+   "published": "2026-12-29",
+   "authors": [
+    "Seth Dale",
+    "Carolyn Koh",
+    "Dinesh Mehta"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.45743",
+   "pdf_url": "https://arxiv.org/pdf/2612.45743",
+   "html_url": "https://arxiv.org/html/2612.45743",
+   "code_url": "https://github.com/sddale/keronet",
+   "hf_url": "",
+   "comment": "52 pages, 10 figures, 24 tables. Accepted at NeurIPS 2026. Code: https://github.com/sddale/keronet",
+   "abstract": "Operator learning has experienced a shift toward attention-based architectures. This trend has more recently extended to physics-informed operator learning, where stacked multi-head cross-attention blocks add considerable computational cost relative to the foundational PI-DeepONet. We ask whether this complexity is necessary. Starting from the DeepONet branch-trunk decomposition, we replace the bilinear readout with a single softmax-weighted readout in which the trunk emits a query vector and the branch emits a set of key-value pairs - a structure we show admits universal approximation via reduction to a simplex-bilinear form. The resulting architecture, KerONet, uses no iterated attention, layer normalization, or explicit learnable projection matrices. Under a unified hyperparameter optimization protocol, we evaluate KerONet alongside transformer architectures (PIT, PINTO) and PI-DeepONet on five canonical PDEs in one and two spatial dimensions, whose solutions range from globally smooth to sharply localized. Across all five problems and every evaluated parameter budget, KerONet matches or exceeds the accuracy of PIT and PINTO while training $1.8$-$7.4\\times$ faster and showing $2$-$91\\times$ lower seed-to-seed standard deviation. Against PI-DeepONet, KerONet shows substantial gains where input-dependent localized features dominate ($2.0$-$12.3\\times$ lower mean error), while exhibiting comparable accuracy on smoother operators - a balance the transformer architectures do not achieve. Our findings indicate that a single softmax readout realizes the benefits of query-dependent feature mixing in physics-informed operator learning without iterated cross-attention, at a fraction of its cost.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.45743-keronet-rethinking-cross-attention-for-physics.md"
+  },
+  {
+   "id": "2612.43705",
+   "title": "CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model",
+   "topic": "语音与音频",
+   "venue": "ICLR 2027",
+   "score": 8.15,
+   "published": "2026-12-27",
+   "authors": [
+    "Jun Gao",
+    "Xiaobin Rong",
+    "Dahan Wang",
+    "Yushi Wang",
+    "Wentao Hua",
+    "Yifei Yang",
+    "Chengwei Liu",
+    "Jing Lu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.43705",
+   "pdf_url": "https://arxiv.org/pdf/2612.43705",
+   "html_url": "https://arxiv.org/html/2612.43705",
+   "code_url": "https://github.com/Toujours777/CoReSep",
+   "hf_url": "",
+   "comment": "Accepted to ICLR 2027",
+   "abstract": "Speech separation (SS) and target speaker extraction (TSE) share the goal of disentangling overlapping speakers, motivating unified modeling. However, existing unified systems either extend acoustically driven separation backbones with speaker-selection mechanisms, tying source attribution to acoustic evidence, or use single-stream language-model generation that requires repeated inference for multi-speaker SS without explicit cross-stream coordination. We introduce CoReSep, a unified SS and TSE system built on two ideas. First, a pretrained speech foundation model (SFM) performs separation, using its contextual prior to constrain source attribution beyond acoustic evidence. Second, an input composition mechanism enables joint multi-stream modeling by specifying each task through the input: replicating the mixture representation creates multiple jointly decoded streams for SS, while prefixing an enrollment representation anchors a single output stream to the target speaker for TSE. Thus, a standard single-stream SFM serves as a unified separator without architectural modification. A conditional flow-matching module restores acoustic detail conditioned on the separated representation and mixture Mel spectrogram, followed by a vocoder for waveform reconstruction. Experiments show that CoReSep outperforms task-specific and unified systems in linguistic integrity on SS and TSE while maintaining competitive perceptual quality. On Libri2Mix, it achieves differential word error rates (dWERs) of 0.85%/3.65% for SS and 1.22%/3.93% for TSE on the Mix-Clean/Mix-Both subsets, respectively. It also outperforms a strong discriminative SS baseline on three- and four-speaker mixtures and on all metrics on EchoSet, which has reverberation and random overlap ratios closer to real-world conditions. Code and audio samples: https://github.com/Toujours777/CoReSep",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 1.2,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.43705-coresep-input-composition-for-unifying-speech.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.43324",
+   "title": "Same Website, Different Implementations: Rethinking Robustness of Web Agents",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 12.0,
+   "abs_url": "https://arxiv.org/abs/2612.43324"
+  },
+  {
+   "id": "2612.43877",
+   "title": "ISPO: Correcting Policy-Induced Value Lag in PPO via Importance-Sampled Policy Shifts",
+   "topic": "强化学习与智能体",
+   "venue": "ICLR 2027",
+   "score": 11.55,
+   "abs_url": "https://arxiv.org/abs/2612.43877"
+  },
+  {
+   "id": "2612.45732",
+   "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 11.45,
+   "abs_url": "https://arxiv.org/abs/2612.45732"
+  },
+  {
+   "id": "2612.45961",
+   "title": "CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 11.35,
+   "abs_url": "https://arxiv.org/abs/2612.45961"
+  },
+  {
+   "id": "2612.44071",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.348,
+   "abs_url": "https://arxiv.org/abs/2612.44071"
+  },
+  {
+   "id": "2612.44254",
+   "title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.44254"
+  },
+  {
+   "id": "2612.44457",
+   "title": "Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning",
+   "topic": "强化学习与智能体",
+   "venue": "NeurIPS 2026",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.44457"
+  },
+  {
+   "id": "2612.45291",
+   "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.45291"
+  }
+ ],
+ "digest_path": "digests/2026-12-30.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-30T11:30:31+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.45764",
+   "2612.45950",
+   "2612.43245",
+   "2612.45743",
+   "2612.43705"
+  ],
+  "at": "2026-12-30T11:30:31+08:00"
+ }
+}
