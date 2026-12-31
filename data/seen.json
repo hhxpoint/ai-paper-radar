@@ -1480,6 +1480,46 @@
     "语音与音频"
    ],
    "venue": "ICLR 2027"
+  },
+  "2612.46980": {
+   "date": "2026-12-31",
+   "title": "GRAPE: Rethinking the Velocity Field and Integration for Inversion-Free Flow Editing",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.43877": {
+   "date": "2026-12-31",
+   "title": "ISPO: Correcting Policy-Induced Value Lag in PPO via Importance-Sampled Policy Shifts",
+   "topics": [
+    "强化学习与智能体"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.45732": {
+   "date": "2026-12-31",
+   "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "NeurIPS 2026"
+  },
+  "2612.45961": {
+   "date": "2026-12-31",
+   "title": "CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.47343": {
+   "date": "2026-12-31",
+   "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1667,7 +1707,12 @@
   "from in distribution to out of distribution rethinking inference and rope in world action models": "2612.45950",
   "rethinking forward noising calibrating perturbation directions for training free diffusion based dataset distillation": "2612.43245",
   "keronet rethinking cross attention for physics informed operator learning": "2612.45743",
-  "coresep input composition for unifying speech separation and target speaker extraction with a pretrained speech foundation model": "2612.43705"
+  "coresep input composition for unifying speech separation and target speaker extraction with a pretrained speech foundation model": "2612.43705",
+  "grape rethinking the velocity field and integration for inversion free flow editing": "2612.46980",
+  "ispo correcting policy induced value lag in ppo via importance sampled policy shifts": "2612.43877",
+  "learning from its own critique dynamic rich feedback alignment in multi turn dialog": "2612.45732",
+  "craft 4d an evolution aware benchmark for rethinking what makes point cloud video understanding truly 4d": "2612.45961",
+  "updated facts answer the wrong questions knowledge editing across text and speech": "2612.47343"
  },
- "updated_at": "2026-12-30T11:30:31+08:00"
+ "updated_at": "2026-12-31T11:41:56+08:00"
 }

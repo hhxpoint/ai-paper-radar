@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-31",
+ "status": "final",
+ "created_at": "2026-12-31T11:41:07+08:00",
+ "updated_at": "2026-12-31T11:41:56+08:00",
+ "window": {
+  "start": "2026-12-27",
+  "end": "2026-12-31"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-27",
+   "end": "2026-12-31"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1617,
+  "excluded_seen": 4,
+  "excluded_negative": 34,
+  "excluded_short": 1,
+  "pool": 1578
+ },
+ "topic_distribution": {
+  "大模型与推理": 640,
+  "多模态与视觉": 353,
+  "理论、评测与数据": 230,
+  "效率、系统与安全": 139,
+  "强化学习与智能体": 87,
+  "其他": 77,
+  "语音与音频": 52
+ },
+ "selected": [
+  {
+   "id": "2612.46980",
+   "title": "GRAPE: Rethinking the Velocity Field and Integration for Inversion-Free Flow Editing",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 12.15,
+   "published": "2026-12-29",
+   "authors": [
+    "Useok Choi",
+    "Sunyoung Jung",
+    "Seong Jae Hwang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.46980",
+   "pdf_url": "https://arxiv.org/pdf/2612.46980",
+   "html_url": "https://arxiv.org/html/2612.46980",
+   "code_url": "https://github.com/useok-choi/GRAPE",
+   "hf_url": "",
+   "comment": "ICLR 2027. 32 pages. Project page: https://useok-choi.github.io/GRAPE/ Code: https://github.com/useok-choi/GRAPE",
+   "abstract": "Recent inversion-free image editing methods use velocity differences from pretrained flow models but often introduce changes beyond the requested attributes. We revisit how these editing velocities are constructed and integrated across noise levels. Evaluating source- and target-conditional velocities at distinct noisy states mixes the response to the condition change with a denoising response to the state difference, potentially altering content that should be preserved. We construct a gradient-aligned field by evaluating both conditions at a shared noisy observation of the current edit. Under population-optimal velocities, this field is proportional to the target-to-source log-density-ratio gradient. We further observe that standard integration concentrates editing progress in late, low-noise steps. To compensate for this mismatch between noise-schedule progression and clean-state progress, we introduce progress-adaptive integration. Our method, GRAPE (Gradient-Aligned, Progress-adaptive Editing), combines these two components for training-free and inversion-free editing. Across three flow backbones on PIE-Bench, GRAPE consistently improves the trade-off between target alignment and source preservation and retains this advantage under substantially reduced inference budgets. Project page: https://useok-choi.github.io/GRAPE/",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.25,
+    "opinion": 6.2,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.46980-grape-rethinking-the-velocity-field-and.md"
+  },
+  {
+   "id": "2612.43877",
+   "title": "ISPO: Correcting Policy-Induced Value Lag in PPO via Importance-Sampled Policy Shifts",
+   "topic": "强化学习与智能体",
+   "venue": "ICLR 2027",
+   "score": 11.55,
+   "published": "2026-12-27",
+   "authors": [
+    "Yichen Luo",
+    "Dongxiao Hu",
+    "Sichao Liu",
+    "Ming Xiao",
+    "Zhibo Pang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.43877",
+   "pdf_url": "https://arxiv.org/pdf/2612.43877",
+   "html_url": "https://arxiv.org/html/2612.43877",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted by International Conference On Learning Representations (ICLR) 2027",
+   "abstract": "On-policy actor-critic RL, represented by PPO, trains the critic on rollouts from the policy it just replaced. After each actor update, the true value function moves while the critic still fits the previous one, leaving a policy-induced value lag. Our analysis shows that even a small policy update can induce substantial value lag, which can affect the advantage estimates used in subsequent actor updates. The lag is bounded by the product of the effective horizon, action-wise residual dispersion, and policy-update size, with long-horizon, action-sensitive control as the worst case. Prior work addresses this through trajectory-level reweighting (Retrace, V-trace), which compounds importance-ratio variance, or policy-conditioned values (PeVFA), which add parameters and training costs. We argue neither is necessary: PPO constrains policy updates, making the value shift nearly first-order and estimable directly from the existing rollout. Motivated by this, we propose Importance-Sampled Policy-Shift Optimization (ISPO). We construct a PINN-style evaluation residual per transition based on the policy evaluation PDE, and reweight it with a single-step importance ratio, avoiding cumulative off-policy weights on the whole trajectory. The resulting shift corrects the critic target after each actor update toward the updated policy's value function. We evaluate ISPO on an analytic LQR system, standard MuJoCo benchmarks, and an embodied manipulation task. Experiments show that ISPO achieves higher final return while adding no environment interaction, no learnable parameters, and no cumulative importance weights, improving return by about 10% to 100% over vanilla PPO and matching or exceeding other baselines.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.75,
+    "opinion": 6.0,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.43877-ispo-correcting-policy-induced-value-lag-in-ppo.md"
+  },
+  {
+   "id": "2612.45732",
+   "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 11.45,
+   "published": "2026-12-29",
+   "authors": [
+    "Siddharth Sabata",
+    "Sanjana Ravi",
+    "Bogdan Salyp",
+    "Callum Ward",
+    "Miguel Neves Fonseca",
+    "William Baker",
+    "Mohd Sadiq",
+    "Rajath Rao",
+    "Vincent Wilmet",
+    "Prasad Vellanki",
+    "Amit Manjhi",
+    "Jofish Kaye"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.45732",
+   "pdf_url": "https://arxiv.org/pdf/2612.45732",
+   "html_url": "https://arxiv.org/html/2612.45732",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted at the BiAlign Workshop at NeurIPS 2026. 8 pages, 4 figures, 1 table",
+   "abstract": "Human-AI coupled systems are hard to study directly: interventions require care with real users, whose internal states are only indirectly observable. We study a controlled proxy using a persona-conditioned user simulator whose emotional state evolves over the conversation. We test whether its textual critiques improve or destabilize policy learning. In RLVER-EN, an English adaptation of a multi-turn emotional-support environment, we compare scalar-reward learning (GRPO) with failure-routed self-distillation across four Qwen3 scales (8B-32B). In this single-seed study, critique-based self-distillation harms the 8B policy (mean gap -2.4 points) but helps at 32B (+1.8), where it also speeds learning. An offline critique screen matches the ordering of best-checkpoint gains across all four tiers. These results suggest that richer feedback alone is insufficient for dynamic alignment: its benefit depends on the learner's ability to use it as the interaction evolves. Whether this pattern generalizes across training runs and transfers to real human-AI interactions remains open.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.65,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.45732-learning-from-its-own-critique-dynamic-rich.md"
+  },
+  {
+   "id": "2612.45961",
+   "title": "CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 11.35,
+   "published": "2026-12-29",
+   "authors": [
+    "Jingkun Yan",
+    "Jiayi Shen",
+    "Hongwei Ge",
+    "Yuxin Jiang",
+    "Yiming Guo"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.45961",
+   "pdf_url": "https://arxiv.org/pdf/2612.45961",
+   "html_url": "https://arxiv.org/html/2612.45961",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "10 pages, 7 figures, 5 tables",
+   "abstract": "Point cloud videos promise to move 3D perception from static shape analysis to dynamic world understanding, making self-supervised learning essential for exploiting unlabeled 4D observations without costly annotations. Yet existing 4D point cloud datasets, ranging from reconstructed RGB-D action datasets to human-object interaction benchmarks, often define action categories based on coarse semantics or distinctive poses, allowing models to perform well without explicitly modeling how actions evolve over time. Recent self-supervised methods have explored contrastive learning and masked reconstruction, but their deterministic objectives are limited in modeling multiple plausible action evolutions and tightly coupled local-to-global motion structures. To expose and address these issues, we propose CRAFT-4D, an evolution-aware benchmark that deliberately tests temporal chirality, phase-order sensitivity, subtle local geometry, and evolving human-object relationships. We further present M2M-Diff4D, a diffusion pretraining framework with micro-to-macro guidance for evolution-aware 4D representation learning. During denoising, micro residual guidance preserves local geometric structure and motion continuity through geometry-aware and motion-consistent neighbors. Macro residual guidance clusters tokens into semantic-structural slots that attract related action parts, while a Roche-style separation constraint preserves margins between incoherent slots. Experiments show that CRAFT-4D reveals a hidden gap in current models between coarse semantic recognition and evolution-aware discrimination, while extensive evaluations across diverse benchmarks demonstrate the superior performance of M2M-Diff4D. Collectively, CRAFT-4D and M2M-Diff4D establish a more diagnostic benchmark and a generative pretraining paradigm for truly 4D point cloud understanding.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.5,
+    "opinion": 8.55,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.45961-craft-4d-an-evolution-aware-benchmark-for.md"
+  },
+  {
+   "id": "2612.47343",
+   "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 6.95,
+   "published": "2026-12-29",
+   "authors": [
+    "Xiutian Zhao",
+    "Zihan Zhang",
+    "Luqi Sun",
+    "Shreeram Suresh Chandra",
+    "Siqing Qin",
+    "Björn Schuller",
+    "Berrak Sisman"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47343",
+   "pdf_url": "https://arxiv.org/pdf/2612.47343",
+   "html_url": "https://arxiv.org/html/2612.47343",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "23 pages, 8 figures",
+   "abstract": "Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether updated answers become available and are correctly assigned to the target subject, and whether updates leak across related queries or disrupt prior knowledge and abstention. Across up to eight open models fine-tuned on real-world and counterfactual updates, unimodal updates fail to transfer reliably in either direction. For facts new to the model, updated answers often surface at the relation level, while subject-specific assignment breaks down alongside same-relation leakage and forgetting, which unrelated-question tests largely miss. Finally, we show that these failure modes respond to distinct supervisory signals, enabling targeted updates that narrow the speech--text gap while better preserving prior behavior. Together, these findings move cross-modal knowledge updating beyond aggregate accuracy, toward explicit control of transfer, interference, and retention.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 0.75,
+    "opinion": 4.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2026-12/2612.47343-updated-facts-answer-the-wrong-questions.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.47715",
+   "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.2,
+   "abs_url": "https://arxiv.org/abs/2612.47715"
+  },
+  {
+   "id": "2612.46920",
+   "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.7,
+   "abs_url": "https://arxiv.org/abs/2612.46920"
+  },
+  {
+   "id": "2612.45735",
+   "title": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
+   "topic": "理论、评测与数据",
+   "venue": "",
+   "score": 10.15,
+   "abs_url": "https://arxiv.org/abs/2612.45735"
+  },
+  {
+   "id": "2612.47801",
+   "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.47801"
+  },
+  {
+   "id": "2612.48086",
+   "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.48086"
+  },
+  {
+   "id": "2612.45907",
+   "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.9,
+   "abs_url": "https://arxiv.org/abs/2612.45907"
+  },
+  {
+   "id": "2612.44071",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.848,
+   "abs_url": "https://arxiv.org/abs/2612.44071"
+  },
+  {
+   "id": "2612.43768",
+   "title": "Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.43768"
+  }
+ ],
+ "digest_path": "digests/2026-12-31.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2026-12-31T11:41:56+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.46980",
+   "2612.43877",
+   "2612.45732",
+   "2612.45961",
+   "2612.47343"
+  ],
+  "at": "2026-12-31T11:41:56+08:00"
+ }
+}
