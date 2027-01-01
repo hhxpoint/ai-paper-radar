@@ -1,0 +1,282 @@
+{
+ "date": "2027-01-01",
+ "status": "final",
+ "created_at": "2027-01-01T11:46:01+08:00",
+ "updated_at": "2027-01-01T11:46:54+08:00",
+ "window": {
+  "start": "2026-12-28",
+  "end": "2027-01-01"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-28",
+   "end": "2027-01-01"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1623,
+  "excluded_seen": 8,
+  "excluded_negative": 35,
+  "excluded_short": 0,
+  "pool": 1580
+ },
+ "topic_distribution": {
+  "大模型与推理": 635,
+  "多模态与视觉": 344,
+  "理论、评测与数据": 244,
+  "效率、系统与安全": 142,
+  "强化学习与智能体": 89,
+  "其他": 78,
+  "语音与音频": 48
+ },
+ "selected": [
+  {
+   "id": "2612.48746",
+   "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+   "topic": "大模型与推理",
+   "venue": "NeurIPS 2026",
+   "score": 13.25,
+   "published": "2026-12-30",
+   "authors": [
+    "Kyle Richardson",
+    "Yu Feng",
+    "Poorva Garg",
+    "Junyan Cheng",
+    "Guy Van den Broeck",
+    "Dan Roth"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48746",
+   "pdf_url": "https://arxiv.org/pdf/2612.48746",
+   "html_url": "https://arxiv.org/html/2612.48746",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "NeurIPS 2026",
+   "abstract": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choices and probabilistic conditioning -- provide a natural framework for modeling CoT reasoning. To demonstrate this, we derive Copper, a small discrete probabilistic programming language for CoT in which reasoning steps are stochastic choices, branches encode dependencies, trace likelihoods score executions, and answers are return values. Even with a minimal reachability-based semantics, Copper enables a first-principles analysis of trace likelihood, exposing why likelihood alone can be a misleading model of reasoning. Motivated by this limitation, we add differentiable operators for composing scores and feedback over CoT traces. The resulting framework links several uses of CoT -- scoring, evidence aggregation, feedback propagation, model tuning, and step-level sensitivity analysis -- within a single probabilistic program. Through case studies, we show how this approach yields novel test-time inference strategies and new analysis techniques, offering a promising direction for programming-language-based approaches to language-model reasoning.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 6.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.48746-cots-as-probabilistic-programs-a-programmatic.md"
+  },
+  {
+   "id": "2612.49340",
+   "title": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 11.7,
+   "published": "2026-12-30",
+   "authors": [
+    "Vinh Pham",
+    "Jevon Twitty",
+    "Shihao Yang",
+    "Jiecheng Lu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.49340",
+   "pdf_url": "https://arxiv.org/pdf/2612.49340",
+   "html_url": "https://arxiv.org/html/2612.49340",
+   "code_url": "https://github.com/vpham47/GraFT",
+   "hf_url": "",
+   "comment": "Published as a conference paper at ICLR 2027. 26 pages, 3 figures, 11 tables. Code: https://github.com/vpham47/GraFT",
+   "abstract": "Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when the learned adjacency is noisy, as it often is on fragmented sensor networks. Under a perturbed-adjacency model, we show that substrate placement yields a noise bound that compounds multiplicatively through the operator norms of all other layers, so the optimizer cannot silence one bad layer without discarding the signal it carries. We propose GraFT, built on a structural reordering we call spatial-as-refinement: a per-sensor temporal predictor first produces a complete forecast, and a small stack of $α$-gated graph blocks refines it through residual updates $y \\leftarrow y + α\\cdot \\mathrm{LN}(G(y))$, each gate initialized to zero. Under the same model, this reordering replaces the multiplicative bound with one that is exactly zero when gates are closed and confines noise to a channel each layer's gate controls independently. The same operator is therefore a liability or an asset depending only on where it sits, and the optimizer decides how much to use it from data alone. Experiments on controlled synthetic and real-world data confirm the theory's three predictions (substrate models diverge under adjacency noise, refinement-structured models degrade gracefully, and the mean gate closes under fragmentation) and let us verify the multiplicative-versus-gated mechanism directly. Across fourteen real-world benchmarks spanning traffic, energy, meteorology, and mobility, a single GraFT instantiation establishes new state-of-the-art performance, attaining the best average rank against strong published baselines, and the learned gates reveal where the graph actually helps.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.5,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.49340-spatial-as-refinement-gated-graph-operators-over.md"
+  },
+  {
+   "id": "2612.47715",
+   "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 11.2,
+   "published": "2026-12-30",
+   "authors": [
+    "Janhavi Khindkar",
+    "Maria Lomaeva"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47715",
+   "pdf_url": "https://arxiv.org/pdf/2612.47715",
+   "html_url": "https://arxiv.org/html/2612.47715",
+   "code_url": "https://github.com/Jank14/DeployableAI",
+   "hf_url": "",
+   "comment": "Oral at the 5th Workshop on Deployable AI (DAI 2027), AAAI-27. 13 pages, 8 figures, 7 tables. Code: https://github.com/Jank14/DeployableAI",
+   "abstract": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs. They also maintain the original performance of the model, which is traditionally measured with accuracy. In this work, we challenge this assumption with a four-check audit of how quantised variants behave under pressure, which is especially important for deployment in safety-critical areas. Across 61 quantised files of seven open-weight Llama and Qwen models (1B to 32B), many files give in to a user's wrong suggestion more or less often than their full-precision model. Accuracy hides this behaviour, because answers flip in both directions and cancel out: for 4-bit files, accuracy changes by 0.6 points in the median, the share of wrong answers under pressure by 4.0. The change is not explained by lost confidence, is specific to the user's suggestion, and shows up again when the user keeps pushing over several turns. The effect is smaller in the 32B model, although the 32B model itself, unlike the 3B-8B models, often gives in on moral questions (MoralChoice). For most GGUF files we tested, the change is no larger than what random weight errors of the same size produce. Nothing breaks inside the compressed files: they still encode that the suggestion is wrong, while the weights of a few layers make the reaction to it stronger or weaker and intact heads pass it on. This is why neither an accuracy test nor a weight-error number can catch these changes, and why we argue for a behavioural audit before deployment. Additionally, we show that provenance matters: official quantised releases are not always the best choice.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 0.5,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.47715-quantisation-preserves-accuracy-not-resistance.md"
+  },
+  {
+   "id": "2612.49958",
+   "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+   "topic": "强化学习与智能体",
+   "venue": "ICLR 2027",
+   "score": 11.2,
+   "published": "2026-12-31",
+   "authors": [
+    "Seong-Eun Hong",
+    "JuYeong Hwang",
+    "JaeYong Park",
+    "Jinhyun Kim",
+    "Jeongyoun Kwon",
+    "Jinkyu Kim",
+    "Seokha Moon",
+    "Ri Yu",
+    "HyeongYeop Kang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.49958",
+   "pdf_url": "https://arxiv.org/pdf/2612.49958",
+   "html_url": "https://arxiv.org/html/2612.49958",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Published as a conference paper at ICLR 2027. 21 pages, 5 figures, 16 tables",
+   "abstract": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did. We show that current post-training does not fix these scenes, and trace the reason to where its reward is placed. Existing methods reward each rollout for resembling recorded driving and apply that reward across the whole training set. Most of the gradient therefore goes to scenes the model already drives well. On the difficult scenes every rollout fails, so rewards are nearly equal, the update is weak, and the little signal left simply reinforces the least bad failure. RePT (Re-targeted Post-Training) makes two changes. It post-trains only on the scenes the supervised model scores lowest, chosen once before training. And because these scenes collapse onto one failing behavior before any alternative can succeed, it adds a diversity bonus: rollouts are clustered by their joint trajectories, since what must stay distinct is whether an agent yields or pushes ahead, each is rewarded for standing outside the others' clusters, and none is rewarded once its realism falls a margin below the group mean. Alternatives thus keep being sampled until the realism reward can tell which one clears the interaction. On WOSAC 2025, RePT sets the highest realism reported and is the only post-training we test, ours or published, that improves the hardest scenes at all, with no change to architecture or inference cost.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.0,
+    "opinion": 4.9,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.49958-rept-re-targeted-post-training-for-multi-agent.md"
+  },
+  {
+   "id": "2612.49550",
+   "title": "Noemia: A Shared Thought Space for Asymmetric Multimodal Grounding in Human--AI Voice Dialogue",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 7.3,
+   "published": "2026-12-31",
+   "authors": [
+    "Jun Rekimoto"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.49550",
+   "pdf_url": "https://arxiv.org/pdf/2612.49550",
+   "html_url": "https://arxiv.org/html/2612.49550",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "ACM CHI 2027 paper",
+   "abstract": "As AI interfaces shift from text to spoken conversation, they often give both parties the same single channel of alternating voices. We argue that this underuses machines' strengths. We propose asymmetric multimodal grounding: humans speak and point, while the AI combines speech with a persistent, shared discussion map. Noemia renders concepts, key points, and retrieved references, with visual updates paced to what users have heard. The user's cursor grounds ``this paper,'' while the AI highlights its referents. In a within-subjects study (N=18) comparing the integrated system with a voice-and-transcript baseline, participants reported a significantly better perceived grasp of discussion structure, easier return to earlier points, easier deictic referencing, and better access to related information, but also significantly more distraction and information overload; perceived attentional alignment did not differ significantly. The attentional cost of a display that the AI keeps reorganizing emerges as a central design challenge for AI-maintained shared surfaces. (Project page: https://lab.rekimoto.org/projects/noemia)",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 5.0,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.49550-noemia-a-shared-thought-space-for-asymmetric.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.49133",
+   "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.7,
+   "abs_url": "https://arxiv.org/abs/2612.49133"
+  },
+  {
+   "id": "2612.49782",
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 10.25,
+   "abs_url": "https://arxiv.org/abs/2612.49782"
+  },
+  {
+   "id": "2612.46920",
+   "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.2,
+   "abs_url": "https://arxiv.org/abs/2612.46920"
+  },
+  {
+   "id": "2612.47801",
+   "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.47801"
+  },
+  {
+   "id": "2612.50188",
+   "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 10.1,
+   "abs_url": "https://arxiv.org/abs/2612.50188"
+  },
+  {
+   "id": "2612.41457",
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.048,
+   "abs_url": "https://arxiv.org/abs/2612.41457"
+  },
+  {
+   "id": "2612.48086",
+   "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.95,
+   "abs_url": "https://arxiv.org/abs/2612.48086"
+  },
+  {
+   "id": "2612.45616",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "topic": "大模型与推理",
+   "venue": "AAAI",
+   "score": 9.848,
+   "abs_url": "https://arxiv.org/abs/2612.45616"
+  }
+ ],
+ "digest_path": "digests/2027-01-01.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2027-01-01T11:46:54+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.48746",
+   "2612.49340",
+   "2612.47715",
+   "2612.49958",
+   "2612.49550"
+  ],
+  "at": "2027-01-01T11:46:54+08:00"
+ }
+}
