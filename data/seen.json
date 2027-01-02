@@ -1560,6 +1560,46 @@
     "语音与音频"
    ],
    "venue": ""
+  },
+  "2612.49782": {
+   "date": "2027-01-02",
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.46920": {
+   "date": "2027-01-02",
+   "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+   "topics": [
+    "多模态与视觉"
+   ],
+   "venue": ""
+  },
+  "2612.49133": {
+   "date": "2027-01-02",
+   "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+   "topics": [
+    "大模型与推理"
+   ],
+   "venue": ""
+  },
+  "2612.50188": {
+   "date": "2027-01-02",
+   "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+   "topics": [
+    "理论、评测与数据"
+   ],
+   "venue": "ICLR 2027"
+  },
+  "2612.46430": {
+   "date": "2027-01-02",
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "topics": [
+    "语音与音频"
+   ],
+   "venue": ""
   }
  },
  "titles": {
@@ -1757,7 +1797,12 @@
   "spatial as refinement gated graph operators over strong temporal predictors for scalable spatio temporal forecasting": "2612.49340",
   "quantisation preserves accuracy not resistance to pressure a four check audit of quantised language models": "2612.47715",
   "rept re targeted post training for multi agent traffic simulation": "2612.49958",
-  "noemia a shared thought space for asymmetric multimodal grounding in human ai voice dialogue": "2612.49550"
+  "noemia a shared thought space for asymmetric multimodal grounding in human ai voice dialogue": "2612.49550",
+  "decision instability beyond retrieval metrics in consolidated agent memory": "2612.49782",
+  "tavos task aware video object segmentation in egocentric vision": "2612.46920",
+  "do we need agents at test time rethinking agentic vision and language navigation": "2612.49133",
+  "counterground3d probing and improving 3d lmm grounding with a counterfactual intervention benchmark": "2612.50188",
+  "visualfd 27k building 27k hour audio visual full duplex dialogue with streaming causal vision speech rollout": "2612.46430"
  },
- "updated_at": "2027-01-01T11:46:54+08:00"
+ "updated_at": "2027-01-02T11:25:56+08:00"
 }

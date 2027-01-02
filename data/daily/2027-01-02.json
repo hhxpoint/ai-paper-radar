@@ -1,0 +1,290 @@
+{
+ "date": "2027-01-02",
+ "status": "final",
+ "created_at": "2027-01-02T11:25:00+08:00",
+ "updated_at": "2027-01-02T11:25:56+08:00",
+ "window": {
+  "start": "2026-12-29",
+  "end": "2027-01-02"
+ },
+ "fetch": {
+  "window": {
+   "start": "2026-12-29",
+   "end": "2027-01-02"
+  },
+  "arxiv": {
+   "requests": 4,
+   "entries": 1600,
+   "errors": []
+  },
+  "hf": {
+   "entries": 100,
+   "errors": []
+  }
+ },
+ "counts": {
+  "candidates": 1626,
+  "excluded_seen": 8,
+  "excluded_negative": 50,
+  "excluded_short": 0,
+  "pool": 1568
+ },
+ "topic_distribution": {
+  "大模型与推理": 638,
+  "多模态与视觉": 338,
+  "理论、评测与数据": 237,
+  "效率、系统与安全": 130,
+  "强化学习与智能体": 94,
+  "其他": 81,
+  "语音与音频": 50
+ },
+ "selected": [
+  {
+   "id": "2612.49782",
+   "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 10.25,
+   "published": "2026-12-31",
+   "authors": [
+    "Unmesa Ray",
+    "JeeWoong Park"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.49782",
+   "pdf_url": "https://arxiv.org/pdf/2612.49782",
+   "html_url": "https://arxiv.org/html/2612.49782",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "20 pages with appendix, ICLR 2027 (accepted)",
+   "abstract": "Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory. Using a controlled intervention that holds target queries and outcome labels fixed while storing the same experiences in either original or consolidated form, we trace the effects of consolidation through the representation to retrieval to decision pathway. Aggregate retrieval success (Hit@3 of 87.06% in both conditions) and downstream accuracy remain nearly unchanged. Despite this aggregate stability, consolidation substantially reorganizes retrieved evidence and produces decision changes beyond ordinary repeat variability, with cross-condition disagreement exceeding same-memory disagreement by 5.24 percentage points in the primary configuration across five repeats (5.40 pooled across consumers). Crossed controls indicate that changes in retrieved-experience identity contribute more strongly to this instability than changes in representation alone. This instability concentrates on a reproducible subset of experiences: vulnerable instances recur 3.88 times above category-adjusted expectation under consumer-model substitution and 5.48 times under retriever substitution. A second labeling task with a different consolidation procedure exhibits the same pattern of excess decision disagreement. These findings show that preserving aggregate retrieval success and task accuracy does not guarantee preservation of individual decisions, motivating decision-level evaluation of consolidated memory systems.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.25,
+    "opinion": 3.7,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.49782-decision-instability-beyond-retrieval-metrics-in.md"
+  },
+  {
+   "id": "2612.46920",
+   "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+   "topic": "多模态与视觉",
+   "venue": "",
+   "score": 10.2,
+   "published": "2026-12-29",
+   "authors": [
+    "Julia Tomas-Barba",
+    "Alejandro Perez-Yus",
+    "Jesus Bermudez-Cameo"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.46920",
+   "pdf_url": "https://arxiv.org/pdf/2612.46920",
+   "html_url": "https://arxiv.org/html/2612.46920",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "",
+   "abstract": "We introduce TAVOS (Task-Aware Video Object Segmentation), a new benchmark to evaluate a model's ability to ground objects through procedural reasoning. While current VOS benchmarks primarily focus on explicit linguistic descriptions, we argue that effective egocentric AI assistants must identify objects based on their functional relevance to high-level tasks even when those objects remain unmentioned in the instructions. TAVOS contributes a large set of dense, temporally-consistent, task-level mask annotations built upon HD-EPIC, organized into a novel functional taxonomy that enables distinguishing between shallow textual grounding and genuine functional reasoning. We further introduce a new evaluation protocol that independently quantifies object-level reasoning (what to segment) and mask-level quality (how to segment), revealing critical failures in current models' task understanding. Finally, we evaluate both existing end-to-end reasoning-segmentation models and modular pipelines that decouple MLLM-based reasoning, segmentation and temporal propagation. Our experiments show substantial limitations in current models' ability to recover the complete set of task-relevant objects. We further show that the flexibility of modular pipelines enables substantial improvements through appropriate component choices and prompting strategies, achieving higher task coverage while reducing false-positive predictions. Nevertheless, recovering less directly specified objects remains challenging, highlighting the gap between conventional video segmentation and task-level functional understanding.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.0,
+    "opinion": 8.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.46920-tavos-task-aware-video-object-segmentation-in.md"
+  },
+  {
+   "id": "2612.49133",
+   "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.2,
+   "published": "2026-12-30",
+   "authors": [
+    "Liwei Zhu",
+    "Sen Wang",
+    "Leyan Zhou",
+    "Yunfei Bao",
+    "Miao Kang",
+    "Jie Wang",
+    "Sanping Zhou"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.49133",
+   "pdf_url": "https://arxiv.org/pdf/2612.49133",
+   "html_url": "https://arxiv.org/html/2612.49133",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "https://Liwei-Zhu.github.io/A2G/",
+   "abstract": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution path adapts to real-time observations without online agent calls. Using only 5\\% of the R2R-CE training split, A2G achieves a success rate of \\textbf{82.1\\%} on monocular R2R-CE Val-Unseen, surpassing all prior methods with \\textbf{zero online planning-agent calls}. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 2.0,
+    "opinion": 7.4,
+    "hf": 0.0,
+    "freshness": 0.5,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.49133-do-we-need-agents-at-test-time-rethinking.md"
+  },
+  {
+   "id": "2612.50188",
+   "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+   "topic": "理论、评测与数据",
+   "venue": "ICLR 2027",
+   "score": 10.1,
+   "published": "2026-12-31",
+   "authors": [
+    "Quan Liu",
+    "Weihao Xuan",
+    "Junjue Wang",
+    "Naoto Yokoya",
+    "Ling Shao",
+    "Shijian Lu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.50188",
+   "pdf_url": "https://arxiv.org/pdf/2612.50188",
+   "html_url": "https://arxiv.org/html/2612.50188",
+   "code_url": "",
+   "hf_url": "",
+   "comment": "Accepted by ICLR 2027",
+   "abstract": "Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations, while frequently neglecting visual input. We introduce CounterGround3D, a counterfactual intervention benchmark that directly evaluates whether model predictions track controlled interventions in the point cloud. CounterGround3D comprises six types of interventions, namely, recolor, flip, add, remove, replace, and move. Recolor and flip provide original--edited scene pairs with corresponding answers, enabling paired evaluation of sensitivity to answer-critical interventions. The other four object interventions extend the evaluation suite to object existence, identity, and spatial configuration through edited scene accuracy. Recolor and object subsets additionally support invariance evaluation under irrelevant interventions. Leveraging CounterGround3D, we propose m2DPO, a mixed multimodal direct preference optimization framework that employs counterfactual pair as preference supervision and boosts 3D grounding with little catastrophic forgetting. Experiments across multiple 3D LMMs show that CounterGround3D reveals substantial grounding failures that remain hidden under conventional benchmarks, while m2DPO significantly improves 3D grounding capabilities.",
+   "signals": {
+    "venue": 4.0,
+    "topic": 1.75,
+    "opinion": 3.05,
+    "hf": 0.0,
+    "freshness": 1.0,
+    "code": 0.0,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.50188-counterground3d-probing-and-improving-3d-lmm.md"
+  },
+  {
+   "id": "2612.46430",
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "topic": "语音与音频",
+   "venue": "",
+   "score": 6.65,
+   "published": "2026-12-29",
+   "authors": [
+    "Kuang Wang",
+    "Yunxin Li",
+    "Zhaokai Sun",
+    "Zhenyu Liu",
+    "Yitian Rong",
+    "Longteng Zhao",
+    "Taihua Chen",
+    "Xuanyu Zhang",
+    "Yunrong Ma",
+    "Shuhan Zhang",
+    "Zhengjun Yue",
+    "Baotian Hu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.46430",
+   "pdf_url": "https://arxiv.org/pdf/2612.46430",
+   "html_url": "https://arxiv.org/html/2612.46430",
+   "code_url": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
+   "hf_url": "https://huggingface.co/papers/2612.46430",
+   "comment": "18 pages, 4 figures. Kuang Wang and Yunxin Li contributed equally. Corresponding author: Baotian Hu. Project page: https://slai-aitp-team.github.io/VisualFD-27K/ ; Dataset: https://huggingface.co/datasets/HIT-TMG/VisualFD-27k ; Code: https://github.com/SLAI-AITP-Team/VisualFD-27K",
+   "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+   "signals": {
+    "venue": 0.0,
+    "topic": 1.25,
+    "opinion": 1.7,
+    "hf": 2.5,
+    "freshness": 0.5,
+    "code": 0.4,
+    "abstract": 0.3
+   },
+   "note_path": "papers/2027-01/2612.46430-visualfd-27k-building-27k-hour-audio-visual-full.md"
+  }
+ ],
+ "backups": [
+  {
+   "id": "2612.41457",
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 10.048,
+   "abs_url": "https://arxiv.org/abs/2612.41457"
+  },
+  {
+   "id": "2612.49893",
+   "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+   "topic": "理论、评测与数据",
+   "venue": "AAAI 2027",
+   "score": 9.7,
+   "abs_url": "https://arxiv.org/abs/2612.49893"
+  },
+  {
+   "id": "2612.47801",
+   "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+   "topic": "大模型与推理",
+   "venue": "AAAI 2027",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.47801"
+  },
+  {
+   "id": "2612.51000",
+   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.6,
+   "abs_url": "https://arxiv.org/abs/2612.51000"
+  },
+  {
+   "id": "2612.49288",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.574,
+   "abs_url": "https://arxiv.org/abs/2612.49288"
+  },
+  {
+   "id": "2612.49805",
+   "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.5,
+   "abs_url": "https://arxiv.org/abs/2612.49805"
+  },
+  {
+   "id": "2612.50249",
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+   "topic": "大模型与推理",
+   "venue": "",
+   "score": 9.489,
+   "abs_url": "https://arxiv.org/abs/2612.50249"
+  },
+  {
+   "id": "2612.48086",
+   "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+   "topic": "大模型与推理",
+   "venue": "ICLR 2027",
+   "score": 9.45,
+   "abs_url": "https://arxiv.org/abs/2612.48086"
+  }
+ ],
+ "digest_path": "digests/2027-01-02.md",
+ "summary_mode": "fallback",
+ "finalized_at": "2027-01-02T11:25:56+08:00",
+ "llm": {
+  "model": "openai/gpt-4.1-mini",
+  "fallback_model": "openai/gpt-4o-mini",
+  "ok": 0,
+  "failed": [
+   "2612.49782",
+   "2612.46920",
+   "2612.49133",
+   "2612.50188",
+   "2612.46430"
+  ],
+  "at": "2027-01-02T11:25:55+08:00"
+ }
+}
